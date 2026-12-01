@@ -2354,7 +2354,7 @@ id,date,section,region,author,wordcount,word
 7,2026-03,Arts,UK,Sukhdev Sandhu,917,support
 7,2026-03,Arts,UK,Sukhdev Sandhu,917,guardian
 7,2026-03,Arts,UK,Sukhdev Sandhu,917,copy
-7,2026-03,Arts,UK,Sukhdev Sandhu,917,guardianbookshop.com
+7,2026-03,Arts,UK,Sukhdev Sandhu,917,guardianbookshop
 7,2026-03,Arts,UK,Sukhdev Sandhu,917,delivery
 7,2026-03,Arts,UK,Sukhdev Sandhu,917,charges
 7,2026-03,Arts,UK,Sukhdev Sandhu,917,apply
@@ -4415,7 +4415,7 @@ id,date,section,region,author,wordcount,word
 10,2026-01,News,UK,Rebecca Solnit,4213,receiving
 10,2026-01,News,UK,Rebecca Solnit,4213,teaching
 10,2026-01,News,UK,Rebecca Solnit,4213,reverberated
-10,2026-01,News,UK,Rebecca Solnit,4213,body.i
+10,2026-01,News,UK,Rebecca Solnit,4213,body
 10,2026-01,News,UK,Rebecca Solnit,4213,knowledge
 10,2026-01,News,UK,Rebecca Solnit,4213,shifting
 10,2026-01,News,UK,Rebecca Solnit,4213,bones
@@ -8188,9 +8188,10 @@ id,date,section,region,author,wordcount,word
 19,2025-11,News,UK,Robert Booth UK technology editor,603,123
 19,2025-11,News,UK,Robert Booth UK technology editor,603,email
 19,2025-11,News,UK,Robert Booth UK technology editor,603,jo
-19,2025-11,News,UK,Robert Booth UK technology editor,603,samaritans.org
+19,2025-11,News,UK,Robert Booth UK technology editor,603,samaritans
+19,2025-11,News,UK,Robert Booth UK technology editor,603,org
 19,2025-11,News,UK,Robert Booth UK technology editor,603,jo
-19,2025-11,News,UK,Robert Booth UK technology editor,603,samaritans.ie
+19,2025-11,News,UK,Robert Booth UK technology editor,603,samaritans
 19,2025-11,News,UK,Robert Booth UK technology editor,603,call
 19,2025-11,News,UK,Robert Booth UK technology editor,603,text
 19,2025-11,News,UK,Robert Booth UK technology editor,603,988
@@ -8200,7 +8201,8 @@ id,date,section,region,author,wordcount,word
 19,2025-11,News,UK,Robert Booth UK technology editor,603,lifeline
 19,2025-11,News,UK,Robert Booth UK technology editor,603,988
 19,2025-11,News,UK,Robert Booth UK technology editor,603,chat
-19,2025-11,News,UK,Robert Booth UK technology editor,603,988lifeline.org
+19,2025-11,News,UK,Robert Booth UK technology editor,603,988lifeline
+19,2025-11,News,UK,Robert Booth UK technology editor,603,org
 19,2025-11,News,UK,Robert Booth UK technology editor,603,australia
 19,2025-11,News,UK,Robert Booth UK technology editor,603,crisis
 19,2025-11,News,UK,Robert Booth UK technology editor,603,support
@@ -8212,7 +8214,8 @@ id,date,section,region,author,wordcount,word
 19,2025-11,News,UK,Robert Booth UK technology editor,603,international
 19,2025-11,News,UK,Robert Booth UK technology editor,603,helplines
 19,2025-11,News,UK,Robert Booth UK technology editor,603,found
-19,2025-11,News,UK,Robert Booth UK technology editor,603,befrienders.org
+19,2025-11,News,UK,Robert Booth UK technology editor,603,befrienders
+19,2025-11,News,UK,Robert Booth UK technology editor,603,org
 20,2026-02,News,US,Dara Kerr,908,donald
 20,2026-02,News,US,Dara Kerr,908,trump
 20,2026-02,News,US,Dara Kerr,908,friday
@@ -16996,7 +16999,9 @@ id,date,section,region,author,wordcount,word
 44,2026-05,News,AUS,Penry Buckley,575,international
 44,2026-05,News,AUS,Penry Buckley,575,helplines
 44,2026-05,News,AUS,Penry Buckley,575,found
-44,2026-05,News,AUS,Penry Buckley,575,www.befrienders.org
+44,2026-05,News,AUS,Penry Buckley,575,www
+44,2026-05,News,AUS,Penry Buckley,575,befrienders
+44,2026-05,News,AUS,Penry Buckley,575,org
 45,2026-04,News,UK,Hannah Devlin Science correspondent,753,confidential
 45,2026-04,News,UK,Hannah Devlin Science correspondent,753,health
 45,2026-04,News,UK,Hannah Devlin Science correspondent,753,records
@@ -27912,9 +27917,9 @@ id,date,section,region,author,wordcount,word
 77,2026-01,News,UK,Lauren Almeida,448,held
 77,2026-01,News,UK,Lauren Almeida,448,senior
 77,2026-01,News,UK,Lauren Almeida,448,positions
-77,2026-01,News,UK,Lauren Almeida,448,lastminute.com
+77,2026-01,News,UK,Lauren Almeida,448,lastminute
 77,2026-01,News,UK,Lauren Almeida,448,travelocity
-77,2026-01,News,UK,Lauren Almeida,448,match.com
+77,2026-01,News,UK,Lauren Almeida,448,match
 77,2026-01,News,UK,Lauren Almeida,448,oversaw
 77,2026-01,News,UK,Lauren Almeida,448,490m
 77,2026-01,News,UK,Lauren Almeida,448,400m
@@ -35285,7 +35290,6 @@ id,date,section,region,author,wordcount,word
 98,2026-04,News,AUS,Brigid Delaney,793,20
 98,2026-04,News,AUS,Brigid Delaney,793,minutes
 98,2026-04,News,AUS,Brigid Delaney,793,fire
-98,2026-04,News,AUS,Brigid Delaney,793,x.com
 98,2026-04,News,AUS,Brigid Delaney,793,i’d
 98,2026-04,News,AUS,Brigid Delaney,793,revisit
 98,2026-04,News,AUS,Brigid Delaney,793,carnival
@@ -35299,7 +35303,6 @@ id,date,section,region,author,wordcount,word
 98,2026-04,News,AUS,Brigid Delaney,793,gotta
 98,2026-04,News,AUS,Brigid Delaney,793,lego
 98,2026-04,News,AUS,Brigid Delaney,793,coffee
-98,2026-04,News,AUS,Brigid Delaney,793,x.com
 98,2026-04,News,AUS,Brigid Delaney,793,coffee
 98,2026-04,News,AUS,Brigid Delaney,793,tea
 98,2026-04,News,AUS,Brigid Delaney,793,elon
@@ -41309,7 +41312,7 @@ id,date,section,region,author,wordcount,word
 108,2026-05,News,AUS,Josh Taylor Technology reporter,805,paper
 108,2026-05,News,AUS,Josh Taylor Technology reporter,805,contact
 108,2026-05,News,AUS,Josh Taylor Technology reporter,805,taylorjosh
-108,2026-05,News,AUS,Josh Taylor Technology reporter,805,proton.me
+108,2026-05,News,AUS,Josh Taylor Technology reporter,805,proton
 108,2026-05,News,AUS,Josh Taylor Technology reporter,805,article
 108,2026-05,News,AUS,Josh Taylor Technology reporter,805,amended
 108,2026-05,News,AUS,Josh Taylor Technology reporter,805,7
@@ -41457,10 +41460,13 @@ id,date,section,region,author,wordcount,word
 109,2025-11,News,UK,Jakub Krupa,2318,comments
 109,2025-11,News,UK,Jakub Krupa,2318,suggestions
 109,2025-11,News,UK,Jakub Krupa,2318,email
-109,2025-11,News,UK,Jakub Krupa,2318,jakub.krupa
-109,2025-11,News,UK,Jakub Krupa,2318,theguardian.com
+109,2025-11,News,UK,Jakub Krupa,2318,jakub
+109,2025-11,News,UK,Jakub Krupa,2318,krupa
+109,2025-11,News,UK,Jakub Krupa,2318,theguardian
 109,2025-11,News,UK,Jakub Krupa,2318,bluesky
-109,2025-11,News,UK,Jakub Krupa,2318,jakubkrupa.bsky.social
+109,2025-11,News,UK,Jakub Krupa,2318,jakubkrupa
+109,2025-11,News,UK,Jakub Krupa,2318,bsky
+109,2025-11,News,UK,Jakub Krupa,2318,social
 109,2025-11,News,UK,Jakub Krupa,2318,jakubkrupa
 109,2025-11,News,UK,Jakub Krupa,2318,swedish
 109,2025-11,News,UK,Jakub Krupa,2318,prime
@@ -43488,7 +43494,6 @@ id,date,section,region,author,wordcount,word
 112,2026-03,News,US,Nick Robins-Early,942,intentionally
 112,2026-03,News,US,Nick Robins-Early,942,domestic
 112,2026-03,News,US,Nick Robins-Early,942,surveillance
-112,2026-03,News,US,Nick Robins-Early,942,u.s
 112,2026-03,News,US,Nick Robins-Early,942,persons
 112,2026-03,News,US,Nick Robins-Early,942,nationals
 112,2026-03,News,US,Nick Robins-Early,942,department
@@ -43499,7 +43504,6 @@ id,date,section,region,author,wordcount,word
 112,2026-03,News,US,Nick Robins-Early,942,tracking
 112,2026-03,News,US,Nick Robins-Early,942,surveillance
 112,2026-03,News,US,Nick Robins-Early,942,monitoring
-112,2026-03,News,US,Nick Robins-Early,942,u.s
 112,2026-03,News,US,Nick Robins-Early,942,persons
 112,2026-03,News,US,Nick Robins-Early,942,nationals
 112,2026-03,News,US,Nick Robins-Early,942,including
@@ -45332,7 +45336,8 @@ id,date,section,region,author,wordcount,word
 116,2026-04,Opinion,UK,Rafael Behr,1244,leader
 116,2026-04,Opinion,UK,Rafael Behr,1244,book
 116,2026-04,Opinion,UK,Rafael Behr,1244,tickets
-116,2026-04,Opinion,UK,Rafael Behr,1244,guardian.live
+116,2026-04,Opinion,UK,Rafael Behr,1244,guardian
+116,2026-04,Opinion,UK,Rafael Behr,1244,live
 117,2026-01,News,UK,Jillian Ambrose Energy correspondent,464,hillside
 117,2026-01,News,UK,Jillian Ambrose Energy correspondent,464,battery
 117,2026-01,News,UK,Jillian Ambrose Energy correspondent,464,plymouth
@@ -47964,7 +47969,6 @@ id,date,section,region,author,wordcount,word
 125,2025-12,News,UK,Kalyeena Makortoff,684,energy
 125,2025-12,News,UK,Kalyeena Makortoff,684,suppliers
 125,2025-12,News,UK,Kalyeena Makortoff,684,including
-125,2025-12,News,UK,Kalyeena Makortoff,684,e.on
 125,2025-12,News,UK,Kalyeena Makortoff,684,edf
 125,2025-12,News,UK,Kalyeena Makortoff,684,energy
 125,2025-12,News,UK,Kalyeena Makortoff,684,uk
@@ -51042,7 +51046,8 @@ id,date,section,region,author,wordcount,word
 133,2026-01,News,UK,Robert Booth UK technology editor,470,tool
 133,2026-01,News,UK,Robert Booth UK technology editor,470,public
 133,2026-01,News,UK,Robert Booth UK technology editor,470,services
-133,2026-01,News,UK,Robert Booth UK technology editor,470,gov.uk
+133,2026-01,News,UK,Robert Booth UK technology editor,470,gov
+133,2026-01,News,UK,Robert Booth UK technology editor,470,uk
 133,2026-01,News,UK,Robert Booth UK technology editor,470,starting
 133,2026-01,News,UK,Robert Booth UK technology editor,470,model
 133,2026-01,News,UK,Robert Booth UK technology editor,470,jobseekers
@@ -52040,7 +52045,9 @@ id,date,section,region,author,wordcount,word
 134,2026-01,News,UK,Andrew Sparrow,8628,horse
 134,2026-01,News,UK,Andrew Sparrow,8628,theory
 134,2026-01,News,UK,Andrew Sparrow,8628,politics
-134,2026-01,News,UK,Andrew Sparrow,8628,en.wikipedia.org
+134,2026-01,News,UK,Andrew Sparrow,8628,en
+134,2026-01,News,UK,Andrew Sparrow,8628,wikipedia
+134,2026-01,News,UK,Andrew Sparrow,8628,org
 134,2026-01,News,UK,Andrew Sparrow,8628,wiki
 134,2026-01,News,UK,Andrew Sparrow,8628,the_str
 134,2026-01,News,UK,Andrew Sparrow,8628,defection
@@ -53299,7 +53306,7 @@ id,date,section,region,author,wordcount,word
 134,2026-01,News,UK,Andrew Sparrow,8628,ukraine
 134,2026-01,News,UK,Andrew Sparrow,8628,nato
 134,2026-01,News,UK,Andrew Sparrow,8628,expansion
-134,2026-01,News,UK,Andrew Sparrow,8628,mistake.would
+134,2026-01,News,UK,Andrew Sparrow,8628,mistake
 134,2026-01,News,UK,Andrew Sparrow,8628,support
 134,2026-01,News,UK,Andrew Sparrow,8628,continuation
 134,2026-01,News,UK,Andrew Sparrow,8628,uk
@@ -54723,7 +54730,9 @@ id,date,section,region,author,wordcount,word
 134,2026-01,News,UK,Andrew Sparrow,8628,media
 134,2026-01,News,UK,Andrew Sparrow,8628,reach
 134,2026-01,News,UK,Andrew Sparrow,8628,bluesky
-134,2026-01,News,UK,Andrew Sparrow,8628,andrewsparrowgdn.bsky.social
+134,2026-01,News,UK,Andrew Sparrow,8628,andrewsparrowgdn
+134,2026-01,News,UK,Andrew Sparrow,8628,bsky
+134,2026-01,News,UK,Andrew Sparrow,8628,social
 134,2026-01,News,UK,Andrew Sparrow,8628,guardian
 134,2026-01,News,UK,Andrew Sparrow,8628,posting
 134,2026-01,News,UK,Andrew Sparrow,8628,official
@@ -56721,7 +56730,6 @@ id,date,section,region,author,wordcount,word
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,marco
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,rubio
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,announced
-139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,u.s
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,department
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,extends
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,appreciation
@@ -56730,7 +56738,6 @@ id,date,section,region,author,wordcount,word
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,investigation
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,department
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,war
-139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,u.s
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,personnel
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,multiple
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,agencies
@@ -61591,7 +61598,6 @@ id,date,section,region,author,wordcount,word
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,restart
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,bombing
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,iran
-139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,u.s
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,news
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,website
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,axios
@@ -61615,7 +61621,6 @@ id,date,section,region,author,wordcount,word
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,arabia
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,uae
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,urging
-139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,u.s
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,leader
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,accepting
 139,2026-04,News,AUS,"Patrick Lum, Jonathan Yerushalmy, Lucy Campbell, Sammy Gecsoyler, Tom Ambrose, Vivian Ho and Adam Fulton",14857,ceasefire
@@ -64346,7 +64351,7 @@ id,date,section,region,author,wordcount,word
 140,2026-04,News,UK,Julia Kollewe,5451,senior
 140,2026-04,News,UK,Julia Kollewe,5451,market
 140,2026-04,News,UK,Julia Kollewe,5451,analyst
-140,2026-04,News,UK,Julia Kollewe,5451,capital.com
+140,2026-04,News,UK,Julia Kollewe,5451,capital
 140,2026-04,News,UK,Julia Kollewe,5451,markets
 140,2026-04,News,UK,Julia Kollewe,5451,edge
 140,2026-04,News,UK,Julia Kollewe,5451,iran
@@ -65844,7 +65849,7 @@ id,date,section,region,author,wordcount,word
 140,2026-04,News,UK,Julia Kollewe,5451,analyst
 140,2026-04,News,UK,Julia Kollewe,5451,trading
 140,2026-04,News,UK,Julia Kollewe,5451,platform
-140,2026-04,News,UK,Julia Kollewe,5451,capital.com
+140,2026-04,News,UK,Julia Kollewe,5451,capital
 140,2026-04,News,UK,Julia Kollewe,5451,markets
 140,2026-04,News,UK,Julia Kollewe,5451,trump
 140,2026-04,News,UK,Julia Kollewe,5451,imposed
@@ -69788,7 +69793,7 @@ id,date,section,region,author,wordcount,word
 149,2026-05,Lifestyle,UK,Steve Rose,2572,guardian
 149,2026-05,Lifestyle,UK,Steve Rose,2572,buy
 149,2026-05,Lifestyle,UK,Steve Rose,2572,copy
-149,2026-05,Lifestyle,UK,Steve Rose,2572,guardianbookshop.com
+149,2026-05,Lifestyle,UK,Steve Rose,2572,guardianbookshop
 149,2026-05,Lifestyle,UK,Steve Rose,2572,opinion
 149,2026-05,Lifestyle,UK,Steve Rose,2572,issues
 149,2026-05,Lifestyle,UK,Steve Rose,2572,raised
@@ -70493,7 +70498,8 @@ id,date,section,region,author,wordcount,word
 151,2025-11,News,UK,Robert Booth UK technology editor,747,highly
 151,2025-11,News,UK,Robert Booth UK technology editor,747,engaged
 151,2025-11,News,UK,Robert Booth UK technology editor,747,chatgpt
-151,2025-11,News,UK,Robert Booth UK technology editor,747,character.ai
+151,2025-11,News,UK,Robert Booth UK technology editor,747,character
+151,2025-11,News,UK,Robert Booth UK technology editor,747,ai
 151,2025-11,News,UK,Robert Booth UK technology editor,747,chatbots
 151,2025-11,News,UK,Robert Booth UK technology editor,747,treated
 151,2025-11,News,UK,Robert Booth UK technology editor,747,confidants
@@ -70688,7 +70694,8 @@ id,date,section,region,author,wordcount,word
 151,2025-11,News,UK,Robert Booth UK technology editor,747,email
 151,2025-11,News,UK,Robert Booth UK technology editor,747,pat
 151,2025-11,News,UK,Robert Booth UK technology editor,747,papyrus
-151,2025-11,News,UK,Robert Booth UK technology editor,747,uk.org
+151,2025-11,News,UK,Robert Booth UK technology editor,747,uk
+151,2025-11,News,UK,Robert Booth UK technology editor,747,org
 151,2025-11,News,UK,Robert Booth UK technology editor,747,uk
 151,2025-11,News,UK,Robert Booth UK technology editor,747,ireland
 151,2025-11,News,UK,Robert Booth UK technology editor,747,samaritans
@@ -70698,9 +70705,10 @@ id,date,section,region,author,wordcount,word
 151,2025-11,News,UK,Robert Booth UK technology editor,747,123
 151,2025-11,News,UK,Robert Booth UK technology editor,747,email
 151,2025-11,News,UK,Robert Booth UK technology editor,747,jo
-151,2025-11,News,UK,Robert Booth UK technology editor,747,samaritans.org
+151,2025-11,News,UK,Robert Booth UK technology editor,747,samaritans
+151,2025-11,News,UK,Robert Booth UK technology editor,747,org
 151,2025-11,News,UK,Robert Booth UK technology editor,747,jo
-151,2025-11,News,UK,Robert Booth UK technology editor,747,samaritans.ie
+151,2025-11,News,UK,Robert Booth UK technology editor,747,samaritans
 151,2025-11,News,UK,Robert Booth UK technology editor,747,988
 151,2025-11,News,UK,Robert Booth UK technology editor,747,suicide
 151,2025-11,News,UK,Robert Booth UK technology editor,747,amp
@@ -70720,7 +70728,8 @@ id,date,section,region,author,wordcount,word
 151,2025-11,News,UK,Robert Booth UK technology editor,747,international
 151,2025-11,News,UK,Robert Booth UK technology editor,747,helplines
 151,2025-11,News,UK,Robert Booth UK technology editor,747,found
-151,2025-11,News,UK,Robert Booth UK technology editor,747,befrienders.org
+151,2025-11,News,UK,Robert Booth UK technology editor,747,befrienders
+151,2025-11,News,UK,Robert Booth UK technology editor,747,org
 152,2026-04,News,UK,NA,602,read
 152,2026-04,News,UK,NA,602,sympathy
 152,2026-04,News,UK,NA,602,concerns
@@ -76247,7 +76256,7 @@ id,date,section,region,author,wordcount,word
 167,2026-05,Arts,UK,Ella Creamer,1178,support
 167,2026-05,Arts,UK,Ella Creamer,1178,guardian
 167,2026-05,Arts,UK,Ella Creamer,1178,copy
-167,2026-05,Arts,UK,Ella Creamer,1178,guardianbookshop.com
+167,2026-05,Arts,UK,Ella Creamer,1178,guardianbookshop
 167,2026-05,Arts,UK,Ella Creamer,1178,delivery
 167,2026-05,Arts,UK,Ella Creamer,1178,charges
 167,2026-05,Arts,UK,Ella Creamer,1178,apply
@@ -83198,7 +83207,7 @@ id,date,section,region,author,wordcount,word
 186,2025-09,Arts,UK,Steven Poole,721,support
 186,2025-09,Arts,UK,Steven Poole,721,guardian
 186,2025-09,Arts,UK,Steven Poole,721,copy
-186,2025-09,Arts,UK,Steven Poole,721,guardianbookshop.com
+186,2025-09,Arts,UK,Steven Poole,721,guardianbookshop
 186,2025-09,Arts,UK,Steven Poole,721,delivery
 186,2025-09,Arts,UK,Steven Poole,721,charges
 186,2025-09,Arts,UK,Steven Poole,721,apply
@@ -85774,7 +85783,7 @@ id,date,section,region,author,wordcount,word
 189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,runs
 189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,online
 189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,supermarket
-189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,ocado.com
+189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,ocado
 189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,joint
 189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,venture
 189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,marks
@@ -85798,14 +85807,14 @@ id,date,section,region,author,wordcount,word
 189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,waitrose
 189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,sold
 189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,online
-189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,ocado.com
+189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,ocado
 189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,asda
 189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,ocado’s
 189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,robot
 189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,warehouses
 189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,uk
 189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,sell
-189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,ocado.com
+189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,ocado
 189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,website
 189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,ocado’s
 189,2026-05,News,UK,Jasper Jolly and Sarah Butler,663,systems
@@ -88041,7 +88050,8 @@ id,date,section,region,author,wordcount,word
 195,2025-10,News,UK,Robert Booth UK technology editor,633,smartphone
 195,2025-10,News,UK,Robert Booth UK technology editor,633,app
 195,2025-10,News,UK,Robert Booth UK technology editor,633,called
-195,2025-10,News,UK,Robert Booth UK technology editor,633,gov.uk
+195,2025-10,News,UK,Robert Booth UK technology editor,633,gov
+195,2025-10,News,UK,Robert Booth UK technology editor,633,uk
 195,2025-10,News,UK,Robert Booth UK technology editor,633,login
 195,2025-10,News,UK,Robert Booth UK technology editor,633,government
 195,2025-10,News,UK,Robert Booth UK technology editor,633,previously
@@ -88053,12 +88063,14 @@ id,date,section,region,author,wordcount,word
 195,2025-10,News,UK,Robert Booth UK technology editor,633,held
 195,2025-10,News,UK,Robert Booth UK technology editor,633,app
 195,2025-10,News,UK,Robert Booth UK technology editor,633,called
-195,2025-10,News,UK,Robert Booth UK technology editor,633,gov.uk
+195,2025-10,News,UK,Robert Booth UK technology editor,633,gov
+195,2025-10,News,UK,Robert Booth UK technology editor,633,uk
 195,2025-10,News,UK,Robert Booth UK technology editor,633,wallet
 195,2025-10,News,UK,Robert Booth UK technology editor,633,transition
 195,2025-10,News,UK,Robert Booth UK technology editor,633,talking
 195,2025-10,News,UK,Robert Booth UK technology editor,633,login
-195,2025-10,News,UK,Robert Booth UK technology editor,633,gov.uk
+195,2025-10,News,UK,Robert Booth UK technology editor,633,gov
+195,2025-10,News,UK,Robert Booth UK technology editor,633,uk
 195,2025-10,News,UK,Robert Booth UK technology editor,633,wallet
 195,2025-10,News,UK,Robert Booth UK technology editor,633,government
 195,2025-10,News,UK,Robert Booth UK technology editor,633,issued
@@ -94680,7 +94692,7 @@ id,date,section,region,author,wordcount,word
 213,2025-12,News,UK,Anna Moore,1691,deepfakes
 213,2025-12,News,UK,Anna Moore,1691,created
 213,2025-12,News,UK,Anna Moore,1691,domain
-213,2025-12,News,UK,Anna Moore,1691,dpfks.com
+213,2025-12,News,UK,Anna Moore,1691,dpfks
 213,2025-12,News,UK,Anna Moore,1691,administrator
 213,2025-12,News,UK,Anna Moore,1691,carried
 213,2025-12,News,UK,Anna Moore,1691,username
@@ -94965,9 +94977,10 @@ id,date,section,region,author,wordcount,word
 213,2025-12,News,UK,Anna Moore,1691,123
 213,2025-12,News,UK,Anna Moore,1691,email
 213,2025-12,News,UK,Anna Moore,1691,jo
-213,2025-12,News,UK,Anna Moore,1691,samaritans.org
+213,2025-12,News,UK,Anna Moore,1691,samaritans
+213,2025-12,News,UK,Anna Moore,1691,org
 213,2025-12,News,UK,Anna Moore,1691,jo
-213,2025-12,News,UK,Anna Moore,1691,samaritans.ie
+213,2025-12,News,UK,Anna Moore,1691,samaritans
 213,2025-12,News,UK,Anna Moore,1691,call
 213,2025-12,News,UK,Anna Moore,1691,text
 213,2025-12,News,UK,Anna Moore,1691,988
@@ -94977,7 +94990,8 @@ id,date,section,region,author,wordcount,word
 213,2025-12,News,UK,Anna Moore,1691,lifeline
 213,2025-12,News,UK,Anna Moore,1691,988
 213,2025-12,News,UK,Anna Moore,1691,chat
-213,2025-12,News,UK,Anna Moore,1691,988lifeline.org
+213,2025-12,News,UK,Anna Moore,1691,988lifeline
+213,2025-12,News,UK,Anna Moore,1691,org
 213,2025-12,News,UK,Anna Moore,1691,australia
 213,2025-12,News,UK,Anna Moore,1691,crisis
 213,2025-12,News,UK,Anna Moore,1691,support
@@ -94989,7 +95003,8 @@ id,date,section,region,author,wordcount,word
 213,2025-12,News,UK,Anna Moore,1691,international
 213,2025-12,News,UK,Anna Moore,1691,helplines
 213,2025-12,News,UK,Anna Moore,1691,found
-213,2025-12,News,UK,Anna Moore,1691,befrienders.org
+213,2025-12,News,UK,Anna Moore,1691,befrienders
+213,2025-12,News,UK,Anna Moore,1691,org
 213,2025-12,News,UK,Anna Moore,1691,uk
 213,2025-12,News,UK,Anna Moore,1691,rape
 213,2025-12,News,UK,Anna Moore,1691,crisis
@@ -95027,9 +95042,11 @@ id,date,section,region,author,wordcount,word
 213,2025-12,News,UK,Anna Moore,1691,international
 213,2025-12,News,UK,Anna Moore,1691,helplines
 213,2025-12,News,UK,Anna Moore,1691,found
-213,2025-12,News,UK,Anna Moore,1691,ibiblio.org
+213,2025-12,News,UK,Anna Moore,1691,ibiblio
+213,2025-12,News,UK,Anna Moore,1691,org
 213,2025-12,News,UK,Anna Moore,1691,rcip
-213,2025-12,News,UK,Anna Moore,1691,internl.html
+213,2025-12,News,UK,Anna Moore,1691,internl
+213,2025-12,News,UK,Anna Moore,1691,html
 214,2026-05,News,UK,Angela Giuffrida in Rome,913,pope
 214,2026-05,News,UK,Angela Giuffrida in Rome,913,leo
 214,2026-05,News,UK,Angela Giuffrida in Rome,913,denounced
@@ -105767,9 +105784,11 @@ id,date,section,region,author,wordcount,word
 242,2025-09,News,AUS,Jordyn Beazley,955,international
 242,2025-09,News,AUS,Jordyn Beazley,955,helplines
 242,2025-09,News,AUS,Jordyn Beazley,955,found
-242,2025-09,News,AUS,Jordyn Beazley,955,ibiblio.org
+242,2025-09,News,AUS,Jordyn Beazley,955,ibiblio
+242,2025-09,News,AUS,Jordyn Beazley,955,org
 242,2025-09,News,AUS,Jordyn Beazley,955,rcip
-242,2025-09,News,AUS,Jordyn Beazley,955,internl.html
+242,2025-09,News,AUS,Jordyn Beazley,955,internl
+242,2025-09,News,AUS,Jordyn Beazley,955,html
 243,2026-05,News,UK,NA,760,parent
 243,2026-05,News,UK,NA,760,primary
 243,2026-05,News,UK,NA,760,schoolchildren
@@ -108663,7 +108682,8 @@ id,date,section,region,author,wordcount,word
 250,2026-04,News,UK,Robert Booth UK technology editor,679,creating
 250,2026-04,News,UK,Robert Booth UK technology editor,679,national
 250,2026-04,News,UK,Robert Booth UK technology editor,679,centre
-250,2026-04,News,UK,Robert Booth UK technology editor,679,police.ai
+250,2026-04,News,UK,Robert Booth UK technology editor,679,police
+250,2026-04,News,UK,Robert Booth UK technology editor,679,ai
 250,2026-04,News,UK,Robert Booth UK technology editor,679,115m
 250,2026-04,News,UK,Robert Booth UK technology editor,679,investment
 250,2026-04,News,UK,Robert Booth UK technology editor,679,create
@@ -116723,7 +116743,8 @@ id,date,section,region,author,wordcount,word
 274,2026-05,News,UK,Tobi Thomas Health and inequalities correspondent,543,patients
 274,2026-05,News,UK,Tobi Thomas Health and inequalities correspondent,543,trusted
 274,2026-05,News,UK,Tobi Thomas Health and inequalities correspondent,543,sources
-274,2026-05,News,UK,Tobi Thomas Health and inequalities correspondent,543,nhs.uk
+274,2026-05,News,UK,Tobi Thomas Health and inequalities correspondent,543,nhs
+274,2026-05,News,UK,Tobi Thomas Health and inequalities correspondent,543,uk
 274,2026-05,News,UK,Tobi Thomas Health and inequalities correspondent,543,contact
 274,2026-05,News,UK,Tobi Thomas Health and inequalities correspondent,543,healthcare
 274,2026-05,News,UK,Tobi Thomas Health and inequalities correspondent,543,professional
@@ -116908,7 +116929,7 @@ id,date,section,region,author,wordcount,word
 275,2026-02,News,UK,Sarah Butler,350,target
 275,2026-02,News,UK,Sarah Butler,350,approach
 275,2026-02,News,UK,Sarah Butler,350,chinese
-275,2026-02,News,UK,Sarah Butler,350,jd.com
+275,2026-02,News,UK,Sarah Butler,350,jd
 275,2026-02,News,UK,Sarah Butler,350,autumn
 276,2025-11,Opinion,AUS,Brigid Delaney,1112,recently
 276,2025-11,Opinion,AUS,Brigid Delaney,1112,pub
@@ -122385,7 +122406,7 @@ id,date,section,region,author,wordcount,word
 289,2026-04,News,UK,Clea Skopeliti,1040,newsletters
 289,2026-04,News,UK,Clea Skopeliti,1040,email
 289,2026-04,News,UK,Clea Skopeliti,1040,newsletters
-289,2026-04,News,UK,Clea Skopeliti,1040,theguardian.com
+289,2026-04,News,UK,Clea Skopeliti,1040,theguardian
 290,2026-03,News,UK,Heather Stewart Economics editor,723,nhs
 290,2026-03,News,UK,Heather Stewart Economics editor,723,ministry
 290,2026-03,News,UK,Heather Stewart Economics editor,723,defence
@@ -130976,8 +130997,9 @@ id,date,section,region,author,wordcount,word
 312,2026-04,News,AUS,Catie McLeod,1292,declined
 312,2026-04,News,AUS,Catie McLeod,1292,comment
 312,2026-04,News,AUS,Catie McLeod,1292,contact
-312,2026-04,News,AUS,Catie McLeod,1292,catie.mcleod
-312,2026-04,News,AUS,Catie McLeod,1292,theguardian.com
+312,2026-04,News,AUS,Catie McLeod,1292,catie
+312,2026-04,News,AUS,Catie McLeod,1292,mcleod
+312,2026-04,News,AUS,Catie McLeod,1292,theguardian
 313,2026-05,News,UK,"Leyland Cecco in Newmarket, Canada",1289,canadian
 313,2026-05,News,UK,"Leyland Cecco in Newmarket, Canada",1289,mailed
 313,2026-05,News,UK,"Leyland Cecco in Newmarket, Canada",1289,suicide
@@ -131559,7 +131581,8 @@ id,date,section,region,author,wordcount,word
 313,2026-05,News,UK,"Leyland Cecco in Newmarket, Canada",1289,lifeline
 313,2026-05,News,UK,"Leyland Cecco in Newmarket, Canada",1289,988
 313,2026-05,News,UK,"Leyland Cecco in Newmarket, Canada",1289,chat
-313,2026-05,News,UK,"Leyland Cecco in Newmarket, Canada",1289,988lifeline.org
+313,2026-05,News,UK,"Leyland Cecco in Newmarket, Canada",1289,988lifeline
+313,2026-05,News,UK,"Leyland Cecco in Newmarket, Canada",1289,org
 313,2026-05,News,UK,"Leyland Cecco in Newmarket, Canada",1289,text
 313,2026-05,News,UK,"Leyland Cecco in Newmarket, Canada",1289,home
 313,2026-05,News,UK,"Leyland Cecco in Newmarket, Canada",1289,741741
@@ -131577,7 +131600,8 @@ id,date,section,region,author,wordcount,word
 313,2026-05,News,UK,"Leyland Cecco in Newmarket, Canada",1289,international
 313,2026-05,News,UK,"Leyland Cecco in Newmarket, Canada",1289,helplines
 313,2026-05,News,UK,"Leyland Cecco in Newmarket, Canada",1289,found
-313,2026-05,News,UK,"Leyland Cecco in Newmarket, Canada",1289,befrienders.org
+313,2026-05,News,UK,"Leyland Cecco in Newmarket, Canada",1289,befrienders
+313,2026-05,News,UK,"Leyland Cecco in Newmarket, Canada",1289,org
 314,2026-05,Arts,UK,Ian McQuaid,1357,didn’t
 314,2026-05,Arts,UK,Ian McQuaid,1357,plan
 314,2026-05,Arts,UK,Ian McQuaid,1357,eurovision
@@ -135416,7 +135440,6 @@ id,date,section,region,author,wordcount,word
 321,2026-02,News,US,Jason Wilson,2239,matson
 321,2026-02,News,US,Jason Wilson,2239,inviting
 321,2026-02,News,US,Jason Wilson,2239,digerati
-321,2026-02,News,US,Jason Wilson,2239,i.e
 321,2026-02,News,US,Jason Wilson,2239,usual
 321,2026-02,News,US,Jason Wilson,2239,guests
 321,2026-02,News,US,Jason Wilson,2239,annual
@@ -139248,7 +139271,7 @@ id,date,section,region,author,wordcount,word
 329,2025-08,Opinion,UK,"Sumaiya Motara, Rukanah Mogra, Frances Briggs, Saranka Maheswaran, Iman Khan and Nimrah Tariq",1957,2025
 329,2025-08,Opinion,UK,"Sumaiya Motara, Rukanah Mogra, Frances Briggs, Saranka Maheswaran, Iman Khan and Nimrah Tariq",1957,iteration
 329,2025-08,Opinion,UK,"Sumaiya Motara, Rukanah Mogra, Frances Briggs, Saranka Maheswaran, Iman Khan and Nimrah Tariq",1957,annual
-329,2025-08,Opinion,UK,"Sumaiya Motara, Rukanah Mogra, Frances Briggs, Saranka Maheswaran, Iman Khan and Nimrah Tariq",1957,match.com
+329,2025-08,Opinion,UK,"Sumaiya Motara, Rukanah Mogra, Frances Briggs, Saranka Maheswaran, Iman Khan and Nimrah Tariq",1957,match
 329,2025-08,Opinion,UK,"Sumaiya Motara, Rukanah Mogra, Frances Briggs, Saranka Maheswaran, Iman Khan and Nimrah Tariq",1957,singles
 329,2025-08,Opinion,UK,"Sumaiya Motara, Rukanah Mogra, Frances Briggs, Saranka Maheswaran, Iman Khan and Nimrah Tariq",1957,america
 329,2025-08,Opinion,UK,"Sumaiya Motara, Rukanah Mogra, Frances Briggs, Saranka Maheswaran, Iman Khan and Nimrah Tariq",1957,study
@@ -142662,7 +142685,7 @@ id,date,section,region,author,wordcount,word
 339,2026-05,Arts,US,Hannah Harris Green,806,support
 339,2026-05,Arts,US,Hannah Harris Green,806,guardian
 339,2026-05,Arts,US,Hannah Harris Green,806,copy
-339,2026-05,Arts,US,Hannah Harris Green,806,guardianbookshop.com
+339,2026-05,Arts,US,Hannah Harris Green,806,guardianbookshop
 339,2026-05,Arts,US,Hannah Harris Green,806,delivery
 339,2026-05,Arts,US,Hannah Harris Green,806,charges
 339,2026-05,Arts,US,Hannah Harris Green,806,apply
@@ -159204,9 +159227,10 @@ id,date,section,region,author,wordcount,word
 385,2025-08,News,UK,Sarah Johnson,1059,123
 385,2025-08,News,UK,Sarah Johnson,1059,emailing
 385,2025-08,News,UK,Sarah Johnson,1059,jo
-385,2025-08,News,UK,Sarah Johnson,1059,samaritans.org
+385,2025-08,News,UK,Sarah Johnson,1059,samaritans
+385,2025-08,News,UK,Sarah Johnson,1059,org
 385,2025-08,News,UK,Sarah Johnson,1059,jo
-385,2025-08,News,UK,Sarah Johnson,1059,samaritans.ie
+385,2025-08,News,UK,Sarah Johnson,1059,samaritans
 385,2025-08,News,UK,Sarah Johnson,1059,national
 385,2025-08,News,UK,Sarah Johnson,1059,suicide
 385,2025-08,News,UK,Sarah Johnson,1059,prevention
@@ -159226,7 +159250,8 @@ id,date,section,region,author,wordcount,word
 385,2025-08,News,UK,Sarah Johnson,1059,international
 385,2025-08,News,UK,Sarah Johnson,1059,helplines
 385,2025-08,News,UK,Sarah Johnson,1059,found
-385,2025-08,News,UK,Sarah Johnson,1059,befrienders.org
+385,2025-08,News,UK,Sarah Johnson,1059,befrienders
+385,2025-08,News,UK,Sarah Johnson,1059,org
 386,2026-02,News,UK,Robert Booth UK technology editor,645,scotland
 386,2026-02,News,UK,Robert Booth UK technology editor,645,yard
 386,2026-02,News,UK,Robert Booth UK technology editor,645,ai
@@ -162112,7 +162137,7 @@ id,date,section,region,author,wordcount,word
 393,2025-08,Arts,UK,John Self,1169,support
 393,2025-08,Arts,UK,John Self,1169,guardian
 393,2025-08,Arts,UK,John Self,1169,copy
-393,2025-08,Arts,UK,John Self,1169,guardianbookshop.com
+393,2025-08,Arts,UK,John Self,1169,guardianbookshop
 393,2025-08,Arts,UK,John Self,1169,delivery
 393,2025-08,Arts,UK,John Self,1169,charges
 393,2025-08,Arts,UK,John Self,1169,apply
@@ -170088,7 +170113,8 @@ id,date,section,region,author,wordcount,word
 412,2025-12,News,US,Blake Montgomery,1576,germany
 412,2025-12,News,US,Blake Montgomery,1576,tools
 412,2025-12,News,US,Blake Montgomery,1576,wahlweise
-412,2025-12,News,US,Blake Montgomery,1576,wahl.chat
+412,2025-12,News,US,Blake Montgomery,1576,wahl
+412,2025-12,News,US,Blake Montgomery,1576,chat
 412,2025-12,News,US,Blake Montgomery,1576,ai
 412,2025-12,News,US,Blake Montgomery,1576,infused
 412,2025-12,News,US,Blake Montgomery,1576,offshoots
@@ -177645,7 +177671,6 @@ id,date,section,region,author,wordcount,word
 445,2025-12,News,US,Callum Jones and agencies,532,supply
 445,2025-12,News,US,Callum Jones and agencies,532,ensure
 445,2025-12,News,US,Callum Jones and agencies,532,america’s
-445,2025-12,News,US,Callum Jones and agencies,532,a.i
 445,2025-12,News,US,Callum Jones and agencies,532,supremacy
 445,2025-12,News,US,Callum Jones and agencies,532,revive
 445,2025-12,News,US,Callum Jones and agencies,532,manufacturing
@@ -178606,7 +178631,8 @@ id,date,section,region,author,wordcount,word
 450,2026-03,News,UK,Daniel Boffey Chief reporter,1197,gorman
 450,2026-03,News,UK,Daniel Boffey Chief reporter,1197,chief
 450,2026-03,News,UK,Daniel Boffey Chief reporter,1197,executive
-450,2026-03,News,UK,Daniel Boffey Chief reporter,1197,zephr.xyz
+450,2026-03,News,UK,Daniel Boffey Chief reporter,1197,zephr
+450,2026-03,News,UK,Daniel Boffey Chief reporter,1197,xyz
 450,2026-03,News,UK,Daniel Boffey Chief reporter,1197,technology
 450,2026-03,News,UK,Daniel Boffey Chief reporter,1197,firm
 450,2026-03,News,UK,Daniel Boffey Chief reporter,1197,contractor
@@ -183381,7 +183407,8 @@ id,date,section,region,author,wordcount,word
 467,2026-03,Opinion,UK,Rutger Bregman,978,scale
 467,2026-03,Opinion,UK,Rutger Bregman,978,political
 467,2026-03,Opinion,UK,Rutger Bregman,978,earthquake
-467,2026-03,Opinion,UK,Rutger Bregman,978,quitgpt.org
+467,2026-03,Opinion,UK,Rutger Bregman,978,quitgpt
+467,2026-03,Opinion,UK,Rutger Bregman,978,org
 467,2026-03,Opinion,UK,Rutger Bregman,978,cancel
 467,2026-03,Opinion,UK,Rutger Bregman,978,subscription
 467,2026-03,Opinion,UK,Rutger Bregman,978,free
@@ -183647,7 +183674,7 @@ id,date,section,region,author,wordcount,word
 468,2026-01,News,US,Dara Kerr,543,monteiro
 468,2026-01,News,US,Dara Kerr,543,senior
 468,2026-01,News,US,Dara Kerr,543,analyst
-468,2026-01,News,US,Dara Kerr,543,investing.com
+468,2026-01,News,US,Dara Kerr,543,investing
 468,2026-01,News,US,Dara Kerr,543,wall
 468,2026-01,News,US,Dara Kerr,543,street
 468,2026-01,News,US,Dara Kerr,543,overly
@@ -189079,8 +189106,9 @@ id,date,section,region,author,wordcount,word
 507,2025-12,News,AUS,Josh Taylor Technology reporter,654,privacy
 507,2025-12,News,AUS,Josh Taylor Technology reporter,654,reasons
 507,2025-12,News,AUS,Josh Taylor Technology reporter,654,email
-507,2025-12,News,AUS,Josh Taylor Technology reporter,654,josh.taylor
-507,2025-12,News,AUS,Josh Taylor Technology reporter,654,theguardian.com
+507,2025-12,News,AUS,Josh Taylor Technology reporter,654,josh
+507,2025-12,News,AUS,Josh Taylor Technology reporter,654,taylor
+507,2025-12,News,AUS,Josh Taylor Technology reporter,654,theguardian
 507,2025-12,News,AUS,Josh Taylor Technology reporter,654,article
 507,2025-12,News,AUS,Josh Taylor Technology reporter,654,amended
 507,2025-12,News,AUS,Josh Taylor Technology reporter,654,9
@@ -193593,7 +193621,7 @@ id,date,section,region,author,wordcount,word
 529,2026-05,Opinion,US,Arwa Mahdawi,1250,subject
 529,2026-05,Opinion,US,Arwa Mahdawi,1250,flock
 529,2026-05,Opinion,US,Arwa Mahdawi,1250,search
-529,2026-05,Opinion,US,Arwa Mahdawi,1250,haveibeenflocked.com
+529,2026-05,Opinion,US,Arwa Mahdawi,1250,haveibeenflocked
 529,2026-05,Opinion,US,Arwa Mahdawi,1250,capturing
 529,2026-05,Opinion,US,Arwa Mahdawi,1250,driver
 529,2026-05,Opinion,US,Arwa Mahdawi,1250,data
@@ -193723,7 +193751,7 @@ id,date,section,region,author,wordcount,word
 529,2026-05,Opinion,US,Arwa Mahdawi,1250,searched
 529,2026-05,Opinion,US,Arwa Mahdawi,1250,license
 529,2026-05,Opinion,US,Arwa Mahdawi,1250,plate
-529,2026-05,Opinion,US,Arwa Mahdawi,1250,haveibeenflocked.com
+529,2026-05,Opinion,US,Arwa Mahdawi,1250,haveibeenflocked
 529,2026-05,Opinion,US,Arwa Mahdawi,1250,i’m
 529,2026-05,Opinion,US,Arwa Mahdawi,1250,imagine
 529,2026-05,Opinion,US,Arwa Mahdawi,1250,victims
@@ -197304,7 +197332,7 @@ id,date,section,region,author,wordcount,word
 554,2025-10,News,UK,Julia Kollewe,4147,chief
 554,2025-10,News,UK,Julia Kollewe,4147,market
 554,2025-10,News,UK,Julia Kollewe,4147,strategist
-554,2025-10,News,UK,Julia Kollewe,4147,b.riley
+554,2025-10,News,UK,Julia Kollewe,4147,riley
 554,2025-10,News,UK,Julia Kollewe,4147,wealth
 554,2025-10,News,UK,Julia Kollewe,4147,management
 554,2025-10,News,UK,Julia Kollewe,4147,told
@@ -198190,7 +198218,6 @@ id,date,section,region,author,wordcount,word
 554,2025-10,News,UK,Julia Kollewe,4147,trump’s
 554,2025-10,News,UK,Julia Kollewe,4147,campaign
 554,2025-10,News,UK,Julia Kollewe,4147,anthem
-554,2025-10,News,UK,Julia Kollewe,4147,y.m.c.a
 554,2025-10,News,UK,Julia Kollewe,4147,stepped
 554,2025-10,News,UK,Julia Kollewe,4147,air
 554,2025-10,News,UK,Julia Kollewe,4147,force
@@ -204211,7 +204238,7 @@ id,date,section,region,author,wordcount,word
 587,2026-02,Arts,UK,Steven Poole,744,guardian
 587,2026-02,Arts,UK,Steven Poole,744,buy
 587,2026-02,Arts,UK,Steven Poole,744,copy
-587,2026-02,Arts,UK,Steven Poole,744,guardianbookshop.com
+587,2026-02,Arts,UK,Steven Poole,744,guardianbookshop
 587,2026-02,Arts,UK,Steven Poole,744,delivery
 587,2026-02,Arts,UK,Steven Poole,744,charges
 587,2026-02,Arts,UK,Steven Poole,744,apply
@@ -206393,7 +206420,8 @@ id,date,section,region,author,wordcount,word
 609,2026-01,News,UK,Robert Booth UK technology editor,711,tool
 609,2026-01,News,UK,Robert Booth UK technology editor,711,public
 609,2026-01,News,UK,Robert Booth UK technology editor,711,services
-609,2026-01,News,UK,Robert Booth UK technology editor,711,gov.uk
+609,2026-01,News,UK,Robert Booth UK technology editor,711,gov
+609,2026-01,News,UK,Robert Booth UK technology editor,711,uk
 609,2026-01,News,UK,Robert Booth UK technology editor,711,starting
 609,2026-01,News,UK,Robert Booth UK technology editor,711,model
 609,2026-01,News,UK,Robert Booth UK technology editor,711,jobseekers
@@ -207295,7 +207323,8 @@ id,date,section,region,author,wordcount,word
 613,2025-06,News,UK,Archie Bland,2574,iran
 613,2025-06,News,UK,Archie Bland,2574,expert
 613,2025-06,News,UK,Archie Bland,2574,editor
-613,2025-06,News,UK,Archie Bland,2574,amwaj.media
+613,2025-06,News,UK,Archie Bland,2574,amwaj
+613,2025-06,News,UK,Archie Bland,2574,media
 613,2025-06,News,UK,Archie Bland,2574,scenarios
 613,2025-06,News,UK,Archie Bland,2574,unfold
 613,2025-06,News,UK,Archie Bland,2574,headlines
@@ -207602,7 +207631,8 @@ id,date,section,region,author,wordcount,word
 613,2025-06,News,UK,Archie Bland,2574,personnel
 613,2025-06,News,UK,Archie Bland,2574,approach
 613,2025-06,News,UK,Archie Bland,2574,reflect
-613,2025-06,News,UK,Archie Bland,2574,amwaj.media’s
+613,2025-06,News,UK,Archie Bland,2574,amwaj
+613,2025-06,News,UK,Archie Bland,2574,media’s
 613,2025-06,News,UK,Archie Bland,2574,reporting
 613,2025-06,News,UK,Archie Bland,2574,claims
 613,2025-06,News,UK,Archie Bland,2574,tehran
@@ -214494,7 +214524,8 @@ id,date,section,region,author,wordcount,word
 636,2025-11,Opinion,US,Nathan E Sanders and Bruce Schneier,1843,ai
 636,2025-11,Opinion,US,Nathan E Sanders and Bruce Schneier,1843,system
 636,2025-11,Opinion,US,Nathan E Sanders and Bruce Schneier,1843,called
-636,2025-11,Opinion,US,Nathan E Sanders and Bruce Schneier,1843,wahl.chat
+636,2025-11,Opinion,US,Nathan E Sanders and Bruce Schneier,1843,wahl
+636,2025-11,Opinion,US,Nathan E Sanders and Bruce Schneier,1843,chat
 636,2025-11,Opinion,US,Nathan E Sanders and Bruce Schneier,1843,tool
 636,2025-11,Opinion,US,Nathan E Sanders and Bruce Schneier,1843,"150,000"
 636,2025-11,Opinion,US,Nathan E Sanders and Bruce Schneier,1843,people
@@ -218709,8 +218740,9 @@ id,date,section,region,author,wordcount,word
 659,2025-10,News,UK,Anna Tims,363,answer
 659,2025-10,News,UK,Anna Tims,363,individually
 659,2025-10,News,UK,Anna Tims,363,email
-659,2025-10,News,UK,Anna Tims,363,consumer.champions
-659,2025-10,News,UK,Anna Tims,363,theguardian.com
+659,2025-10,News,UK,Anna Tims,363,consumer
+659,2025-10,News,UK,Anna Tims,363,champions
+659,2025-10,News,UK,Anna Tims,363,theguardian
 659,2025-10,News,UK,Anna Tims,363,write
 659,2025-10,News,UK,Anna Tims,363,consumer
 659,2025-10,News,UK,Anna Tims,363,champions
@@ -234265,7 +234297,7 @@ id,date,section,region,author,wordcount,word
 738,2026-03,Lifestyle,UK,Anna Moore,2515,project
 738,2026-03,Lifestyle,UK,Anna Moore,2515,contacted
 738,2026-03,Lifestyle,UK,Anna Moore,2515,thehumanlineproject
-738,2026-03,Lifestyle,UK,Anna Moore,2515,gmail.com
+738,2026-03,Lifestyle,UK,Anna Moore,2515,gmail
 738,2026-03,Lifestyle,UK,Anna Moore,2515,uk
 738,2026-03,Lifestyle,UK,Anna Moore,2515,ireland
 738,2026-03,Lifestyle,UK,Anna Moore,2515,samaritans
@@ -234275,9 +234307,10 @@ id,date,section,region,author,wordcount,word
 738,2026-03,Lifestyle,UK,Anna Moore,2515,123
 738,2026-03,Lifestyle,UK,Anna Moore,2515,email
 738,2026-03,Lifestyle,UK,Anna Moore,2515,jo
-738,2026-03,Lifestyle,UK,Anna Moore,2515,samaritans.org
+738,2026-03,Lifestyle,UK,Anna Moore,2515,samaritans
+738,2026-03,Lifestyle,UK,Anna Moore,2515,org
 738,2026-03,Lifestyle,UK,Anna Moore,2515,jo
-738,2026-03,Lifestyle,UK,Anna Moore,2515,samaritans.ie
+738,2026-03,Lifestyle,UK,Anna Moore,2515,samaritans
 738,2026-03,Lifestyle,UK,Anna Moore,2515,call
 738,2026-03,Lifestyle,UK,Anna Moore,2515,text
 738,2026-03,Lifestyle,UK,Anna Moore,2515,988
@@ -234287,7 +234320,8 @@ id,date,section,region,author,wordcount,word
 738,2026-03,Lifestyle,UK,Anna Moore,2515,lifeline
 738,2026-03,Lifestyle,UK,Anna Moore,2515,988
 738,2026-03,Lifestyle,UK,Anna Moore,2515,chat
-738,2026-03,Lifestyle,UK,Anna Moore,2515,988lifeline.org
+738,2026-03,Lifestyle,UK,Anna Moore,2515,988lifeline
+738,2026-03,Lifestyle,UK,Anna Moore,2515,org
 738,2026-03,Lifestyle,UK,Anna Moore,2515,australia
 738,2026-03,Lifestyle,UK,Anna Moore,2515,crisis
 738,2026-03,Lifestyle,UK,Anna Moore,2515,support
@@ -234299,7 +234333,8 @@ id,date,section,region,author,wordcount,word
 738,2026-03,Lifestyle,UK,Anna Moore,2515,international
 738,2026-03,Lifestyle,UK,Anna Moore,2515,helplines
 738,2026-03,Lifestyle,UK,Anna Moore,2515,found
-738,2026-03,Lifestyle,UK,Anna Moore,2515,befrienders.org
+738,2026-03,Lifestyle,UK,Anna Moore,2515,befrienders
+738,2026-03,Lifestyle,UK,Anna Moore,2515,org
 738,2026-03,Lifestyle,UK,Anna Moore,2515,opinion
 738,2026-03,Lifestyle,UK,Anna Moore,2515,issues
 738,2026-03,Lifestyle,UK,Anna Moore,2515,raised
@@ -245065,7 +245100,8 @@ id,date,section,region,author,wordcount,word
 807,2026-04,Arts,UK,Phil Beard,390,anja
 809,2025-10,News,US,Johana Bhuiyan,693,chatbot
 809,2025-10,News,US,Johana Bhuiyan,693,company
-809,2025-10,News,US,Johana Bhuiyan,693,character.ai
+809,2025-10,News,US,Johana Bhuiyan,693,character
+809,2025-10,News,US,Johana Bhuiyan,693,ai
 809,2025-10,News,US,Johana Bhuiyan,693,ban
 809,2025-10,News,US,Johana Bhuiyan,693,users
 809,2025-10,News,US,Johana Bhuiyan,693,18
@@ -245151,20 +245187,23 @@ id,date,section,region,author,wordcount,word
 809,2025-10,News,US,Johana Bhuiyan,693,attachment
 809,2025-10,News,US,Johana Bhuiyan,693,character
 809,2025-10,News,US,Johana Bhuiyan,693,created
-809,2025-10,News,US,Johana Bhuiyan,693,character.ai
+809,2025-10,News,US,Johana Bhuiyan,693,character
+809,2025-10,News,US,Johana Bhuiyan,693,ai
 809,2025-10,News,US,Johana Bhuiyan,693,family
 809,2025-10,News,US,Johana Bhuiyan,693,laid
 809,2025-10,News,US,Johana Bhuiyan,693,blame
 809,2025-10,News,US,Johana Bhuiyan,693,death
 809,2025-10,News,US,Johana Bhuiyan,693,feet
-809,2025-10,News,US,Johana Bhuiyan,693,character.ai
+809,2025-10,News,US,Johana Bhuiyan,693,character
+809,2025-10,News,US,Johana Bhuiyan,693,ai
 809,2025-10,News,US,Johana Bhuiyan,693,argued
 809,2025-10,News,US,Johana Bhuiyan,693,technology
 809,2025-10,News,US,Johana Bhuiyan,693,dangerous
 809,2025-10,News,US,Johana Bhuiyan,693,untested
 809,2025-10,News,US,Johana Bhuiyan,693,families
 809,2025-10,News,US,Johana Bhuiyan,693,sued
-809,2025-10,News,US,Johana Bhuiyan,693,character.ai
+809,2025-10,News,US,Johana Bhuiyan,693,character
+809,2025-10,News,US,Johana Bhuiyan,693,ai
 809,2025-10,News,US,Johana Bhuiyan,693,similar
 809,2025-10,News,US,Johana Bhuiyan,693,allegations
 809,2025-10,News,US,Johana Bhuiyan,693,earlier
@@ -245186,7 +245225,8 @@ id,date,section,region,author,wordcount,word
 809,2025-10,News,US,Johana Bhuiyan,693,relationships
 809,2025-10,News,US,Johana Bhuiyan,693,chatbots
 809,2025-10,News,US,Johana Bhuiyan,693,sweeping
-809,2025-10,News,US,Johana Bhuiyan,693,character.ai
+809,2025-10,News,US,Johana Bhuiyan,693,character
+809,2025-10,News,US,Johana Bhuiyan,693,ai
 809,2025-10,News,US,Johana Bhuiyan,693,plans
 809,2025-10,News,US,Johana Bhuiyan,693,roll
 809,2025-10,News,US,Johana Bhuiyan,693,25
@@ -245215,7 +245255,8 @@ id,date,section,region,author,wordcount,word
 809,2025-10,News,US,Johana Bhuiyan,693,company
 809,2025-10,News,US,Johana Bhuiyan,693,wrote
 809,2025-10,News,US,Johana Bhuiyan,693,announcement
-809,2025-10,News,US,Johana Bhuiyan,693,character.ai
+809,2025-10,News,US,Johana Bhuiyan,693,character
+809,2025-10,News,US,Johana Bhuiyan,693,ai
 809,2025-10,News,US,Johana Bhuiyan,693,isn’t
 809,2025-10,News,US,Johana Bhuiyan,693,company
 809,2025-10,News,US,Johana Bhuiyan,693,facing
@@ -245328,7 +245369,8 @@ id,date,section,region,author,wordcount,word
 809,2025-10,News,US,Johana Bhuiyan,693,companions
 809,2025-10,News,US,Johana Bhuiyan,693,found
 809,2025-10,News,US,Johana Bhuiyan,693,created
-809,2025-10,News,US,Johana Bhuiyan,693,character.ai
+809,2025-10,News,US,Johana Bhuiyan,693,character
+809,2025-10,News,US,Johana Bhuiyan,693,ai
 809,2025-10,News,US,Johana Bhuiyan,693,require
 809,2025-10,News,US,Johana Bhuiyan,693,companies
 809,2025-10,News,US,Johana Bhuiyan,693,implement
@@ -245371,7 +245413,8 @@ id,date,section,region,author,wordcount,word
 809,2025-10,News,US,Johana Bhuiyan,693,lifeline
 809,2025-10,News,US,Johana Bhuiyan,693,988
 809,2025-10,News,US,Johana Bhuiyan,693,chat
-809,2025-10,News,US,Johana Bhuiyan,693,988lifeline.org
+809,2025-10,News,US,Johana Bhuiyan,693,988lifeline
+809,2025-10,News,US,Johana Bhuiyan,693,org
 809,2025-10,News,US,Johana Bhuiyan,693,text
 809,2025-10,News,US,Johana Bhuiyan,693,home
 809,2025-10,News,US,Johana Bhuiyan,693,741741
@@ -245390,7 +245433,8 @@ id,date,section,region,author,wordcount,word
 809,2025-10,News,US,Johana Bhuiyan,693,email
 809,2025-10,News,US,Johana Bhuiyan,693,pat
 809,2025-10,News,US,Johana Bhuiyan,693,papyrus
-809,2025-10,News,US,Johana Bhuiyan,693,uk.org
+809,2025-10,News,US,Johana Bhuiyan,693,uk
+809,2025-10,News,US,Johana Bhuiyan,693,org
 809,2025-10,News,US,Johana Bhuiyan,693,uk
 809,2025-10,News,US,Johana Bhuiyan,693,ireland
 809,2025-10,News,US,Johana Bhuiyan,693,samaritans
@@ -245400,9 +245444,10 @@ id,date,section,region,author,wordcount,word
 809,2025-10,News,US,Johana Bhuiyan,693,123
 809,2025-10,News,US,Johana Bhuiyan,693,email
 809,2025-10,News,US,Johana Bhuiyan,693,jo
-809,2025-10,News,US,Johana Bhuiyan,693,samaritans.org
+809,2025-10,News,US,Johana Bhuiyan,693,samaritans
+809,2025-10,News,US,Johana Bhuiyan,693,org
 809,2025-10,News,US,Johana Bhuiyan,693,jo
-809,2025-10,News,US,Johana Bhuiyan,693,samaritans.ie
+809,2025-10,News,US,Johana Bhuiyan,693,samaritans
 809,2025-10,News,US,Johana Bhuiyan,693,australia
 809,2025-10,News,US,Johana Bhuiyan,693,crisis
 809,2025-10,News,US,Johana Bhuiyan,693,support
@@ -245414,7 +245459,8 @@ id,date,section,region,author,wordcount,word
 809,2025-10,News,US,Johana Bhuiyan,693,international
 809,2025-10,News,US,Johana Bhuiyan,693,helplines
 809,2025-10,News,US,Johana Bhuiyan,693,found
-809,2025-10,News,US,Johana Bhuiyan,693,befrienders.org
+809,2025-10,News,US,Johana Bhuiyan,693,befrienders
+809,2025-10,News,US,Johana Bhuiyan,693,org
 810,2026-03,Sport,UK,Paul MacInnes in Cortina,307,team
 810,2026-03,Sport,UK,Paul MacInnes in Cortina,307,ukraine
 810,2026-03,Sport,UK,Paul MacInnes in Cortina,307,hit
@@ -248648,7 +248694,7 @@ id,date,section,region,author,wordcount,word
 823,2026-02,Arts,UK,Edward Posnett,1228,support
 823,2026-02,Arts,UK,Edward Posnett,1228,guardian
 823,2026-02,Arts,UK,Edward Posnett,1228,copy
-823,2026-02,Arts,UK,Edward Posnett,1228,guardianbookshop.com
+823,2026-02,Arts,UK,Edward Posnett,1228,guardianbookshop
 826,2025-08,News,US,Blake Montgomery in New York,460,government
 826,2025-08,News,US,Blake Montgomery in New York,460,pursuing
 826,2025-08,News,US,Blake Montgomery in New York,460,stake
@@ -253684,7 +253730,7 @@ id,date,section,region,author,wordcount,word
 856,2025-12,Lifestyle,UK,NA,82,questions
 856,2025-12,Lifestyle,UK,NA,82,send
 856,2025-12,Lifestyle,UK,NA,82,nq
-856,2025-12,Lifestyle,UK,NA,82,theguardian.com
+856,2025-12,Lifestyle,UK,NA,82,theguardian
 856,2025-12,Lifestyle,UK,NA,82,selection
 856,2025-12,Lifestyle,UK,NA,82,published
 856,2025-12,Lifestyle,UK,NA,82,sunday
@@ -255987,7 +256033,6 @@ id,date,section,region,author,wordcount,word
 866,2025-09,News,AUS,Nick Evershed and Josh Nicholas,1705,inference
 866,2025-09,News,AUS,Nick Evershed and Josh Nicholas,1705,difficult
 866,2025-09,News,AUS,Nick Evershed and Josh Nicholas,1705,situations
-866,2025-09,News,AUS,Nick Evershed and Josh Nicholas,1705,e.g
 866,2025-09,News,AUS,Nick Evershed and Josh Nicholas,1705,migrants
 866,2025-09,News,AUS,Nick Evershed and Josh Nicholas,1705,remote
 866,2025-09,News,AUS,Nick Evershed and Josh Nicholas,1705,nations
@@ -256590,12 +256635,10 @@ id,date,section,region,author,wordcount,word
 872,2025-08,News,AUS,Josh Taylor Technology reporter,856,age
 872,2025-08,News,AUS,Josh Taylor Technology reporter,856,assurance
 872,2025-08,News,AUS,Josh Taylor Technology reporter,856,method
-872,2025-08,News,AUS,Josh Taylor Technology reporter,856,e.g
 872,2025-08,News,AUS,Josh Taylor Technology reporter,856,age
 872,2025-08,News,AUS,Josh Taylor Technology reporter,856,estimation
 872,2025-08,News,AUS,Josh Taylor Technology reporter,856,definitive
 872,2025-08,News,AUS,Josh Taylor Technology reporter,856,method
-872,2025-08,News,AUS,Josh Taylor Technology reporter,856,e.g
 872,2025-08,News,AUS,Josh Taylor Technology reporter,856,document
 872,2025-08,News,AUS,Josh Taylor Technology reporter,856,based
 872,2025-08,News,AUS,Josh Taylor Technology reporter,856,verification
@@ -260908,7 +260951,6 @@ id,date,section,region,author,wordcount,word
 893,2026-03,Opinion,US,Austin Sarat,1017,foot
 893,2026-03,Opinion,US,Austin Sarat,1017,collage
 893,2026-03,Opinion,US,Austin Sarat,1017,selfies
-893,2026-03,Opinion,US,Austin Sarat,1017,k.g.m
 893,2026-03,Opinion,US,Austin Sarat,1017,posted
 893,2026-03,Opinion,US,Austin Sarat,1017,instagram
 893,2026-03,Opinion,US,Austin Sarat,1017,beauty
@@ -262265,7 +262307,8 @@ id,date,section,region,author,wordcount,word
 896,2026-01,Arts,UK,Ryan Gilbey,1377,empty
 896,2026-01,Arts,UK,Ryan Gilbey,1377,2026
 896,2026-01,Arts,UK,Ryan Gilbey,1377,ran
-896,2026-01,Arts,UK,Ryan Gilbey,1377,film.factory
+896,2026-01,Arts,UK,Ryan Gilbey,1377,film
+896,2026-01,Arts,UK,Ryan Gilbey,1377,factory
 896,2026-01,Arts,UK,Ryan Gilbey,1377,sarajevo
 896,2026-01,Arts,UK,Ryan Gilbey,1377,film
 896,2026-01,Arts,UK,Ryan Gilbey,1377,school
@@ -273709,7 +273752,7 @@ id,date,section,region,author,wordcount,word
 945,2026-02,Lifestyle,UK,Sian Lewis,3618,shares
 945,2026-02,Lifestyle,UK,Sian Lewis,3618,adventures
 945,2026-02,Lifestyle,UK,Sian Lewis,3618,sianannalewis
-945,2026-02,Lifestyle,UK,Sian Lewis,3618,thegirloutdoors.com
+945,2026-02,Lifestyle,UK,Sian Lewis,3618,thegirloutdoors
 945,2026-02,Lifestyle,UK,Sian Lewis,3618,article
 945,2026-02,Lifestyle,UK,Sian Lewis,3618,originally
 945,2026-02,Lifestyle,UK,Sian Lewis,3618,published
@@ -277359,7 +277402,8 @@ id,date,section,region,author,wordcount,word
 962,2025-09,News,US,Dara Kerr,904,cameron
 962,2025-09,News,US,Dara Kerr,904,wilson
 962,2025-09,News,US,Dara Kerr,904,president
-962,2025-09,News,US,Dara Kerr,904,code.org
+962,2025-09,News,US,Dara Kerr,904,code
+962,2025-09,News,US,Dara Kerr,904,org
 962,2025-09,News,US,Dara Kerr,904,table
 962,2025-09,News,US,Dara Kerr,904,company
 962,2025-09,News,US,Dara Kerr,904,engage
@@ -278788,8 +278832,9 @@ id,date,section,region,author,wordcount,word
 971,2025-09,News,AUS,Luca Ittimani Business and economics reporter,954,statement
 971,2025-09,News,AUS,Luca Ittimani Business and economics reporter,954,anz
 971,2025-09,News,AUS,Luca Ittimani Business and economics reporter,954,contact
-971,2025-09,News,AUS,Luca Ittimani Business and economics reporter,954,luca.ittimani
-971,2025-09,News,AUS,Luca Ittimani Business and economics reporter,954,theguardian.com
+971,2025-09,News,AUS,Luca Ittimani Business and economics reporter,954,luca
+971,2025-09,News,AUS,Luca Ittimani Business and economics reporter,954,ittimani
+971,2025-09,News,AUS,Luca Ittimani Business and economics reporter,954,theguardian
 974,2025-09,News,UK,Gwyn Topham Transport correspondent,496,pay
 974,2025-09,News,UK,Gwyn Topham Transport correspondent,496,rail
 974,2025-09,News,UK,Gwyn Topham Transport correspondent,496,ticketing
@@ -282101,7 +282146,6 @@ id,date,section,region,author,wordcount,word
 991,2026-05,Arts,US,Owen Myers,547,released
 991,2026-05,Arts,US,Owen Myers,547,seventh
 991,2026-05,Arts,US,Owen Myers,547,album
-991,2026-05,Arts,US,Owen Myers,547,m.i
 991,2026-05,Arts,US,Owen Myers,547,7
 991,2026-05,Arts,US,Owen Myers,547,label
 991,2026-05,Arts,US,Owen Myers,547,ohmni
@@ -285747,7 +285791,7 @@ id,date,section,region,author,wordcount,word
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,increasing
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,downdetector
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,include
-1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,ancestry.com
+1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,ancestry
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,hinge
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,adobe
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,creative
@@ -286360,7 +286404,6 @@ id,date,section,region,author,wordcount,word
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,online
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,10
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,00
-1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,a.m
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,3pm
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,uk
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,time
@@ -287490,8 +287533,8 @@ id,date,section,region,author,wordcount,word
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,human
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,readable
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,domain
-1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,www.the
-1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,guardian.com
+1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,www
+1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,guardian
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,numerical
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,ip
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,addresses
@@ -288313,7 +288356,6 @@ id,date,section,region,author,wordcount,word
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,slowdown
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,stemming
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,escalating
-1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,u.s
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,china
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,trade
 1017,2025-10,News,UK,Maya Yang (now) and Graeme Wearden (earlier),7163,tensions
@@ -294559,8 +294601,9 @@ id,date,section,region,author,wordcount,word
 1047,2025-11,News,UK,Corrections and clarifications column editor,157,complaints
 1047,2025-11,News,UK,Corrections and clarifications column editor,157,correction
 1047,2025-11,News,UK,Corrections and clarifications column editor,157,requests
-1047,2025-11,News,UK,Corrections and clarifications column editor,157,guardian.readers
-1047,2025-11,News,UK,Corrections and clarifications column editor,157,theguardian.com
+1047,2025-11,News,UK,Corrections and clarifications column editor,157,guardian
+1047,2025-11,News,UK,Corrections and clarifications column editor,157,readers
+1047,2025-11,News,UK,Corrections and clarifications column editor,157,theguardian
 1047,2025-11,News,UK,Corrections and clarifications column editor,157,write
 1047,2025-11,News,UK,Corrections and clarifications column editor,157,readers
 1047,2025-11,News,UK,Corrections and clarifications column editor,157,editor
@@ -295529,7 +295572,8 @@ id,date,section,region,author,wordcount,word
 1062,2025-09,Arts,UK,Laura Snapes Deputy music editor,792,supports
 1062,2025-09,Arts,UK,Laura Snapes Deputy music editor,792,wider
 1062,2025-09,Arts,UK,Laura Snapes Deputy music editor,792,growing
-1062,2025-09,Arts,UK,Laura Snapes Deputy music editor,792,bds.movement
+1062,2025-09,Arts,UK,Laura Snapes Deputy music editor,792,bds
+1062,2025-09,Arts,UK,Laura Snapes Deputy music editor,792,movement
 1062,2025-09,Arts,UK,Laura Snapes Deputy music editor,792,we’d
 1062,2025-09,Arts,UK,Laura Snapes Deputy music editor,792,appeal
 1062,2025-09,Arts,UK,Laura Snapes Deputy music editor,792,musicians
@@ -297870,7 +297914,8 @@ id,date,section,region,author,wordcount,word
 1082,2026-04,Arts,UK,Lauren Kelly,1379,london
 1082,2026-04,Arts,UK,Lauren Kelly,1379,19
 1082,2026-04,Arts,UK,Lauren Kelly,1379,screenings
-1082,2026-04,Arts,UK,Lauren Kelly,1379,closeandremote.net
+1082,2026-04,Arts,UK,Lauren Kelly,1379,closeandremote
+1082,2026-04,Arts,UK,Lauren Kelly,1379,net
 1082,2026-04,Arts,UK,Lauren Kelly,1379,uk
 1082,2026-04,Arts,UK,Lauren Kelly,1379,ireland
 1082,2026-04,Arts,UK,Lauren Kelly,1379,samaritans
@@ -297880,9 +297925,10 @@ id,date,section,region,author,wordcount,word
 1082,2026-04,Arts,UK,Lauren Kelly,1379,123
 1082,2026-04,Arts,UK,Lauren Kelly,1379,email
 1082,2026-04,Arts,UK,Lauren Kelly,1379,jo
-1082,2026-04,Arts,UK,Lauren Kelly,1379,samaritans.org
+1082,2026-04,Arts,UK,Lauren Kelly,1379,samaritans
+1082,2026-04,Arts,UK,Lauren Kelly,1379,org
 1082,2026-04,Arts,UK,Lauren Kelly,1379,jo
-1082,2026-04,Arts,UK,Lauren Kelly,1379,samaritans.ie
+1082,2026-04,Arts,UK,Lauren Kelly,1379,samaritans
 1082,2026-04,Arts,UK,Lauren Kelly,1379,call
 1082,2026-04,Arts,UK,Lauren Kelly,1379,text
 1082,2026-04,Arts,UK,Lauren Kelly,1379,national
@@ -297891,7 +297937,8 @@ id,date,section,region,author,wordcount,word
 1082,2026-04,Arts,UK,Lauren Kelly,1379,lifeline
 1082,2026-04,Arts,UK,Lauren Kelly,1379,988
 1082,2026-04,Arts,UK,Lauren Kelly,1379,chat
-1082,2026-04,Arts,UK,Lauren Kelly,1379,988lifeline.org
+1082,2026-04,Arts,UK,Lauren Kelly,1379,988lifeline
+1082,2026-04,Arts,UK,Lauren Kelly,1379,org
 1082,2026-04,Arts,UK,Lauren Kelly,1379,text
 1082,2026-04,Arts,UK,Lauren Kelly,1379,home
 1082,2026-04,Arts,UK,Lauren Kelly,1379,741741
@@ -297909,7 +297956,8 @@ id,date,section,region,author,wordcount,word
 1082,2026-04,Arts,UK,Lauren Kelly,1379,international
 1082,2026-04,Arts,UK,Lauren Kelly,1379,helplines
 1082,2026-04,Arts,UK,Lauren Kelly,1379,found
-1082,2026-04,Arts,UK,Lauren Kelly,1379,befrienders.org
+1082,2026-04,Arts,UK,Lauren Kelly,1379,befrienders
+1082,2026-04,Arts,UK,Lauren Kelly,1379,org
 1082,2026-04,Arts,UK,Lauren Kelly,1379,article
 1082,2026-04,Arts,UK,Lauren Kelly,1379,amended
 1082,2026-04,Arts,UK,Lauren Kelly,1379,21
@@ -305832,7 +305880,7 @@ id,date,section,region,author,wordcount,word
 1132,2025-11,News,AUS,Penry Buckley,2299,create
 1132,2025-11,News,AUS,Penry Buckley,2299,guest
 1132,2025-11,News,AUS,Penry Buckley,2299,account
-1132,2025-11,News,AUS,Penry Buckley,2299,theguardian.com
+1132,2025-11,News,AUS,Penry Buckley,2299,theguardian
 1132,2025-11,News,AUS,Penry Buckley,2299,send
 1132,2025-11,News,AUS,Penry Buckley,2299,newsletter
 1132,2025-11,News,AUS,Penry Buckley,2299,complete
@@ -306026,7 +306074,9 @@ id,date,section,region,author,wordcount,word
 1132,2025-11,News,AUS,Penry Buckley,2299,international
 1132,2025-11,News,AUS,Penry Buckley,2299,helplines
 1132,2025-11,News,AUS,Penry Buckley,2299,found
-1132,2025-11,News,AUS,Penry Buckley,2299,www.befrienders.org
+1132,2025-11,News,AUS,Penry Buckley,2299,www
+1132,2025-11,News,AUS,Penry Buckley,2299,befrienders
+1132,2025-11,News,AUS,Penry Buckley,2299,org
 1132,2025-11,News,AUS,Penry Buckley,2299,australia
 1132,2025-11,News,AUS,Penry Buckley,2299,crisis
 1132,2025-11,News,AUS,Penry Buckley,2299,support
@@ -306044,9 +306094,10 @@ id,date,section,region,author,wordcount,word
 1132,2025-11,News,AUS,Penry Buckley,2299,123
 1132,2025-11,News,AUS,Penry Buckley,2299,email
 1132,2025-11,News,AUS,Penry Buckley,2299,jo
-1132,2025-11,News,AUS,Penry Buckley,2299,samaritans.org
+1132,2025-11,News,AUS,Penry Buckley,2299,samaritans
+1132,2025-11,News,AUS,Penry Buckley,2299,org
 1132,2025-11,News,AUS,Penry Buckley,2299,jo
-1132,2025-11,News,AUS,Penry Buckley,2299,samaritans.ie
+1132,2025-11,News,AUS,Penry Buckley,2299,samaritans
 1132,2025-11,News,AUS,Penry Buckley,2299,call
 1132,2025-11,News,AUS,Penry Buckley,2299,text
 1132,2025-11,News,AUS,Penry Buckley,2299,988
@@ -306056,11 +306107,13 @@ id,date,section,region,author,wordcount,word
 1132,2025-11,News,AUS,Penry Buckley,2299,lifeline
 1132,2025-11,News,AUS,Penry Buckley,2299,988
 1132,2025-11,News,AUS,Penry Buckley,2299,chat
-1132,2025-11,News,AUS,Penry Buckley,2299,988lifeline.org
+1132,2025-11,News,AUS,Penry Buckley,2299,988lifeline
+1132,2025-11,News,AUS,Penry Buckley,2299,org
 1132,2025-11,News,AUS,Penry Buckley,2299,international
 1132,2025-11,News,AUS,Penry Buckley,2299,helplines
 1132,2025-11,News,AUS,Penry Buckley,2299,found
-1132,2025-11,News,AUS,Penry Buckley,2299,befrienders.org
+1132,2025-11,News,AUS,Penry Buckley,2299,befrienders
+1132,2025-11,News,AUS,Penry Buckley,2299,org
 1134,2025-09,News,UK,Miranda Bryant Nordic correspondent,525,snapchat
 1134,2025-09,News,UK,Miranda Bryant Nordic correspondent,525,accused
 1134,2025-09,News,UK,Miranda Bryant Nordic correspondent,525,danish
@@ -307944,7 +307997,8 @@ id,date,section,region,author,wordcount,word
 1142,2025-09,Opinion,US,Roger McNamee,977,investment
 1142,2025-09,Opinion,US,Roger McNamee,977,ai
 1142,2025-09,Opinion,US,Roger McNamee,977,precedent
-1142,2025-09,Opinion,US,Roger McNamee,977,epoch.ai
+1142,2025-09,Opinion,US,Roger McNamee,977,epoch
+1142,2025-09,Opinion,US,Roger McNamee,977,ai
 1142,2025-09,Opinion,US,Roger McNamee,977,total
 1142,2025-09,Opinion,US,Roger McNamee,977,sales
 1142,2025-09,Opinion,US,Roger McNamee,977,llm
@@ -317500,7 +317554,7 @@ id,date,section,region,author,wordcount,word
 1229,2026-03,Lifestyle,UK,Anna Berrill,536,dilemma
 1229,2026-03,Lifestyle,UK,Anna Berrill,536,email
 1229,2026-03,Lifestyle,UK,Anna Berrill,536,feast
-1229,2026-03,Lifestyle,UK,Anna Berrill,536,theguardian.com
+1229,2026-03,Lifestyle,UK,Anna Berrill,536,theguardian
 1231,2025-10,News,UK,Graeme Wearden,990,investors
 1231,2025-10,News,UK,Graeme Wearden,990,piling
 1231,2025-10,News,UK,Graeme Wearden,990,assets
@@ -319815,7 +319869,6 @@ id,date,section,region,author,wordcount,word
 1242,2026-05,Arts,UK,Phil Harrison,707,prime
 1242,2026-05,Arts,UK,Phil Harrison,707,video
 1242,2026-05,Arts,UK,Phil Harrison,707,wednesday
-1242,2026-05,Arts,UK,Phil Harrison,707,m.i.a
 1242,2026-05,Arts,UK,Phil Harrison,707,sweltering
 1242,2026-05,Arts,UK,Phil Harrison,707,murky
 1242,2026-05,Arts,UK,Phil Harrison,707,underbelly
@@ -324558,7 +324611,7 @@ id,date,section,region,author,wordcount,word
 1272,2025-09,News,UK,Gwyn Topham,379,giant
 1272,2025-09,News,UK,Gwyn Topham,379,confirmed
 1272,2025-09,News,UK,Gwyn Topham,379,discussions
-1272,2025-09,News,UK,Gwyn Topham,379,jd.com
+1272,2025-09,News,UK,Gwyn Topham,379,jd
 1272,2025-09,News,UK,Gwyn Topham,379,sell
 1272,2025-09,News,UK,Gwyn Topham,379,argos
 1272,2025-09,News,UK,Gwyn Topham,379,merchandise
@@ -324570,7 +324623,7 @@ id,date,section,region,author,wordcount,word
 1272,2025-09,News,UK,Gwyn Topham,379,saturday
 1272,2025-09,News,UK,Gwyn Topham,379,announced
 1272,2025-09,News,UK,Gwyn Topham,379,talks
-1272,2025-09,News,UK,Gwyn Topham,379,jd.com
+1272,2025-09,News,UK,Gwyn Topham,379,jd
 1272,2025-09,News,UK,Gwyn Topham,379,sale
 1272,2025-09,News,UK,Gwyn Topham,379,speed
 1272,2025-09,News,UK,Gwyn Topham,379,transformation
@@ -324585,7 +324638,7 @@ id,date,section,region,author,wordcount,word
 1272,2025-09,News,UK,Gwyn Topham,379,hours
 1272,2025-09,News,UK,Gwyn Topham,379,sainsbury’s
 1272,2025-09,News,UK,Gwyn Topham,379,deal
-1272,2025-09,News,UK,Gwyn Topham,379,jd.com
+1272,2025-09,News,UK,Gwyn Topham,379,jd
 1272,2025-09,News,UK,Gwyn Topham,379,communicated
 1272,2025-09,News,UK,Gwyn Topham,379,prepared
 1272,2025-09,News,UK,Gwyn Topham,379,engage
@@ -324603,8 +324656,8 @@ id,date,section,region,author,wordcount,word
 1272,2025-09,News,UK,Gwyn Topham,379,confirms
 1272,2025-09,News,UK,Gwyn Topham,379,terminated
 1272,2025-09,News,UK,Gwyn Topham,379,discussions
-1272,2025-09,News,UK,Gwyn Topham,379,jd.com
-1272,2025-09,News,UK,Gwyn Topham,379,jd.com
+1272,2025-09,News,UK,Gwyn Topham,379,jd
+1272,2025-09,News,UK,Gwyn Topham,379,jd
 1272,2025-09,News,UK,Gwyn Topham,379,unrelated
 1272,2025-09,News,UK,Gwyn Topham,379,jd
 1272,2025-09,News,UK,Gwyn Topham,379,sports
@@ -324617,7 +324670,7 @@ id,date,section,region,author,wordcount,word
 1272,2025-09,News,UK,Gwyn Topham,379,technology
 1272,2025-09,News,UK,Gwyn Topham,379,services
 1272,2025-09,News,UK,Gwyn Topham,379,sectors
-1272,2025-09,News,UK,Gwyn Topham,379,jd.com
+1272,2025-09,News,UK,Gwyn Topham,379,jd
 1272,2025-09,News,UK,Gwyn Topham,379,walked
 1272,2025-09,News,UK,Gwyn Topham,379,deal
 1272,2025-09,News,UK,Gwyn Topham,379,buy
@@ -324658,7 +324711,7 @@ id,date,section,region,author,wordcount,word
 1272,2025-09,News,UK,Gwyn Topham,379,accelerating
 1272,2025-09,News,UK,Gwyn Topham,379,turnaround
 1272,2025-09,News,UK,Gwyn Topham,379,argos
-1272,2025-09,News,UK,Gwyn Topham,379,jd.com
+1272,2025-09,News,UK,Gwyn Topham,379,jd
 1272,2025-09,News,UK,Gwyn Topham,379,bring
 1272,2025-09,News,UK,Gwyn Topham,379,world
 1272,2025-09,News,UK,Gwyn Topham,379,class
@@ -329144,7 +329197,8 @@ id,date,section,region,author,wordcount,word
 1289,2025-09,News,UK,Robert Booth UK technology editor,846,held
 1289,2025-09,News,UK,Robert Booth UK technology editor,846,people’s
 1289,2025-09,News,UK,Robert Booth UK technology editor,846,phones
-1289,2025-09,News,UK,Robert Booth UK technology editor,846,gov.uk
+1289,2025-09,News,UK,Robert Booth UK technology editor,846,gov
+1289,2025-09,News,UK,Robert Booth UK technology editor,846,uk
 1289,2025-09,News,UK,Robert Booth UK technology editor,846,wallet
 1289,2025-09,News,UK,Robert Booth UK technology editor,846,developed
 1289,2025-09,News,UK,Robert Booth UK technology editor,846,hold
@@ -329771,9 +329825,10 @@ id,date,section,region,author,wordcount,word
 1293,2025-09,News,AUS,Henry Belot,712,123
 1293,2025-09,News,AUS,Henry Belot,712,email
 1293,2025-09,News,AUS,Henry Belot,712,jo
-1293,2025-09,News,AUS,Henry Belot,712,samaritans.org
+1293,2025-09,News,AUS,Henry Belot,712,samaritans
+1293,2025-09,News,AUS,Henry Belot,712,org
 1293,2025-09,News,AUS,Henry Belot,712,jo
-1293,2025-09,News,AUS,Henry Belot,712,samaritans.ie
+1293,2025-09,News,AUS,Henry Belot,712,samaritans
 1293,2025-09,News,AUS,Henry Belot,712,call
 1293,2025-09,News,AUS,Henry Belot,712,text
 1293,2025-09,News,AUS,Henry Belot,712,988
@@ -329783,11 +329838,13 @@ id,date,section,region,author,wordcount,word
 1293,2025-09,News,AUS,Henry Belot,712,lifeline
 1293,2025-09,News,AUS,Henry Belot,712,988
 1293,2025-09,News,AUS,Henry Belot,712,chat
-1293,2025-09,News,AUS,Henry Belot,712,988lifeline.org
+1293,2025-09,News,AUS,Henry Belot,712,988lifeline
+1293,2025-09,News,AUS,Henry Belot,712,org
 1293,2025-09,News,AUS,Henry Belot,712,international
 1293,2025-09,News,AUS,Henry Belot,712,helplines
 1293,2025-09,News,AUS,Henry Belot,712,found
-1293,2025-09,News,AUS,Henry Belot,712,befrienders.org
+1293,2025-09,News,AUS,Henry Belot,712,befrienders
+1293,2025-09,News,AUS,Henry Belot,712,org
 1297,2025-10,News,AUS,Nick Visser,517,university
 1297,2025-10,News,AUS,Nick Visser,517,melbourne
 1297,2025-10,News,AUS,Nick Visser,517,remains
@@ -345418,7 +345475,7 @@ id,date,section,region,author,wordcount,word
 1432,2025-12,Lifestyle,UK,NA,2092,send
 1432,2025-12,Lifestyle,UK,NA,2092,questions
 1432,2025-12,Lifestyle,UK,NA,2092,nq
-1432,2025-12,Lifestyle,UK,NA,2092,theguardian.com
+1432,2025-12,Lifestyle,UK,NA,2092,theguardian
 1432,2025-12,Lifestyle,UK,NA,2092,readers
 1432,2025-12,Lifestyle,UK,NA,2092,reply
 1432,2025-12,Lifestyle,UK,NA,2092,capitalism
@@ -352052,9 +352109,10 @@ id,date,section,region,author,wordcount,word
 1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,123
 1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,email
 1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,jo
-1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,samaritans.org
+1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,samaritans
+1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,org
 1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,jo
-1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,samaritans.ie
+1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,samaritans
 1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,call
 1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,text
 1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,national
@@ -352063,7 +352121,8 @@ id,date,section,region,author,wordcount,word
 1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,lifeline
 1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,988
 1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,chat
-1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,988lifeline.org
+1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,988lifeline
+1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,org
 1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,text
 1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,home
 1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,741741
@@ -352081,7 +352140,8 @@ id,date,section,region,author,wordcount,word
 1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,international
 1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,helplines
 1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,found
-1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,befrienders.org
+1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,befrienders
+1492,2025-07,News,UK,Kiran Stacey Political correspondent,729,org
 1495,2026-04,Arts,AUS,Cassie Tongue,738,it’s
 1495,2026-04,Arts,AUS,Cassie Tongue,738,april
 1495,2026-04,Arts,AUS,Cassie Tongue,738,profound
@@ -352763,7 +352823,7 @@ id,date,section,region,author,wordcount,word
 1496,2026-03,Arts,UK,Christopher Webb,686,support
 1496,2026-03,Arts,UK,Christopher Webb,686,guardian
 1496,2026-03,Arts,UK,Christopher Webb,686,copy
-1496,2026-03,Arts,UK,Christopher Webb,686,guardianbookshop.com
+1496,2026-03,Arts,UK,Christopher Webb,686,guardianbookshop
 1496,2026-03,Arts,UK,Christopher Webb,686,delivery
 1496,2026-03,Arts,UK,Christopher Webb,686,charges
 1496,2026-03,Arts,UK,Christopher Webb,686,apply
@@ -353022,8 +353082,8 @@ id,date,section,region,author,wordcount,word
 1506,2026-05,Lifestyle,UK,Annalisa Barbieri,807,advice
 1506,2026-05,Lifestyle,UK,Annalisa Barbieri,807,annalisa
 1506,2026-05,Lifestyle,UK,Annalisa Barbieri,807,send
-1506,2026-05,Lifestyle,UK,Annalisa Barbieri,807,ask.annalisa
-1506,2026-05,Lifestyle,UK,Annalisa Barbieri,807,theguardian.com
+1506,2026-05,Lifestyle,UK,Annalisa Barbieri,807,annalisa
+1506,2026-05,Lifestyle,UK,Annalisa Barbieri,807,theguardian
 1506,2026-05,Lifestyle,UK,Annalisa Barbieri,807,annalisa
 1506,2026-05,Lifestyle,UK,Annalisa Barbieri,807,regrets
 1506,2026-05,Lifestyle,UK,Annalisa Barbieri,807,enter
@@ -364135,9 +364195,10 @@ id,date,section,region,author,wordcount,word
 1592,2025-08,News,UK,Rachel Hall,824,123
 1592,2025-08,News,UK,Rachel Hall,824,email
 1592,2025-08,News,UK,Rachel Hall,824,jo
-1592,2025-08,News,UK,Rachel Hall,824,samaritans.org
+1592,2025-08,News,UK,Rachel Hall,824,samaritans
+1592,2025-08,News,UK,Rachel Hall,824,org
 1592,2025-08,News,UK,Rachel Hall,824,jo
-1592,2025-08,News,UK,Rachel Hall,824,samaritans.ie
+1592,2025-08,News,UK,Rachel Hall,824,samaritans
 1592,2025-08,News,UK,Rachel Hall,824,call
 1592,2025-08,News,UK,Rachel Hall,824,text
 1592,2025-08,News,UK,Rachel Hall,824,national
@@ -364146,7 +364207,8 @@ id,date,section,region,author,wordcount,word
 1592,2025-08,News,UK,Rachel Hall,824,lifeline
 1592,2025-08,News,UK,Rachel Hall,824,988
 1592,2025-08,News,UK,Rachel Hall,824,chat
-1592,2025-08,News,UK,Rachel Hall,824,988lifeline.org
+1592,2025-08,News,UK,Rachel Hall,824,988lifeline
+1592,2025-08,News,UK,Rachel Hall,824,org
 1592,2025-08,News,UK,Rachel Hall,824,text
 1592,2025-08,News,UK,Rachel Hall,824,home
 1592,2025-08,News,UK,Rachel Hall,824,741741
@@ -364164,7 +364226,8 @@ id,date,section,region,author,wordcount,word
 1592,2025-08,News,UK,Rachel Hall,824,international
 1592,2025-08,News,UK,Rachel Hall,824,helplines
 1592,2025-08,News,UK,Rachel Hall,824,found
-1592,2025-08,News,UK,Rachel Hall,824,befrienders.org
+1592,2025-08,News,UK,Rachel Hall,824,befrienders
+1592,2025-08,News,UK,Rachel Hall,824,org
 1593,2026-05,Sport,US,Benton Graham,2231,sebastian
 1593,2026-05,Sport,US,Benton Graham,2231,caillat
 1593,2026-05,Sport,US,Benton Graham,2231,didn’t
@@ -370306,7 +370369,7 @@ id,date,section,region,author,wordcount,word
 1613,2025-11,Arts,UK,Naomi Alderman,2795,support
 1613,2025-11,Arts,UK,Naomi Alderman,2795,guardian
 1613,2025-11,Arts,UK,Naomi Alderman,2795,copy
-1613,2025-11,Arts,UK,Naomi Alderman,2795,guardianbookshop.com
+1613,2025-11,Arts,UK,Naomi Alderman,2795,guardianbookshop
 1613,2025-11,Arts,UK,Naomi Alderman,2795,delivery
 1613,2025-11,Arts,UK,Naomi Alderman,2795,charges
 1613,2025-11,Arts,UK,Naomi Alderman,2795,apply
@@ -371799,7 +371862,7 @@ id,date,section,region,author,wordcount,word
 1625,2026-03,Arts,UK,Catherine Taylor,692,support
 1625,2026-03,Arts,UK,Catherine Taylor,692,guardian
 1625,2026-03,Arts,UK,Catherine Taylor,692,copy
-1625,2026-03,Arts,UK,Catherine Taylor,692,guardianbookshop.com
+1625,2026-03,Arts,UK,Catherine Taylor,692,guardianbookshop
 1625,2026-03,Arts,UK,Catherine Taylor,692,delivery
 1625,2026-03,Arts,UK,Catherine Taylor,692,charges
 1625,2026-03,Arts,UK,Catherine Taylor,692,apply
@@ -380799,7 +380862,7 @@ id,date,section,region,author,wordcount,word
 1675,2026-03,Lifestyle,UK,Jason Barnes,680,share
 1675,2026-03,Lifestyle,UK,Jason Barnes,680,email
 1675,2026-03,Lifestyle,UK,Jason Barnes,680,experience
-1675,2026-03,Lifestyle,UK,Jason Barnes,680,theguardian.com
+1675,2026-03,Lifestyle,UK,Jason Barnes,680,theguardian
 1678,2025-08,News,UK,Robert Booth UK technology editor,581,government
 1678,2025-08,News,UK,Robert Booth UK technology editor,581,facing
 1678,2025-08,News,UK,Robert Booth UK technology editor,581,calls
@@ -388582,7 +388645,8 @@ id,date,section,region,author,wordcount,word
 1759,2025-07,News,UK,Dan Milmo and Lauren Almeida,1324,louise
 1759,2025-07,News,UK,Dan Milmo and Lauren Almeida,1324,ballard
 1759,2025-07,News,UK,Dan Milmo and Lauren Almeida,1324,founder
-1759,2025-07,News,UK,Dan Milmo and Lauren Almeida,1324,atheni.ai
+1759,2025-07,News,UK,Dan Milmo and Lauren Almeida,1324,atheni
+1759,2025-07,News,UK,Dan Milmo and Lauren Almeida,1324,ai
 1759,2025-07,News,UK,Dan Milmo and Lauren Almeida,1324,helps
 1759,2025-07,News,UK,Dan Milmo and Lauren Almeida,1324,companies
 1759,2025-07,News,UK,Dan Milmo and Lauren Almeida,1324,adopt
@@ -392621,8 +392685,8 @@ id,date,section,region,author,wordcount,word
 1785,2026-01,Sport,UK,Daniel Harris,1315,plever
 1785,2026-01,Sport,UK,Daniel Harris,1315,send
 1785,2026-01,Sport,UK,Daniel Harris,1315,letters
-1785,2026-01,Sport,UK,Daniel Harris,1315,the.boss
-1785,2026-01,Sport,UK,Daniel Harris,1315,theguardian.com
+1785,2026-01,Sport,UK,Daniel Harris,1315,boss
+1785,2026-01,Sport,UK,Daniel Harris,1315,theguardian
 1785,2026-01,Sport,UK,Daniel Harris,1315,today’s
 1785,2026-01,Sport,UK,Daniel Harris,1315,winner
 1785,2026-01,Sport,UK,Daniel Harris,1315,prizeless
@@ -393091,7 +393155,8 @@ id,date,section,region,author,wordcount,word
 1786,2025-08,Opinion,AUS,Van Badham,976,international
 1786,2025-08,Opinion,AUS,Van Badham,976,helplines
 1786,2025-08,Opinion,AUS,Van Badham,976,found
-1786,2025-08,Opinion,AUS,Van Badham,976,befrienders.org
+1786,2025-08,Opinion,AUS,Van Badham,976,befrienders
+1786,2025-08,Opinion,AUS,Van Badham,976,org
 1786,2025-08,Opinion,AUS,Van Badham,976,uk
 1786,2025-08,Opinion,AUS,Van Badham,976,ireland
 1786,2025-08,Opinion,AUS,Van Badham,976,samaritans
@@ -393101,9 +393166,10 @@ id,date,section,region,author,wordcount,word
 1786,2025-08,Opinion,AUS,Van Badham,976,123
 1786,2025-08,Opinion,AUS,Van Badham,976,email
 1786,2025-08,Opinion,AUS,Van Badham,976,jo
-1786,2025-08,Opinion,AUS,Van Badham,976,samaritans.org
+1786,2025-08,Opinion,AUS,Van Badham,976,samaritans
+1786,2025-08,Opinion,AUS,Van Badham,976,org
 1786,2025-08,Opinion,AUS,Van Badham,976,jo
-1786,2025-08,Opinion,AUS,Van Badham,976,samaritans.ie
+1786,2025-08,Opinion,AUS,Van Badham,976,samaritans
 1786,2025-08,Opinion,AUS,Van Badham,976,call
 1786,2025-08,Opinion,AUS,Van Badham,976,text
 1786,2025-08,Opinion,AUS,Van Badham,976,national
@@ -393112,7 +393178,8 @@ id,date,section,region,author,wordcount,word
 1786,2025-08,Opinion,AUS,Van Badham,976,lifeline
 1786,2025-08,Opinion,AUS,Van Badham,976,988
 1786,2025-08,Opinion,AUS,Van Badham,976,chat
-1786,2025-08,Opinion,AUS,Van Badham,976,988lifeline.org
+1786,2025-08,Opinion,AUS,Van Badham,976,988lifeline
+1786,2025-08,Opinion,AUS,Van Badham,976,org
 1786,2025-08,Opinion,AUS,Van Badham,976,text
 1786,2025-08,Opinion,AUS,Van Badham,976,home
 1786,2025-08,Opinion,AUS,Van Badham,976,741741
@@ -399365,8 +399432,8 @@ id,date,section,region,author,wordcount,word
 1845,2026-05,Sport,UK,John Brewin,981,taverner
 1845,2026-05,Sport,UK,John Brewin,981,send
 1845,2026-05,Sport,UK,John Brewin,981,letters
-1845,2026-05,Sport,UK,John Brewin,981,the.boss
-1845,2026-05,Sport,UK,John Brewin,981,theguardian.com
+1845,2026-05,Sport,UK,John Brewin,981,boss
+1845,2026-05,Sport,UK,John Brewin,981,theguardian
 1845,2026-05,Sport,UK,John Brewin,981,today’s
 1845,2026-05,Sport,UK,John Brewin,981,prizeless
 1845,2026-05,Sport,UK,John Brewin,981,letter
@@ -400526,9 +400593,10 @@ id,date,section,region,author,wordcount,word
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,123
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,email
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,jo
-1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,samaritans.org
+1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,samaritans
+1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,org
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,jo
-1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,samaritans.ie
+1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,samaritans
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,call
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,text
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,national
@@ -400537,7 +400605,8 @@ id,date,section,region,author,wordcount,word
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,lifeline
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,988
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,chat
-1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,988lifeline.org
+1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,988lifeline
+1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,org
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,text
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,home
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,741741
@@ -400555,7 +400624,8 @@ id,date,section,region,author,wordcount,word
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,international
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,helplines
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,found
-1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,befrienders.org
+1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,befrienders
+1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,org
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,gaby
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,hinsliff
 1850,2025-12,Opinion,UK,Gaby Hinsliff,1218,guardian
@@ -408484,9 +408554,11 @@ id,date,section,region,author,wordcount,word
 1908,2025-06,Opinion,UK,Laura Bates,1313,international
 1908,2025-06,Opinion,UK,Laura Bates,1313,helplines
 1908,2025-06,Opinion,UK,Laura Bates,1313,found
-1908,2025-06,Opinion,UK,Laura Bates,1313,ibiblio.org
+1908,2025-06,Opinion,UK,Laura Bates,1313,ibiblio
+1908,2025-06,Opinion,UK,Laura Bates,1313,org
 1908,2025-06,Opinion,UK,Laura Bates,1313,rcip
-1908,2025-06,Opinion,UK,Laura Bates,1313,internl.html
+1908,2025-06,Opinion,UK,Laura Bates,1313,internl
+1908,2025-06,Opinion,UK,Laura Bates,1313,html
 1908,2025-06,Opinion,UK,Laura Bates,1313,uk
 1908,2025-06,Opinion,UK,Laura Bates,1313,ireland
 1908,2025-06,Opinion,UK,Laura Bates,1313,samaritans
@@ -408496,9 +408568,10 @@ id,date,section,region,author,wordcount,word
 1908,2025-06,Opinion,UK,Laura Bates,1313,123
 1908,2025-06,Opinion,UK,Laura Bates,1313,email
 1908,2025-06,Opinion,UK,Laura Bates,1313,jo
-1908,2025-06,Opinion,UK,Laura Bates,1313,samaritans.org
+1908,2025-06,Opinion,UK,Laura Bates,1313,samaritans
+1908,2025-06,Opinion,UK,Laura Bates,1313,org
 1908,2025-06,Opinion,UK,Laura Bates,1313,jo
-1908,2025-06,Opinion,UK,Laura Bates,1313,samaritans.ie
+1908,2025-06,Opinion,UK,Laura Bates,1313,samaritans
 1908,2025-06,Opinion,UK,Laura Bates,1313,call
 1908,2025-06,Opinion,UK,Laura Bates,1313,text
 1908,2025-06,Opinion,UK,Laura Bates,1313,national
@@ -408507,7 +408580,8 @@ id,date,section,region,author,wordcount,word
 1908,2025-06,Opinion,UK,Laura Bates,1313,lifeline
 1908,2025-06,Opinion,UK,Laura Bates,1313,988
 1908,2025-06,Opinion,UK,Laura Bates,1313,chat
-1908,2025-06,Opinion,UK,Laura Bates,1313,988lifeline.org
+1908,2025-06,Opinion,UK,Laura Bates,1313,988lifeline
+1908,2025-06,Opinion,UK,Laura Bates,1313,org
 1908,2025-06,Opinion,UK,Laura Bates,1313,text
 1908,2025-06,Opinion,UK,Laura Bates,1313,home
 1908,2025-06,Opinion,UK,Laura Bates,1313,741741
@@ -408525,7 +408599,8 @@ id,date,section,region,author,wordcount,word
 1908,2025-06,Opinion,UK,Laura Bates,1313,international
 1908,2025-06,Opinion,UK,Laura Bates,1313,helplines
 1908,2025-06,Opinion,UK,Laura Bates,1313,found
-1908,2025-06,Opinion,UK,Laura Bates,1313,befrienders.org
+1908,2025-06,Opinion,UK,Laura Bates,1313,befrienders
+1908,2025-06,Opinion,UK,Laura Bates,1313,org
 1908,2025-06,Opinion,UK,Laura Bates,1313,opinion
 1908,2025-06,Opinion,UK,Laura Bates,1313,issues
 1908,2025-06,Opinion,UK,Laura Bates,1313,raised
@@ -408551,7 +408626,7 @@ id,date,section,region,author,wordcount,word
 1908,2025-06,Opinion,UK,Laura Bates,1313,support
 1908,2025-06,Opinion,UK,Laura Bates,1313,guardian
 1908,2025-06,Opinion,UK,Laura Bates,1313,copy
-1908,2025-06,Opinion,UK,Laura Bates,1313,guardianbookshop.com
+1908,2025-06,Opinion,UK,Laura Bates,1313,guardianbookshop
 1908,2025-06,Opinion,UK,Laura Bates,1313,delivery
 1908,2025-06,Opinion,UK,Laura Bates,1313,charges
 1908,2025-06,Opinion,UK,Laura Bates,1313,apply
@@ -411654,7 +411729,6 @@ id,date,section,region,author,wordcount,word
 1930,2025-06,News,UK,Robert Booth  UK technology editor,636,dyslexia
 1930,2025-06,News,UK,Robert Booth  UK technology editor,636,naturally
 1930,2025-06,News,UK,Robert Booth  UK technology editor,636,excel
-1930,2025-06,News,UK,Robert Booth  UK technology editor,636,said.she
 1930,2025-06,News,UK,Robert Booth  UK technology editor,636,cautioned
 1930,2025-06,News,UK,Robert Booth  UK technology editor,636,ai
 1930,2025-06,News,UK,Robert Booth  UK technology editor,636,replacement
@@ -415319,7 +415393,7 @@ id,date,section,region,author,wordcount,word
 1956,2025-09,Lifestyle,UK,Aleks Krotoski,4302,guardian
 1956,2025-09,Lifestyle,UK,Aleks Krotoski,4302,copy
 1956,2025-09,Lifestyle,UK,Aleks Krotoski,4302,19.80
-1956,2025-09,Lifestyle,UK,Aleks Krotoski,4302,guardianbookshop.com
+1956,2025-09,Lifestyle,UK,Aleks Krotoski,4302,guardianbookshop
 1956,2025-09,Lifestyle,UK,Aleks Krotoski,4302,delivery
 1956,2025-09,Lifestyle,UK,Aleks Krotoski,4302,charges
 1956,2025-09,Lifestyle,UK,Aleks Krotoski,4302,apply
@@ -419976,7 +420050,6 @@ id,date,section,region,author,wordcount,word
 1993,2025-06,News,UK,Robert Booth UK technology editor,770,affairs
 1993,2025-06,News,UK,Robert Booth UK technology editor,770,microsoft
 1993,2025-06,News,UK,Robert Booth UK technology editor,770,washington
-1993,2025-06,News,UK,Robert Booth UK technology editor,770,d.c
 1993,2025-06,News,UK,Robert Booth UK technology editor,770,afford
 1993,2025-06,News,UK,Robert Booth UK technology editor,770,wake
 1993,2025-06,News,UK,Robert Booth UK technology editor,770,future
@@ -420644,7 +420717,7 @@ id,date,section,region,author,wordcount,word
 1998,2026-01,Lifestyle,UK,Pete Wise,616,newsletter
 1998,2026-01,Lifestyle,UK,Pete Wise,616,emailing
 1998,2026-01,Lifestyle,UK,Pete Wise,616,thefilter
-1998,2026-01,Lifestyle,UK,Pete Wise,616,theguardian.com
+1998,2026-01,Lifestyle,UK,Pete Wise,616,theguardian
 1999,2025-07,News,UK,Lauren Almeida,563,london
 1999,2025-07,News,UK,Lauren Almeida,563,stock
 1999,2025-07,News,UK,Lauren Almeida,563,exchange
@@ -428791,7 +428864,7 @@ id,date,section,region,author,wordcount,word
 2060,2025-09,Arts,UK,David Shariatmadari,1542,website
 2060,2025-09,Arts,UK,David Shariatmadari,1542,helped
 2060,2025-09,Arts,UK,David Shariatmadari,1542,create
-2060,2025-09,Arts,UK,David Shariatmadari,1542,lesswrong.com
+2060,2025-09,Arts,UK,David Shariatmadari,1542,lesswrong
 2060,2025-09,Arts,UK,David Shariatmadari,1542,machine
 2060,2025-09,Arts,UK,David Shariatmadari,1542,intelligence
 2060,2025-09,Arts,UK,David Shariatmadari,1542,research
@@ -429338,7 +429411,7 @@ id,date,section,region,author,wordcount,word
 2060,2025-09,Arts,UK,David Shariatmadari,1542,support
 2060,2025-09,Arts,UK,David Shariatmadari,1542,guardian
 2060,2025-09,Arts,UK,David Shariatmadari,1542,copy
-2060,2025-09,Arts,UK,David Shariatmadari,1542,guardianbookshop.com
+2060,2025-09,Arts,UK,David Shariatmadari,1542,guardianbookshop
 2060,2025-09,Arts,UK,David Shariatmadari,1542,delivery
 2060,2025-09,Arts,UK,David Shariatmadari,1542,charges
 2060,2025-09,Arts,UK,David Shariatmadari,1542,apply
@@ -440275,7 +440348,7 @@ id,date,section,region,author,wordcount,word
 2155,2025-12,Arts,UK,Tom Service,1479,support
 2155,2025-12,Arts,UK,Tom Service,1479,guardian
 2155,2025-12,Arts,UK,Tom Service,1479,copy
-2155,2025-12,Arts,UK,Tom Service,1479,guardianbookshop.com
+2155,2025-12,Arts,UK,Tom Service,1479,guardianbookshop
 2155,2025-12,Arts,UK,Tom Service,1479,delivery
 2155,2025-12,Arts,UK,Tom Service,1479,charges
 2155,2025-12,Arts,UK,Tom Service,1479,apply
@@ -443434,7 +443507,8 @@ id,date,section,region,author,wordcount,word
 2174,2025-10,Opinion,UK,Marina Hyde,1062,globally
 2174,2025-10,Opinion,UK,Marina Hyde,1062,book
 2174,2025-10,Opinion,UK,Marina Hyde,1062,tickets
-2174,2025-10,Opinion,UK,Marina Hyde,1062,guardian.live
+2174,2025-10,Opinion,UK,Marina Hyde,1062,guardian
+2174,2025-10,Opinion,UK,Marina Hyde,1062,live
 2174,2025-10,Opinion,UK,Marina Hyde,1062,opinion
 2174,2025-10,Opinion,UK,Marina Hyde,1062,issues
 2174,2025-10,Opinion,UK,Marina Hyde,1062,raised
@@ -446465,7 +446539,7 @@ id,date,section,region,author,wordcount,word
 2208,2025-08,Arts,UK,Adam Roberts,842,support
 2208,2025-08,Arts,UK,Adam Roberts,842,guardian
 2208,2025-08,Arts,UK,Adam Roberts,842,copy
-2208,2025-08,Arts,UK,Adam Roberts,842,guardianbookshop.com
+2208,2025-08,Arts,UK,Adam Roberts,842,guardianbookshop
 2208,2025-08,Arts,UK,Adam Roberts,842,delivery
 2208,2025-08,Arts,UK,Adam Roberts,842,charges
 2208,2025-08,Arts,UK,Adam Roberts,842,apply
@@ -452056,8 +452130,8 @@ id,date,section,region,author,wordcount,word
 2239,2026-04,Sport,UK,Barry Glendenning,1057,dawson
 2239,2026-04,Sport,UK,Barry Glendenning,1057,send
 2239,2026-04,Sport,UK,Barry Glendenning,1057,letters
-2239,2026-04,Sport,UK,Barry Glendenning,1057,the.boss
-2239,2026-04,Sport,UK,Barry Glendenning,1057,theguardian.com
+2239,2026-04,Sport,UK,Barry Glendenning,1057,boss
+2239,2026-04,Sport,UK,Barry Glendenning,1057,theguardian
 2239,2026-04,Sport,UK,Barry Glendenning,1057,today’s
 2239,2026-04,Sport,UK,Barry Glendenning,1057,prizeless
 2239,2026-04,Sport,UK,Barry Glendenning,1057,letter
@@ -457969,7 +458043,7 @@ id,date,section,region,author,wordcount,word
 2291,2025-09,Lifestyle,UK,Alan Martin,1038,newsletter
 2291,2025-09,Lifestyle,UK,Alan Martin,1038,emailing
 2291,2025-09,Lifestyle,UK,Alan Martin,1038,thefilter
-2291,2025-09,Lifestyle,UK,Alan Martin,1038,theguardian.com
+2291,2025-09,Lifestyle,UK,Alan Martin,1038,theguardian
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,you’ve
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booked
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,hotel
@@ -457986,7 +458060,7 @@ id,date,section,region,author,wordcount,word
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,secure
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,holiday
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,it’s
-2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking.com
+2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,app
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,email
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,legitimate
@@ -458011,7 +458085,7 @@ id,date,section,region,author,wordcount,word
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booked
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,stay
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,platform
-2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking.com
+2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,website
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,app
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,uk
@@ -458039,7 +458113,7 @@ id,date,section,region,author,wordcount,word
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,customers
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,whatsapp
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,real
-2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking.com
+2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,platform
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,means
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,usual
@@ -458070,7 +458144,7 @@ id,date,section,region,author,wordcount,word
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,australia
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,warned
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,issue
-2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking.com
+2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,increasing
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,online
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,scams
@@ -458119,7 +458193,7 @@ id,date,section,region,author,wordcount,word
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,holidaymakers
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,involves
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,fake
-2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking.com
+2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,web
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,pages
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,trick
@@ -458167,7 +458241,7 @@ id,date,section,region,author,wordcount,word
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,checked
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,message
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,genuine
-2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking.com
+2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,advises
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,double
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,check
@@ -458193,7 +458267,8 @@ id,date,section,region,author,wordcount,word
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,scam
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,doubt
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,contact
-2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking.com’s
+2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking
+2301,2025-06,Lifestyle,UK,Hilary Osborne,612,com’s
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,customer
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,service
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,team
@@ -458204,7 +458279,7 @@ id,date,section,region,author,wordcount,word
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,links
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,genuine
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,payments
-2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking.com
+2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,app
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,website
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,won’t
@@ -458221,7 +458296,7 @@ id,date,section,region,author,wordcount,word
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,spelling
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,grammar
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,errors
-2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking.com
+2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,card
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,details
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,site
@@ -458231,7 +458306,7 @@ id,date,section,region,author,wordcount,word
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,block
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,cancel
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,card
-2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking.com
+2301,2025-06,Lifestyle,UK,Hilary Osborne,612,booking
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,advises
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,enabling
 2301,2025-06,Lifestyle,UK,Hilary Osborne,612,factor
@@ -464249,7 +464324,7 @@ id,date,section,region,author,wordcount,word
 2354,2026-02,Sport,US,Jonathan Wilson,890,jonathan
 2354,2026-02,Sport,US,Jonathan Wilson,890,email
 2354,2026-02,Sport,US,Jonathan Wilson,890,soccerwithjw
-2354,2026-02,Sport,US,Jonathan Wilson,890,theguardian.com
+2354,2026-02,Sport,US,Jonathan Wilson,890,theguardian
 2354,2026-02,Sport,US,Jonathan Wilson,890,he’ll
 2354,2026-02,Sport,US,Jonathan Wilson,890,answer
 2354,2026-02,Sport,US,Jonathan Wilson,890,future
@@ -470662,7 +470737,7 @@ id,date,section,region,author,wordcount,word
 2391,2025-12,Arts,UK,Sophie McBain,707,guardian
 2391,2025-12,Arts,UK,Sophie McBain,707,buy
 2391,2025-12,Arts,UK,Sophie McBain,707,copy
-2391,2025-12,Arts,UK,Sophie McBain,707,guardianbookshop.com
+2391,2025-12,Arts,UK,Sophie McBain,707,guardianbookshop
 2391,2025-12,Arts,UK,Sophie McBain,707,delivery
 2391,2025-12,Arts,UK,Sophie McBain,707,charges
 2391,2025-12,Arts,UK,Sophie McBain,707,apply
@@ -474727,7 +474802,8 @@ id,date,section,region,author,wordcount,word
 2417,2026-05,Arts,UK,Keith Stuart,1400,games
 2417,2026-05,Arts,UK,Keith Stuart,1400,service
 2417,2026-05,Arts,UK,Keith Stuart,1400,era
-2417,2026-05,Arts,UK,Keith Stuart,1400,gamesindustry.biz
+2417,2026-05,Arts,UK,Keith Stuart,1400,gamesindustry
+2417,2026-05,Arts,UK,Keith Stuart,1400,biz
 2417,2026-05,Arts,UK,Keith Stuart,1400,earnings
 2417,2026-05,Arts,UK,Keith Stuart,1400,figures
 2417,2026-05,Arts,UK,Keith Stuart,1400,wonders
@@ -474929,7 +475005,7 @@ id,date,section,region,author,wordcount,word
 2417,2026-05,Arts,UK,Keith Stuart,1400,reply
 2417,2026-05,Arts,UK,Keith Stuart,1400,email
 2417,2026-05,Arts,UK,Keith Stuart,1400,pushingbuttons
-2417,2026-05,Arts,UK,Keith Stuart,1400,theguardian.com
+2417,2026-05,Arts,UK,Keith Stuart,1400,theguardian
 2419,2026-02,Arts,UK,Philip Oltermann,962,autumn
 2419,2026-02,Arts,UK,Philip Oltermann,962,2022
 2419,2026-02,Arts,UK,Philip Oltermann,962,giorgi
@@ -475760,7 +475836,7 @@ id,date,section,region,author,wordcount,word
 2425,2026-01,Arts,UK,"George Saunders, Erin Somers and Guardian readers",876,support
 2425,2026-01,Arts,UK,"George Saunders, Erin Somers and Guardian readers",876,guardian
 2425,2026-01,Arts,UK,"George Saunders, Erin Somers and Guardian readers",876,copy
-2425,2026-01,Arts,UK,"George Saunders, Erin Somers and Guardian readers",876,guardianbookshop.com
+2425,2026-01,Arts,UK,"George Saunders, Erin Somers and Guardian readers",876,guardianbookshop
 2425,2026-01,Arts,UK,"George Saunders, Erin Somers and Guardian readers",876,delivery
 2425,2026-01,Arts,UK,"George Saunders, Erin Somers and Guardian readers",876,charges
 2425,2026-01,Arts,UK,"George Saunders, Erin Somers and Guardian readers",876,apply
@@ -475938,7 +476014,7 @@ id,date,section,region,author,wordcount,word
 2425,2026-01,Arts,UK,"George Saunders, Erin Somers and Guardian readers",876,support
 2425,2026-01,Arts,UK,"George Saunders, Erin Somers and Guardian readers",876,guardian
 2425,2026-01,Arts,UK,"George Saunders, Erin Somers and Guardian readers",876,copy
-2425,2026-01,Arts,UK,"George Saunders, Erin Somers and Guardian readers",876,guardianbookshop.com
+2425,2026-01,Arts,UK,"George Saunders, Erin Somers and Guardian readers",876,guardianbookshop
 2425,2026-01,Arts,UK,"George Saunders, Erin Somers and Guardian readers",876,delivery
 2425,2026-01,Arts,UK,"George Saunders, Erin Somers and Guardian readers",876,charges
 2425,2026-01,Arts,UK,"George Saunders, Erin Somers and Guardian readers",876,apply
@@ -476543,7 +476619,7 @@ id,date,section,region,author,wordcount,word
 2426,2026-03,Arts,UK,Nina Allan,969,support
 2426,2026-03,Arts,UK,Nina Allan,969,guardian
 2426,2026-03,Arts,UK,Nina Allan,969,copy
-2426,2026-03,Arts,UK,Nina Allan,969,guardianbookshop.com
+2426,2026-03,Arts,UK,Nina Allan,969,guardianbookshop
 2426,2026-03,Arts,UK,Nina Allan,969,delivery
 2426,2026-03,Arts,UK,Nina Allan,969,charges
 2426,2026-03,Arts,UK,Nina Allan,969,apply
@@ -479681,7 +479757,7 @@ id,date,section,region,author,wordcount,word
 2444,2026-04,Arts,UK,Adam Sisman,1215,support
 2444,2026-04,Arts,UK,Adam Sisman,1215,guardian
 2444,2026-04,Arts,UK,Adam Sisman,1215,copy
-2444,2026-04,Arts,UK,Adam Sisman,1215,guardianbookshop.com
+2444,2026-04,Arts,UK,Adam Sisman,1215,guardianbookshop
 2444,2026-04,Arts,UK,Adam Sisman,1215,delivery
 2444,2026-04,Arts,UK,Adam Sisman,1215,charges
 2444,2026-04,Arts,UK,Adam Sisman,1215,apply
@@ -479753,7 +479829,7 @@ id,date,section,region,author,wordcount,word
 2448,2026-03,Lifestyle,UK,NA,1002,send
 2448,2026-03,Lifestyle,UK,NA,1002,questions
 2448,2026-03,Lifestyle,UK,NA,1002,nq
-2448,2026-03,Lifestyle,UK,NA,1002,theguardian.com
+2448,2026-03,Lifestyle,UK,NA,1002,theguardian
 2448,2026-03,Lifestyle,UK,NA,1002,readers
 2448,2026-03,Lifestyle,UK,NA,1002,reply
 2448,2026-03,Lifestyle,UK,NA,1002,i’m
@@ -481332,8 +481408,8 @@ id,date,section,region,author,wordcount,word
 2455,2025-08,Sport,UK,Barry Glendenning,908,wilner
 2455,2025-08,Sport,UK,Barry Glendenning,908,send
 2455,2025-08,Sport,UK,Barry Glendenning,908,letters
-2455,2025-08,Sport,UK,Barry Glendenning,908,the.boss
-2455,2025-08,Sport,UK,Barry Glendenning,908,theguardian.com
+2455,2025-08,Sport,UK,Barry Glendenning,908,boss
+2455,2025-08,Sport,UK,Barry Glendenning,908,theguardian
 2455,2025-08,Sport,UK,Barry Glendenning,908,today’s
 2455,2025-08,Sport,UK,Barry Glendenning,908,winner
 2455,2025-08,Sport,UK,Barry Glendenning,908,prizeless
@@ -481759,7 +481835,8 @@ id,date,section,region,author,wordcount,word
 2459,2026-03,Arts,UK,Tim Clare,1137,hungry
 2459,2026-03,Arts,UK,Tim Clare,1137,datacentres
 2459,2026-03,Arts,UK,Tim Clare,1137,singularity
-2459,2026-03,Arts,UK,Tim Clare,1137,hill.mallaby’s
+2459,2026-03,Arts,UK,Tim Clare,1137,hill
+2459,2026-03,Arts,UK,Tim Clare,1137,mallaby’s
 2459,2026-03,Arts,UK,Tim Clare,1137,prose
 2459,2026-03,Arts,UK,Tim Clare,1137,tortuous
 2459,2026-03,Arts,UK,Tim Clare,1137,intrusive
@@ -481964,7 +482041,7 @@ id,date,section,region,author,wordcount,word
 2459,2026-03,Arts,UK,Tim Clare,1137,support
 2459,2026-03,Arts,UK,Tim Clare,1137,guardian
 2459,2026-03,Arts,UK,Tim Clare,1137,copy
-2459,2026-03,Arts,UK,Tim Clare,1137,guardianbookshop.com
+2459,2026-03,Arts,UK,Tim Clare,1137,guardianbookshop
 2459,2026-03,Arts,UK,Tim Clare,1137,delivery
 2459,2026-03,Arts,UK,Tim Clare,1137,charges
 2459,2026-03,Arts,UK,Tim Clare,1137,apply
@@ -487845,7 +487922,7 @@ id,date,section,region,author,wordcount,word
 2529,2026-02,Arts,UK,Robin McKie,955,support
 2529,2026-02,Arts,UK,Robin McKie,955,guardian
 2529,2026-02,Arts,UK,Robin McKie,955,copy
-2529,2026-02,Arts,UK,Robin McKie,955,guardianbookshop.com
+2529,2026-02,Arts,UK,Robin McKie,955,guardianbookshop
 2529,2026-02,Arts,UK,Robin McKie,955,delivery
 2529,2026-02,Arts,UK,Robin McKie,955,charges
 2529,2026-02,Arts,UK,Robin McKie,955,apply
@@ -488389,7 +488466,8 @@ id,date,section,region,author,wordcount,word
 2533,2025-11,Arts,UK,Keza MacDonald,1602,jane
 2533,2025-11,Arts,UK,Keza MacDonald,1602,perry
 2533,2025-11,Arts,UK,Keza MacDonald,1602,interview
-2533,2025-11,Arts,UK,Keza MacDonald,1602,gamesindustry.biz
+2533,2025-11,Arts,UK,Keza MacDonald,1602,gamesindustry
+2533,2025-11,Arts,UK,Keza MacDonald,1602,biz
 2533,2025-11,Arts,UK,Keza MacDonald,1602,bot
 2533,2025-11,Arts,UK,Keza MacDonald,1602,scuttle
 2533,2025-11,Arts,UK,Keza MacDonald,1602,stage
@@ -488799,7 +488877,7 @@ id,date,section,region,author,wordcount,word
 2533,2025-11,Arts,UK,Keza MacDonald,1602,reply
 2533,2025-11,Arts,UK,Keza MacDonald,1602,email
 2533,2025-11,Arts,UK,Keza MacDonald,1602,pushingbuttons
-2533,2025-11,Arts,UK,Keza MacDonald,1602,theguardian.com
+2533,2025-11,Arts,UK,Keza MacDonald,1602,theguardian
 2537,2025-11,Lifestyle,UK,Steve May,1614,buy
 2537,2025-11,Lifestyle,UK,Steve May,1614,tv
 2537,2025-11,Lifestyle,UK,Steve May,1614,specs
@@ -491342,9 +491420,10 @@ id,date,section,region,author,wordcount,word
 2550,2025-07,Arts,UK,Lucy Mangan,820,123
 2550,2025-07,Arts,UK,Lucy Mangan,820,email
 2550,2025-07,Arts,UK,Lucy Mangan,820,jo
-2550,2025-07,Arts,UK,Lucy Mangan,820,samaritans.org
+2550,2025-07,Arts,UK,Lucy Mangan,820,samaritans
+2550,2025-07,Arts,UK,Lucy Mangan,820,org
 2550,2025-07,Arts,UK,Lucy Mangan,820,jo
-2550,2025-07,Arts,UK,Lucy Mangan,820,samaritans.ie
+2550,2025-07,Arts,UK,Lucy Mangan,820,samaritans
 2550,2025-07,Arts,UK,Lucy Mangan,820,call
 2550,2025-07,Arts,UK,Lucy Mangan,820,text
 2550,2025-07,Arts,UK,Lucy Mangan,820,national
@@ -491353,7 +491432,8 @@ id,date,section,region,author,wordcount,word
 2550,2025-07,Arts,UK,Lucy Mangan,820,lifeline
 2550,2025-07,Arts,UK,Lucy Mangan,820,988
 2550,2025-07,Arts,UK,Lucy Mangan,820,chat
-2550,2025-07,Arts,UK,Lucy Mangan,820,988lifeline.org
+2550,2025-07,Arts,UK,Lucy Mangan,820,988lifeline
+2550,2025-07,Arts,UK,Lucy Mangan,820,org
 2550,2025-07,Arts,UK,Lucy Mangan,820,text
 2550,2025-07,Arts,UK,Lucy Mangan,820,home
 2550,2025-07,Arts,UK,Lucy Mangan,820,741741
@@ -491371,7 +491451,8 @@ id,date,section,region,author,wordcount,word
 2550,2025-07,Arts,UK,Lucy Mangan,820,international
 2550,2025-07,Arts,UK,Lucy Mangan,820,helplines
 2550,2025-07,Arts,UK,Lucy Mangan,820,found
-2550,2025-07,Arts,UK,Lucy Mangan,820,befrienders.org
+2550,2025-07,Arts,UK,Lucy Mangan,820,befrienders
+2550,2025-07,Arts,UK,Lucy Mangan,820,org
 2556,2026-02,Opinion,UK,Nesrine Malik,966,events
 2556,2026-02,Opinion,UK,Nesrine Malik,966,juxtaposed
 2556,2026-02,Opinion,UK,Nesrine Malik,966,deal
@@ -495020,7 +495101,7 @@ id,date,section,region,author,wordcount,word
 2598,2026-04,Arts,UK,Keza MacDonald,1250,reply
 2598,2026-04,Arts,UK,Keza MacDonald,1250,email
 2598,2026-04,Arts,UK,Keza MacDonald,1250,pushingbuttons
-2598,2026-04,Arts,UK,Keza MacDonald,1250,theguardian.com
+2598,2026-04,Arts,UK,Keza MacDonald,1250,theguardian
 2600,2026-01,Arts,UK,Pamela Hutchinson,912,films
 2600,2026-01,Arts,UK,Pamela Hutchinson,912,slices
 2600,2026-01,Arts,UK,Pamela Hutchinson,912,life
@@ -498035,7 +498116,7 @@ id,date,section,region,author,wordcount,word
 2608,2025-12,Arts,UK,Jeevan Vasagar,850,support
 2608,2025-12,Arts,UK,Jeevan Vasagar,850,guardian
 2608,2025-12,Arts,UK,Jeevan Vasagar,850,copy
-2608,2025-12,Arts,UK,Jeevan Vasagar,850,guardianbookshop.com
+2608,2025-12,Arts,UK,Jeevan Vasagar,850,guardianbookshop
 2608,2025-12,Arts,UK,Jeevan Vasagar,850,delivery
 2608,2025-12,Arts,UK,Jeevan Vasagar,850,charges
 2608,2025-12,Arts,UK,Jeevan Vasagar,850,apply
@@ -501289,7 +501370,7 @@ id,date,section,region,author,wordcount,word
 2631,2025-10,Opinion,AUS,John Quiggin,655,cosset
 2631,2025-10,Opinion,AUS,John Quiggin,655,rank
 2631,2025-10,Opinion,AUS,John Quiggin,655,file
-2631,2025-10,Opinion,AUS,John Quiggin,655,employees.but
+2631,2025-10,Opinion,AUS,John Quiggin,655,employees
 2631,2025-10,Opinion,AUS,John Quiggin,655,remuneration
 2631,2025-10,Opinion,AUS,John Quiggin,655,senior
 2631,2025-10,Opinion,AUS,John Quiggin,655,managers
@@ -504667,8 +504748,9 @@ id,date,section,region,author,wordcount,word
 2649,2025-07,Sport,UK,Júlia Belas Trindade,932,comments
 2649,2025-07,Sport,UK,Júlia Belas Trindade,932,newsletters
 2649,2025-07,Sport,UK,Júlia Belas Trindade,932,email
-2649,2025-07,Sport,UK,Júlia Belas Trindade,932,moving.goalposts
-2649,2025-07,Sport,UK,Júlia Belas Trindade,932,theguardian.com
+2649,2025-07,Sport,UK,Júlia Belas Trindade,932,moving
+2649,2025-07,Sport,UK,Júlia Belas Trindade,932,goalposts
+2649,2025-07,Sport,UK,Júlia Belas Trindade,932,theguardian
 2649,2025-07,Sport,UK,Júlia Belas Trindade,932,extract
 2649,2025-07,Sport,UK,Júlia Belas Trindade,932,free
 2649,2025-07,Sport,UK,Júlia Belas Trindade,932,weekly
@@ -506591,8 +506673,9 @@ id,date,section,region,author,wordcount,word
 2656,2025-06,Lifestyle,UK,Zoe Wood,841,rts
 2656,2025-06,Lifestyle,UK,Zoe Wood,841,issues
 2656,2025-06,Lifestyle,UK,Zoe Wood,841,contact
-2656,2025-06,Lifestyle,UK,Zoe Wood,841,zoe.wood
-2656,2025-06,Lifestyle,UK,Zoe Wood,841,theguardian.com
+2656,2025-06,Lifestyle,UK,Zoe Wood,841,zoe
+2656,2025-06,Lifestyle,UK,Zoe Wood,841,wood
+2656,2025-06,Lifestyle,UK,Zoe Wood,841,theguardian
 2657,2025-06,Arts,UK,Stuart Heritage,1248,world’s
 2657,2025-06,Arts,UK,Stuart Heritage,1248,perfect
 2657,2025-06,Arts,UK,Stuart Heritage,1248,urban
@@ -516029,7 +516112,7 @@ id,date,section,region,author,wordcount,word
 2725,2026-05,Arts,UK,Keza MacDonald,1435,reply
 2725,2026-05,Arts,UK,Keza MacDonald,1435,email
 2725,2026-05,Arts,UK,Keza MacDonald,1435,pushingbuttons
-2725,2026-05,Arts,UK,Keza MacDonald,1435,theguardian.com
+2725,2026-05,Arts,UK,Keza MacDonald,1435,theguardian
 2726,2026-04,Opinion,UK,Laurie Penny,1302,treat
 2726,2026-04,Opinion,UK,Laurie Penny,1302,misogyny
 2726,2026-04,Opinion,UK,Laurie Penny,1302,political
@@ -516981,7 +517064,7 @@ id,date,section,region,author,wordcount,word
 2732,2025-12,Arts,UK,Adam Roberts,796,books
 2732,2025-12,Arts,UK,Adam Roberts,796,2025
 2732,2025-12,Arts,UK,Adam Roberts,796,visit
-2732,2025-12,Arts,UK,Adam Roberts,796,guardianbookshop.com
+2732,2025-12,Arts,UK,Adam Roberts,796,guardianbookshop
 2732,2025-12,Arts,UK,Adam Roberts,796,delivery
 2732,2025-12,Arts,UK,Adam Roberts,796,charges
 2732,2025-12,Arts,UK,Adam Roberts,796,apply
@@ -517911,7 +517994,6 @@ id,date,section,region,author,wordcount,word
 2735,2025-09,Arts,UK,Nadeem Badshah and Lanre Bakare,2994,artists
 2735,2025-09,Arts,UK,Nadeem Badshah and Lanre Bakare,2994,redefined
 2735,2025-09,Arts,UK,Nadeem Badshah and Lanre Bakare,2994,cinema
-2735,2025-09,Arts,UK,Nadeem Badshah and Lanre Bakare,2994,u.s
 2735,2025-09,Arts,UK,Nadeem Badshah and Lanre Bakare,2994,world
 2735,2025-09,Arts,UK,Nadeem Badshah and Lanre Bakare,2994,enormous
 2735,2025-09,Arts,UK,Nadeem Badshah and Lanre Bakare,2994,contributions
@@ -518801,7 +518883,6 @@ id,date,section,region,author,wordcount,word
 2735,2025-09,Arts,UK,Nadeem Badshah and Lanre Bakare,2994,everlasting
 2735,2025-09,Arts,UK,Nadeem Badshah and Lanre Bakare,2994,impact
 2735,2025-09,Arts,UK,Nadeem Badshah and Lanre Bakare,2994,generations
-2735,2025-09,Arts,UK,Nadeem Badshah and Lanre Bakare,2994,r.i.p
 2735,2025-09,Arts,UK,Nadeem Badshah and Lanre Bakare,2994,william
 2735,2025-09,Arts,UK,Nadeem Badshah and Lanre Bakare,2994,shatner
 2735,2025-09,Arts,UK,Nadeem Badshah and Lanre Bakare,2994,offered
@@ -519972,7 +520053,6 @@ id,date,section,region,author,wordcount,word
 2739,2025-09,Lifestyle,UK,Anna Tims,1317,mother’s
 2739,2025-09,Lifestyle,UK,Anna Tims,1317,electricity
 2739,2025-09,Lifestyle,UK,Anna Tims,1317,supplier
-2739,2025-09,Lifestyle,UK,Anna Tims,1317,e.on
 2739,2025-09,Lifestyle,UK,Anna Tims,1317,sending
 2739,2025-09,Lifestyle,UK,Anna Tims,1317,bill
 2739,2025-09,Lifestyle,UK,Anna Tims,1317,estate
@@ -520039,7 +520119,6 @@ id,date,section,region,author,wordcount,word
 2739,2025-09,Lifestyle,UK,Anna Tims,1317,guardian
 2739,2025-09,Lifestyle,UK,Anna Tims,1317,money
 2739,2025-09,Lifestyle,UK,Anna Tims,1317,touch
-2739,2025-09,Lifestyle,UK,Anna Tims,1317,e.on
 2739,2025-09,Lifestyle,UK,Anna Tims,1317,reviewing
 2739,2025-09,Lifestyle,UK,Anna Tims,1317,bereavement
 2739,2025-09,Lifestyle,UK,Anna Tims,1317,procedures
@@ -524923,7 +525002,7 @@ id,date,section,region,author,wordcount,word
 2751,2025-07,Arts,UK,Tom Regan,1650,reply
 2751,2025-07,Arts,UK,Tom Regan,1650,email
 2751,2025-07,Arts,UK,Tom Regan,1650,pushingbuttons
-2751,2025-07,Arts,UK,Tom Regan,1650,theguardian.com
+2751,2025-07,Arts,UK,Tom Regan,1650,theguardian
 2753,2026-01,Opinion,UK,Larry Elliott,935,governments
 2753,2026-01,Opinion,UK,Larry Elliott,935,office
 2753,2026-01,Opinion,UK,Larry Elliott,935,brimming
@@ -529656,8 +529735,8 @@ id,date,section,region,author,wordcount,word
 2777,2026-03,Sport,UK,Barry Glendenning,1173,moorthy
 2777,2026-03,Sport,UK,Barry Glendenning,1173,send
 2777,2026-03,Sport,UK,Barry Glendenning,1173,letters
-2777,2026-03,Sport,UK,Barry Glendenning,1173,the.boss
-2777,2026-03,Sport,UK,Barry Glendenning,1173,theguardian.com
+2777,2026-03,Sport,UK,Barry Glendenning,1173,boss
+2777,2026-03,Sport,UK,Barry Glendenning,1173,theguardian
 2777,2026-03,Sport,UK,Barry Glendenning,1173,today’s
 2777,2026-03,Sport,UK,Barry Glendenning,1173,prizeless
 2777,2026-03,Sport,UK,Barry Glendenning,1173,letter
@@ -540532,7 +540611,6 @@ id,date,section,region,author,wordcount,word
 2871,2026-02,Opinion,US,David Sirota,1249,restricted
 2871,2026-02,Opinion,US,David Sirota,1249,tool
 2871,2026-02,Opinion,US,David Sirota,1249,ruling
-2871,2026-02,Opinion,US,David Sirota,1249,u.s
 2871,2026-02,Opinion,US,David Sirota,1249,presidents
 2871,2026-02,Opinion,US,David Sirota,1249,power
 2871,2026-02,Opinion,US,David Sirota,1249,unilaterally
@@ -547551,7 +547629,7 @@ id,date,section,region,author,wordcount,word
 2941,2025-10,Arts,UK,James Ball,766,support
 2941,2025-10,Arts,UK,James Ball,766,guardian
 2941,2025-10,Arts,UK,James Ball,766,copy
-2941,2025-10,Arts,UK,James Ball,766,guardianbookshop.com
+2941,2025-10,Arts,UK,James Ball,766,guardianbookshop
 2941,2025-10,Arts,UK,James Ball,766,delivery
 2941,2025-10,Arts,UK,James Ball,766,charges
 2941,2025-10,Arts,UK,James Ball,766,apply
@@ -549390,7 +549468,7 @@ id,date,section,region,author,wordcount,word
 2959,2025-10,Arts,UK,"Andrew O'Hagan, Patricia Lockwood, and Guardian readers",693,support
 2959,2025-10,Arts,UK,"Andrew O'Hagan, Patricia Lockwood, and Guardian readers",693,guardian
 2959,2025-10,Arts,UK,"Andrew O'Hagan, Patricia Lockwood, and Guardian readers",693,copy
-2959,2025-10,Arts,UK,"Andrew O'Hagan, Patricia Lockwood, and Guardian readers",693,guardianbookshop.com
+2959,2025-10,Arts,UK,"Andrew O'Hagan, Patricia Lockwood, and Guardian readers",693,guardianbookshop
 2959,2025-10,Arts,UK,"Andrew O'Hagan, Patricia Lockwood, and Guardian readers",693,delivery
 2959,2025-10,Arts,UK,"Andrew O'Hagan, Patricia Lockwood, and Guardian readers",693,charges
 2959,2025-10,Arts,UK,"Andrew O'Hagan, Patricia Lockwood, and Guardian readers",693,apply
@@ -549536,7 +549614,7 @@ id,date,section,region,author,wordcount,word
 2959,2025-10,Arts,UK,"Andrew O'Hagan, Patricia Lockwood, and Guardian readers",693,support
 2959,2025-10,Arts,UK,"Andrew O'Hagan, Patricia Lockwood, and Guardian readers",693,guardian
 2959,2025-10,Arts,UK,"Andrew O'Hagan, Patricia Lockwood, and Guardian readers",693,copy
-2959,2025-10,Arts,UK,"Andrew O'Hagan, Patricia Lockwood, and Guardian readers",693,guardianbookshop.com
+2959,2025-10,Arts,UK,"Andrew O'Hagan, Patricia Lockwood, and Guardian readers",693,guardianbookshop
 2959,2025-10,Arts,UK,"Andrew O'Hagan, Patricia Lockwood, and Guardian readers",693,andrew
 2959,2025-10,Arts,UK,"Andrew O'Hagan, Patricia Lockwood, and Guardian readers",693,guardian
 2959,2025-10,Arts,UK,"Andrew O'Hagan, Patricia Lockwood, and Guardian readers",693,reader
@@ -563734,7 +563812,7 @@ id,date,section,region,author,wordcount,word
 3041,2026-01,Arts,UK,Katy Hessel,1099,support
 3041,2026-01,Arts,UK,Katy Hessel,1099,guardian
 3041,2026-01,Arts,UK,Katy Hessel,1099,copy
-3041,2026-01,Arts,UK,Katy Hessel,1099,guardianbookshop.com
+3041,2026-01,Arts,UK,Katy Hessel,1099,guardianbookshop
 3041,2026-01,Arts,UK,Katy Hessel,1099,delivery
 3041,2026-01,Arts,UK,Katy Hessel,1099,charges
 3041,2026-01,Arts,UK,Katy Hessel,1099,apply
@@ -571930,7 +572008,7 @@ id,date,section,region,author,wordcount,word
 3080,2025-06,Arts,UK,Lucy Knight,435,support
 3080,2025-06,Arts,UK,Lucy Knight,435,guardian
 3080,2025-06,Arts,UK,Lucy Knight,435,copy
-3080,2025-06,Arts,UK,Lucy Knight,435,guardianbookshop.com
+3080,2025-06,Arts,UK,Lucy Knight,435,guardianbookshop
 3080,2025-06,Arts,UK,Lucy Knight,435,delivery
 3080,2025-06,Arts,UK,Lucy Knight,435,charges
 3080,2025-06,Arts,UK,Lucy Knight,435,apply
@@ -584400,7 +584478,8 @@ id,date,section,region,author,wordcount,word
 3147,2025-06,Arts,UK,"Phil Harrison, Ali Catterall, Nicole Vassell and Graeme Virtue",461,suddenly
 3147,2025-06,Arts,UK,"Phil Harrison, Ali Catterall, Nicole Vassell and Graeme Virtue",461,bursting
 3147,2025-06,Arts,UK,"Phil Harrison, Ali Catterall, Nicole Vassell and Graeme Virtue",461,flames
-3147,2025-06,Arts,UK,"Phil Harrison, Ali Catterall, Nicole Vassell and Graeme Virtue",461,driveway.ali
+3147,2025-06,Arts,UK,"Phil Harrison, Ali Catterall, Nicole Vassell and Graeme Virtue",461,driveway
+3147,2025-06,Arts,UK,"Phil Harrison, Ali Catterall, Nicole Vassell and Graeme Virtue",461,ali
 3147,2025-06,Arts,UK,"Phil Harrison, Ali Catterall, Nicole Vassell and Graeme Virtue",461,catterall
 3147,2025-06,Arts,UK,"Phil Harrison, Ali Catterall, Nicole Vassell and Graeme Virtue",461,lost
 3147,2025-06,Arts,UK,"Phil Harrison, Ali Catterall, Nicole Vassell and Graeme Virtue",461,family
@@ -599284,7 +599363,7 @@ id,date,section,region,author,wordcount,word
 3234,2025-08,Arts,UK,Steven Poole,717,support
 3234,2025-08,Arts,UK,Steven Poole,717,guardian
 3234,2025-08,Arts,UK,Steven Poole,717,copy
-3234,2025-08,Arts,UK,Steven Poole,717,guardianbookshop.com
+3234,2025-08,Arts,UK,Steven Poole,717,guardianbookshop
 3234,2025-08,Arts,UK,Steven Poole,717,delivery
 3234,2025-08,Arts,UK,Steven Poole,717,charges
 3234,2025-08,Arts,UK,Steven Poole,717,apply
@@ -603292,7 +603371,7 @@ id,date,section,region,author,wordcount,word
 3278,2025-09,Arts,UK,Sam Leith,706,support
 3278,2025-09,Arts,UK,Sam Leith,706,guardian
 3278,2025-09,Arts,UK,Sam Leith,706,copy
-3278,2025-09,Arts,UK,Sam Leith,706,guardianbookshop.com
+3278,2025-09,Arts,UK,Sam Leith,706,guardianbookshop
 3278,2025-09,Arts,UK,Sam Leith,706,delivery
 3278,2025-09,Arts,UK,Sam Leith,706,charges
 3278,2025-09,Arts,UK,Sam Leith,706,apply
@@ -605816,7 +605895,8 @@ id,date,section,region,author,wordcount,word
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,weekday
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,courses
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,months
-3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,pureoutdoor.co.uk
+3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,pureoutdoor
+3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,uk
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,abstract
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,painting
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,spain
@@ -605888,7 +605968,7 @@ id,date,section,region,author,wordcount,word
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,nights
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,19
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,26
-3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,granadaculturalholidays.com
+3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,granadaculturalholidays
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,ottolenghi
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,inspired
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,vegetarian
@@ -605961,7 +606041,7 @@ id,date,section,region,author,wordcount,word
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,september
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,13
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,november
-3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,responsibletravel.com
+3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,responsibletravel
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,street
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,dance
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,buckinghamshire
@@ -606023,7 +606103,7 @@ id,date,section,region,author,wordcount,word
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,7
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,9
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,april
-3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,urbanstrides.com
+3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,urbanstrides
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,sea
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,shanty
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,weekend
@@ -606088,7 +606168,8 @@ id,date,section,region,author,wordcount,word
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,october
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,3
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,november
-3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,hfholidays.co.uk
+3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,hfholidays
+3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,uk
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,creative
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,writing
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,crete
@@ -606154,7 +606235,7 @@ id,date,section,region,author,wordcount,word
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,11
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,18
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,august
-3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,simpsontravel.com
+3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,simpsontravel
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,introduction
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,beekeeping
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,mid
@@ -606218,7 +606299,9 @@ id,date,section,region,author,wordcount,word
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,5
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,6
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,september
-3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,cat.org.uk
+3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,cat
+3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,org
+3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,uk
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,sailing
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,beginners
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,essex
@@ -606285,7 +606368,7 @@ id,date,section,region,author,wordcount,word
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,4
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,6
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,september
-3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,essexoutdoors.com
+3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,essexoutdoors
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,introduction
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,water
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,swimming
@@ -606346,7 +606429,7 @@ id,date,section,region,author,wordcount,word
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,11
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,17
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,june
-3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,swimtrek.com
+3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,swimtrek
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,mosaic
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,turkey
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,ingi
@@ -606406,7 +606489,7 @@ id,date,section,region,author,wordcount,word
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,april
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,17
 3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,october
-3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,responsibletravel.com
+3298,2026-01,Lifestyle,UK,Rachel Dixon,1244,responsibletravel
 3300,2025-11,Opinion,UK,Camilla Born,1012,painfully
 3300,2025-11,Opinion,UK,Camilla Born,1012,energy
 3300,2025-11,Opinion,UK,Camilla Born,1012,bills
@@ -609091,8 +609174,8 @@ id,date,section,region,author,wordcount,word
 3307,2025-08,Lifestyle,US,Jon Bitner,714,time
 3307,2025-08,Lifestyle,US,Jon Bitner,714,life
 3307,2025-08,Lifestyle,US,Jon Bitner,714,contact
-3307,2025-08,Lifestyle,US,Jon Bitner,714,thefilter.us
-3307,2025-08,Lifestyle,US,Jon Bitner,714,theguardian.com
+3307,2025-08,Lifestyle,US,Jon Bitner,714,thefilter
+3307,2025-08,Lifestyle,US,Jon Bitner,714,theguardian
 3309,2025-11,Arts,UK,Gwilym Mumford,1059,love
 3309,2025-11,Arts,UK,Gwilym Mumford,1059,revisiting
 3309,2025-11,Arts,UK,Gwilym Mumford,1059,articles
@@ -617416,7 +617499,7 @@ id,date,section,region,author,wordcount,word
 3364,2026-03,Arts,UK,Keza MacDonald,1569,reply
 3364,2026-03,Arts,UK,Keza MacDonald,1569,email
 3364,2026-03,Arts,UK,Keza MacDonald,1569,pushingbuttons
-3364,2026-03,Arts,UK,Keza MacDonald,1569,theguardian.com
+3364,2026-03,Arts,UK,Keza MacDonald,1569,theguardian
 3365,2025-12,Arts,UK,Ben Child,1256,decade
 3365,2025-12,Arts,UK,Ben Child,1256,james
 3365,2025-12,Arts,UK,Ben Child,1256,cameron’s
@@ -619980,7 +620063,7 @@ id,date,section,region,author,wordcount,word
 3380,2026-01,Lifestyle,UK,NA,2921,send
 3380,2026-01,Lifestyle,UK,NA,2921,questions
 3380,2026-01,Lifestyle,UK,NA,2921,nq
-3380,2026-01,Lifestyle,UK,NA,2921,theguardian.com
+3380,2026-01,Lifestyle,UK,NA,2921,theguardian
 3380,2026-01,Lifestyle,UK,NA,2921,readers
 3380,2026-01,Lifestyle,UK,NA,2921,reply
 3380,2026-01,Lifestyle,UK,NA,2921,it’s
@@ -630676,7 +630759,8 @@ id,date,section,region,author,wordcount,word
 3442,2025-09,Arts,UK,Paula Cocozza,877,universal
 3442,2025-09,Arts,UK,Paula Cocozza,877,turing
 3442,2025-09,Arts,UK,Paula Cocozza,877,machine
-3442,2025-09,Arts,UK,Paula Cocozza,877,universalturingmachine.co.uk
+3442,2025-09,Arts,UK,Paula Cocozza,877,universalturingmachine
+3442,2025-09,Arts,UK,Paula Cocozza,877,uk
 3447,2025-12,Lifestyle,UK,"Nadia Khomami, arts and culture correspondent",1290,edward
 3447,2025-12,Lifestyle,UK,"Nadia Khomami, arts and culture correspondent",1290,enninful
 3447,2025-12,Lifestyle,UK,"Nadia Khomami, arts and culture correspondent",1290,scouted
@@ -651751,7 +651835,7 @@ id,date,section,region,author,wordcount,word
 3547,2026-02,Arts,UK,Keith Stuart,1659,newsletter
 3547,2026-02,Arts,UK,Keith Stuart,1659,email
 3547,2026-02,Arts,UK,Keith Stuart,1659,pushingbuttons
-3547,2026-02,Arts,UK,Keith Stuart,1659,theguardian.com
+3547,2026-02,Arts,UK,Keith Stuart,1659,theguardian
 3548,2025-09,Sport,UK,Guardian readers and Alfie Packham,928,paid
 3548,2025-09,Sport,UK,Guardian readers and Alfie Packham,928,puddings
 3548,2025-09,Sport,UK,Guardian readers and Alfie Packham,928,1983
@@ -661818,7 +661902,7 @@ id,date,section,region,author,wordcount,word
 3603,2025-07,Arts,UK,Anthony Cummins,762,guardian
 3603,2025-07,Arts,UK,Anthony Cummins,762,buy
 3603,2025-07,Arts,UK,Anthony Cummins,762,copy
-3603,2025-07,Arts,UK,Anthony Cummins,762,guardianbookshop.com
+3603,2025-07,Arts,UK,Anthony Cummins,762,guardianbookshop
 3603,2025-07,Arts,UK,Anthony Cummins,762,delivery
 3603,2025-07,Arts,UK,Anthony Cummins,762,charges
 3603,2025-07,Arts,UK,Anthony Cummins,762,apply
@@ -662344,7 +662428,6 @@ id,date,section,region,author,wordcount,word
 3612,2025-06,Arts,UK,Emine Saner,1477,directed
 3612,2025-06,Arts,UK,Emine Saner,1477,2011
 3612,2025-06,Arts,UK,Emine Saner,1477,film
-3612,2025-06,Arts,UK,Emine Saner,1477,w.e
 3612,2025-06,Arts,UK,Emine Saner,1477,laughs
 3612,2025-06,Arts,UK,Emine Saner,1477,can’t
 3612,2025-06,Arts,UK,Emine Saner,1477,nda
@@ -662760,7 +662843,7 @@ id,date,section,region,author,wordcount,word
 3619,2025-06,Arts,UK,"Rachel Clarke, Vincenzo Latronico and Guardian readers",702,guardian
 3619,2025-06,Arts,UK,"Rachel Clarke, Vincenzo Latronico and Guardian readers",702,observer
 3619,2025-06,Arts,UK,"Rachel Clarke, Vincenzo Latronico and Guardian readers",702,copy
-3619,2025-06,Arts,UK,"Rachel Clarke, Vincenzo Latronico and Guardian readers",702,guardianbookshop.com
+3619,2025-06,Arts,UK,"Rachel Clarke, Vincenzo Latronico and Guardian readers",702,guardianbookshop
 3619,2025-06,Arts,UK,"Rachel Clarke, Vincenzo Latronico and Guardian readers",702,delivery
 3619,2025-06,Arts,UK,"Rachel Clarke, Vincenzo Latronico and Guardian readers",702,charges
 3619,2025-06,Arts,UK,"Rachel Clarke, Vincenzo Latronico and Guardian readers",702,apply
@@ -662907,7 +662990,7 @@ id,date,section,region,author,wordcount,word
 3619,2025-06,Arts,UK,"Rachel Clarke, Vincenzo Latronico and Guardian readers",702,support
 3619,2025-06,Arts,UK,"Rachel Clarke, Vincenzo Latronico and Guardian readers",702,guardian
 3619,2025-06,Arts,UK,"Rachel Clarke, Vincenzo Latronico and Guardian readers",702,copy
-3619,2025-06,Arts,UK,"Rachel Clarke, Vincenzo Latronico and Guardian readers",702,guardianbookshop.com
+3619,2025-06,Arts,UK,"Rachel Clarke, Vincenzo Latronico and Guardian readers",702,guardianbookshop
 3619,2025-06,Arts,UK,"Rachel Clarke, Vincenzo Latronico and Guardian readers",702,delivery
 3619,2025-06,Arts,UK,"Rachel Clarke, Vincenzo Latronico and Guardian readers",702,charges
 3619,2025-06,Arts,UK,"Rachel Clarke, Vincenzo Latronico and Guardian readers",702,apply
@@ -664811,7 +664894,7 @@ id,date,section,region,author,wordcount,word
 3642,2025-07,Arts,UK,Camilla Grudova,786,support
 3642,2025-07,Arts,UK,Camilla Grudova,786,guardian
 3642,2025-07,Arts,UK,Camilla Grudova,786,copy
-3642,2025-07,Arts,UK,Camilla Grudova,786,guardianbookshop.com
+3642,2025-07,Arts,UK,Camilla Grudova,786,guardianbookshop
 3642,2025-07,Arts,UK,Camilla Grudova,786,delivery
 3642,2025-07,Arts,UK,Camilla Grudova,786,charges
 3642,2025-07,Arts,UK,Camilla Grudova,786,apply
@@ -666767,7 +666850,7 @@ id,date,section,region,author,wordcount,word
 3658,2025-12,Arts,UK,Charlie English,1379,support
 3658,2025-12,Arts,UK,Charlie English,1379,guardian
 3658,2025-12,Arts,UK,Charlie English,1379,copy
-3658,2025-12,Arts,UK,Charlie English,1379,guardianbookshop.com
+3658,2025-12,Arts,UK,Charlie English,1379,guardianbookshop
 3658,2025-12,Arts,UK,Charlie English,1379,delivery
 3658,2025-12,Arts,UK,Charlie English,1379,charges
 3658,2025-12,Arts,UK,Charlie English,1379,apply
@@ -681748,9 +681831,10 @@ id,date,section,region,author,wordcount,word
 3753,2025-08,Arts,UK,Jason Okundaye,1948,123
 3753,2025-08,Arts,UK,Jason Okundaye,1948,email
 3753,2025-08,Arts,UK,Jason Okundaye,1948,jo
-3753,2025-08,Arts,UK,Jason Okundaye,1948,samaritans.org
+3753,2025-08,Arts,UK,Jason Okundaye,1948,samaritans
+3753,2025-08,Arts,UK,Jason Okundaye,1948,org
 3753,2025-08,Arts,UK,Jason Okundaye,1948,jo
-3753,2025-08,Arts,UK,Jason Okundaye,1948,samaritans.ie
+3753,2025-08,Arts,UK,Jason Okundaye,1948,samaritans
 3753,2025-08,Arts,UK,Jason Okundaye,1948,call
 3753,2025-08,Arts,UK,Jason Okundaye,1948,text
 3753,2025-08,Arts,UK,Jason Okundaye,1948,national
@@ -681759,7 +681843,8 @@ id,date,section,region,author,wordcount,word
 3753,2025-08,Arts,UK,Jason Okundaye,1948,lifeline
 3753,2025-08,Arts,UK,Jason Okundaye,1948,988
 3753,2025-08,Arts,UK,Jason Okundaye,1948,chat
-3753,2025-08,Arts,UK,Jason Okundaye,1948,988lifeline.org
+3753,2025-08,Arts,UK,Jason Okundaye,1948,988lifeline
+3753,2025-08,Arts,UK,Jason Okundaye,1948,org
 3753,2025-08,Arts,UK,Jason Okundaye,1948,text
 3753,2025-08,Arts,UK,Jason Okundaye,1948,home
 3753,2025-08,Arts,UK,Jason Okundaye,1948,741741
@@ -681777,7 +681862,8 @@ id,date,section,region,author,wordcount,word
 3753,2025-08,Arts,UK,Jason Okundaye,1948,international
 3753,2025-08,Arts,UK,Jason Okundaye,1948,helplines
 3753,2025-08,Arts,UK,Jason Okundaye,1948,found
-3753,2025-08,Arts,UK,Jason Okundaye,1948,befrienders.org
+3753,2025-08,Arts,UK,Jason Okundaye,1948,befrienders
+3753,2025-08,Arts,UK,Jason Okundaye,1948,org
 3755,2025-10,Sport,US,Bryan Armen Graham in New York,1279,nba
 3755,2025-10,Sport,US,Bryan Armen Graham in New York,1279,gambling
 3755,2025-10,Sport,US,Bryan Armen Graham in New York,1279,scandal
@@ -683827,7 +683913,7 @@ id,date,section,region,author,wordcount,word
 3760,2025-08,Arts,UK,Philip Ball,962,support
 3760,2025-08,Arts,UK,Philip Ball,962,guardian
 3760,2025-08,Arts,UK,Philip Ball,962,copy
-3760,2025-08,Arts,UK,Philip Ball,962,guardianbookshop.com
+3760,2025-08,Arts,UK,Philip Ball,962,guardianbookshop
 3760,2025-08,Arts,UK,Philip Ball,962,delivery
 3760,2025-08,Arts,UK,Philip Ball,962,charges
 3760,2025-08,Arts,UK,Philip Ball,962,apply
@@ -713637,8 +713723,8 @@ id,date,section,region,author,wordcount,word
 3932,2025-07,Sport,UK,Barry Glendenning,1020,hearson
 3932,2025-07,Sport,UK,Barry Glendenning,1020,send
 3932,2025-07,Sport,UK,Barry Glendenning,1020,letters
-3932,2025-07,Sport,UK,Barry Glendenning,1020,the.boss
-3932,2025-07,Sport,UK,Barry Glendenning,1020,theguardian.com
+3932,2025-07,Sport,UK,Barry Glendenning,1020,boss
+3932,2025-07,Sport,UK,Barry Glendenning,1020,theguardian
 3932,2025-07,Sport,UK,Barry Glendenning,1020,today’s
 3932,2025-07,Sport,UK,Barry Glendenning,1020,winner
 3932,2025-07,Sport,UK,Barry Glendenning,1020,prizeless
@@ -724631,7 +724717,7 @@ id,date,section,region,author,wordcount,word
 3974,2025-12,Lifestyle,UK,Jane Hoskyn,1559,newsletter
 3974,2025-12,Lifestyle,UK,Jane Hoskyn,1559,emailing
 3974,2025-12,Lifestyle,UK,Jane Hoskyn,1559,thefilter
-3974,2025-12,Lifestyle,UK,Jane Hoskyn,1559,theguardian.com
+3974,2025-12,Lifestyle,UK,Jane Hoskyn,1559,theguardian
 3975,2025-12,Lifestyle,AUS,Nicholas Jordan,1568,bad
 3975,2025-12,Lifestyle,AUS,Nicholas Jordan,1568,sorbet
 3975,2025-12,Lifestyle,AUS,Nicholas Jordan,1568,i’ve
@@ -729094,7 +729180,7 @@ id,date,section,region,author,wordcount,word
 3989,2025-11,Arts,UK,Keza MacDonald,1603,newsletter
 3989,2025-11,Arts,UK,Keza MacDonald,1603,email
 3989,2025-11,Arts,UK,Keza MacDonald,1603,pushingbuttons
-3989,2025-11,Arts,UK,Keza MacDonald,1603,theguardian.com
+3989,2025-11,Arts,UK,Keza MacDonald,1603,theguardian
 3992,2025-06,Lifestyle,UK,Linda Geddes,904,tickets
 3992,2025-06,Lifestyle,UK,Linda Geddes,904,bought
 3992,2025-06,Lifestyle,UK,Linda Geddes,904,line
@@ -739230,7 +739316,7 @@ id,date,section,region,author,wordcount,word
 4038,2025-09,Arts,UK,As told to Rich Pelley,1390,support
 4038,2025-09,Arts,UK,As told to Rich Pelley,1390,guardian
 4038,2025-09,Arts,UK,As told to Rich Pelley,1390,copy
-4038,2025-09,Arts,UK,As told to Rich Pelley,1390,guardianbookshop.com
+4038,2025-09,Arts,UK,As told to Rich Pelley,1390,guardianbookshop
 4038,2025-09,Arts,UK,As told to Rich Pelley,1390,delivery
 4038,2025-09,Arts,UK,As told to Rich Pelley,1390,charges
 4038,2025-09,Arts,UK,As told to Rich Pelley,1390,apply
@@ -740787,7 +740873,7 @@ id,date,section,region,author,wordcount,word
 4051,2025-07,Opinion,UK,Cian Ginty,1154,cian
 4051,2025-07,Opinion,UK,Cian Ginty,1154,ginty
 4051,2025-07,Opinion,UK,Cian Ginty,1154,editor
-4051,2025-07,Opinion,UK,Cian Ginty,1154,irishcycle.com
+4051,2025-07,Opinion,UK,Cian Ginty,1154,irishcycle
 4052,2025-10,Opinion,AUS,Marcia Langton,1472,conservative
 4052,2025-10,Opinion,AUS,Marcia Langton,1472,political
 4052,2025-10,Opinion,AUS,Marcia Langton,1472,leaders
@@ -750638,7 +750724,6 @@ id,date,section,region,author,wordcount,word
 4092,2025-11,Sport,US,Aaron Timms,1707,time
 4092,2025-11,Sport,US,Aaron Timms,1707,tested
 4092,2025-11,Sport,US,Aaron Timms,1707,assets
-4092,2025-11,Sport,US,Aaron Timms,1707,i.e
 4092,2025-11,Sport,US,Aaron Timms,1707,games
 4092,2025-11,Sport,US,Aaron Timms,1707,players
 4092,2025-11,Sport,US,Aaron Timms,1707,modern
@@ -760224,7 +760309,7 @@ id,date,section,region,author,wordcount,word
 4119,2026-01,Lifestyle,UK,NA,4357,send
 4119,2026-01,Lifestyle,UK,NA,4357,questions
 4119,2026-01,Lifestyle,UK,NA,4357,nq
-4119,2026-01,Lifestyle,UK,NA,4357,theguardian.com
+4119,2026-01,Lifestyle,UK,NA,4357,theguardian
 4119,2026-01,Lifestyle,UK,NA,4357,readers
 4119,2026-01,Lifestyle,UK,NA,4357,reply
 4119,2026-01,Lifestyle,UK,NA,4357,can’t
@@ -761132,7 +761217,8 @@ id,date,section,region,author,wordcount,word
 4119,2026-01,Lifestyle,UK,NA,4357,that’s
 4119,2026-01,Lifestyle,UK,NA,4357,potentially
 4119,2026-01,Lifestyle,UK,NA,4357,life
-4119,2026-01,Lifestyle,UK,NA,4357,saving.hummusexual
+4119,2026-01,Lifestyle,UK,NA,4357,saving
+4119,2026-01,Lifestyle,UK,NA,4357,hummusexual
 4119,2026-01,Lifestyle,UK,NA,4357,meta
 4119,2026-01,Lifestyle,UK,NA,4357,suspended
 4119,2026-01,Lifestyle,UK,NA,4357,facebook
@@ -764732,7 +764818,7 @@ id,date,section,region,author,wordcount,word
 4127,2025-11,Lifestyle,UK,NA,1707,send
 4127,2025-11,Lifestyle,UK,NA,1707,questions
 4127,2025-11,Lifestyle,UK,NA,1707,nq
-4127,2025-11,Lifestyle,UK,NA,1707,theguardian.com
+4127,2025-11,Lifestyle,UK,NA,1707,theguardian
 4127,2025-11,Lifestyle,UK,NA,1707,readers
 4127,2025-11,Lifestyle,UK,NA,1707,reply
 4127,2025-11,Lifestyle,UK,NA,1707,gorgoblin
@@ -765200,7 +765286,8 @@ id,date,section,region,author,wordcount,word
 4127,2025-11,Lifestyle,UK,NA,1707,denies
 4127,2025-11,Lifestyle,UK,NA,1707,possibility
 4127,2025-11,Lifestyle,UK,NA,1707,negative
-4127,2025-11,Lifestyle,UK,NA,1707,outcomes.postapocalypselou
+4127,2025-11,Lifestyle,UK,NA,1707,outcomes
+4127,2025-11,Lifestyle,UK,NA,1707,postapocalypselou
 4127,2025-11,Lifestyle,UK,NA,1707,i’m
 4127,2025-11,Lifestyle,UK,NA,1707,day
 4127,2025-11,Lifestyle,UK,NA,1707,people
@@ -786251,7 +786338,7 @@ id,date,section,region,author,wordcount,word
 4191,2026-02,Lifestyle,UK,Rachel Dixon,2462,andreas
 4191,2026-02,Lifestyle,UK,Rachel Dixon,2462,graf’s
 4191,2026-02,Lifestyle,UK,Rachel Dixon,2462,journey
-4191,2026-02,Lifestyle,UK,Rachel Dixon,2462,andreasgraf.co
+4191,2026-02,Lifestyle,UK,Rachel Dixon,2462,andreasgraf
 4195,2025-09,Lifestyle,UK,Tara Russell,1551,bright
 4195,2025-09,Lifestyle,UK,Tara Russell,1551,cafe
 4195,2025-09,Lifestyle,UK,Tara Russell,1551,leith
@@ -788763,7 +788850,8 @@ id,date,section,region,author,wordcount,word
 4206,2025-07,Opinion,UK,George Monbiot,1184,globally
 4206,2025-07,Opinion,UK,George Monbiot,1184,book
 4206,2025-07,Opinion,UK,George Monbiot,1184,tickets
-4206,2025-07,Opinion,UK,George Monbiot,1184,guardian.live
+4206,2025-07,Opinion,UK,George Monbiot,1184,guardian
+4206,2025-07,Opinion,UK,George Monbiot,1184,live
 4206,2025-07,Opinion,UK,George Monbiot,1184,opinion
 4206,2025-07,Opinion,UK,George Monbiot,1184,issues
 4206,2025-07,Opinion,UK,George Monbiot,1184,raised
@@ -791046,7 +791134,7 @@ id,date,section,region,author,wordcount,word
 4215,2025-06,Opinion,US,Robert Reich,1216,contested
 4215,2025-06,Opinion,US,Robert Reich,1216,york
 4215,2025-06,Opinion,US,Robert Reich,1216,times
-4215,2025-06,Opinion,US,Robert Reich,1216,reporting.but
+4215,2025-06,Opinion,US,Robert Reich,1216,reporting
 4215,2025-06,Opinion,US,Robert Reich,1216,republicans
 4215,2025-06,Opinion,US,Robert Reich,1216,concerned
 4215,2025-06,Opinion,US,Robert Reich,1216,representative
@@ -791418,7 +791506,8 @@ id,date,section,region,author,wordcount,word
 4215,2025-06,Opinion,US,Robert Reich,1216,guardian
 4215,2025-06,Opinion,US,Robert Reich,1216,columnist
 4215,2025-06,Opinion,US,Robert Reich,1216,newsletter
-4215,2025-06,Opinion,US,Robert Reich,1216,robertreich.substack.com
+4215,2025-06,Opinion,US,Robert Reich,1216,robertreich
+4215,2025-06,Opinion,US,Robert Reich,1216,substack
 4215,2025-06,Opinion,US,Robert Reich,1216,article
 4215,2025-06,Opinion,US,Robert Reich,1216,amended
 4215,2025-06,Opinion,US,Robert Reich,1216,4
@@ -793043,7 +793132,7 @@ id,date,section,region,author,wordcount,word
 4223,2025-06,Arts,UK,Keith Stuart,1273,reply
 4223,2025-06,Arts,UK,Keith Stuart,1273,email
 4223,2025-06,Arts,UK,Keith Stuart,1273,pushingbuttons
-4223,2025-06,Arts,UK,Keith Stuart,1273,theguardian.com
+4223,2025-06,Arts,UK,Keith Stuart,1273,theguardian
 4225,2025-07,Sport,UK,Katy Murrells and Bryan Armen Graham (for a bit),5888,it’s
 4225,2025-07,Sport,UK,Katy Murrells and Bryan Armen Graham (for a bit),5888,time
 4225,2025-07,Sport,UK,Katy Murrells and Bryan Armen Graham (for a bit),5888,wrap
@@ -802336,9 +802425,9 @@ id,date,section,region,author,wordcount,word
 4245,2026-02,Sport,UK,Emillia Hawkins,2663,osula
 4245,2026-02,Sport,UK,Emillia Hawkins,2663,wissa
 4245,2026-02,Sport,UK,Emillia Hawkins,2663,barnes
-4245,2026-02,Sport,UK,Emillia Hawkins,2663,j.murphy
+4245,2026-02,Sport,UK,Emillia Hawkins,2663,murphy
 4245,2026-02,Sport,UK,Emillia Hawkins,2663,willock
-4245,2026-02,Sport,UK,Emillia Hawkins,2663,a.murphy
+4245,2026-02,Sport,UK,Emillia Hawkins,2663,murphy
 4245,2026-02,Sport,UK,Emillia Hawkins,2663,shahar
 4245,2026-02,Sport,UK,Emillia Hawkins,2663,everton
 4245,2026-02,Sport,UK,Emillia Hawkins,2663,xi
@@ -808114,7 +808203,8 @@ id,date,section,region,author,wordcount,word
 4263,2025-06,Opinion,UK,Devi Sridhar,1169,tips
 4263,2025-06,Opinion,UK,Devi Sridhar,1169,book
 4263,2025-06,Opinion,UK,Devi Sridhar,1169,tickets
-4263,2025-06,Opinion,UK,Devi Sridhar,1169,guardian.live
+4263,2025-06,Opinion,UK,Devi Sridhar,1169,guardian
+4263,2025-06,Opinion,UK,Devi Sridhar,1169,live
 4266,2025-11,Lifestyle,UK,NA,2017,baddies
 4266,2025-11,Lifestyle,UK,NA,2017,dreamed
 4266,2025-11,Lifestyle,UK,NA,2017,novels
@@ -808138,7 +808228,7 @@ id,date,section,region,author,wordcount,word
 4266,2025-11,Lifestyle,UK,NA,2017,send
 4266,2025-11,Lifestyle,UK,NA,2017,questions
 4266,2025-11,Lifestyle,UK,NA,2017,nq
-4266,2025-11,Lifestyle,UK,NA,2017,theguardian.com
+4266,2025-11,Lifestyle,UK,NA,2017,theguardian
 4266,2025-11,Lifestyle,UK,NA,2017,readers
 4266,2025-11,Lifestyle,UK,NA,2017,reply
 4266,2025-11,Lifestyle,UK,NA,2017,francis
@@ -823403,7 +823493,7 @@ id,date,section,region,author,wordcount,word
 4297,2026-02,Arts,UK,David Shariatmadari,2607,support
 4297,2026-02,Arts,UK,David Shariatmadari,2607,guardian
 4297,2026-02,Arts,UK,David Shariatmadari,2607,copy
-4297,2026-02,Arts,UK,David Shariatmadari,2607,guardianbookshop.com
+4297,2026-02,Arts,UK,David Shariatmadari,2607,guardianbookshop
 4297,2026-02,Arts,UK,David Shariatmadari,2607,delivery
 4297,2026-02,Arts,UK,David Shariatmadari,2607,charges
 4297,2026-02,Arts,UK,David Shariatmadari,2607,apply
@@ -830609,7 +830699,7 @@ id,date,section,region,author,wordcount,word
 4314,2025-06,Arts,UK,Keith Stuart,1314,newsletter
 4314,2025-06,Arts,UK,Keith Stuart,1314,email
 4314,2025-06,Arts,UK,Keith Stuart,1314,pushingbuttons
-4314,2025-06,Arts,UK,Keith Stuart,1314,theguardian.com
+4314,2025-06,Arts,UK,Keith Stuart,1314,theguardian
 4317,2026-04,Lifestyle,UK,Alan Martin,3279,isn’t
 4317,2026-04,Lifestyle,UK,Alan Martin,3279,miss
 4317,2026-04,Lifestyle,UK,Alan Martin,3279,pre
@@ -835996,7 +836086,8 @@ id,date,section,region,author,wordcount,word
 4329,2025-08,Arts,UK,Cath Clarke,1592,uk
 4329,2025-08,Arts,UK,Cath Clarke,1592,cinemas
 4329,2025-08,Arts,UK,Cath Clarke,1592,streaming
-4329,2025-08,Arts,UK,Cath Clarke,1592,jolt.film
+4329,2025-08,Arts,UK,Cath Clarke,1592,jolt
+4329,2025-08,Arts,UK,Cath Clarke,1592,film
 4329,2025-08,Arts,UK,Cath Clarke,1592,8
 4329,2025-08,Arts,UK,Cath Clarke,1592,august
 4329,2025-08,Arts,UK,Cath Clarke,1592,uk
@@ -836011,7 +836102,8 @@ id,date,section,region,author,wordcount,word
 4329,2025-08,Arts,UK,Cath Clarke,1592,email
 4329,2025-08,Arts,UK,Cath Clarke,1592,pat
 4329,2025-08,Arts,UK,Cath Clarke,1592,papyrus
-4329,2025-08,Arts,UK,Cath Clarke,1592,uk.org
+4329,2025-08,Arts,UK,Cath Clarke,1592,uk
+4329,2025-08,Arts,UK,Cath Clarke,1592,org
 4329,2025-08,Arts,UK,Cath Clarke,1592,uk
 4329,2025-08,Arts,UK,Cath Clarke,1592,ireland
 4329,2025-08,Arts,UK,Cath Clarke,1592,samaritans
@@ -836021,9 +836113,10 @@ id,date,section,region,author,wordcount,word
 4329,2025-08,Arts,UK,Cath Clarke,1592,123
 4329,2025-08,Arts,UK,Cath Clarke,1592,email
 4329,2025-08,Arts,UK,Cath Clarke,1592,jo
-4329,2025-08,Arts,UK,Cath Clarke,1592,samaritans.org
+4329,2025-08,Arts,UK,Cath Clarke,1592,samaritans
+4329,2025-08,Arts,UK,Cath Clarke,1592,org
 4329,2025-08,Arts,UK,Cath Clarke,1592,jo
-4329,2025-08,Arts,UK,Cath Clarke,1592,samaritans.ie
+4329,2025-08,Arts,UK,Cath Clarke,1592,samaritans
 4329,2025-08,Arts,UK,Cath Clarke,1592,national
 4329,2025-08,Arts,UK,Cath Clarke,1592,suicide
 4329,2025-08,Arts,UK,Cath Clarke,1592,prevention
@@ -836050,7 +836143,8 @@ id,date,section,region,author,wordcount,word
 4329,2025-08,Arts,UK,Cath Clarke,1592,international
 4329,2025-08,Arts,UK,Cath Clarke,1592,helplines
 4329,2025-08,Arts,UK,Cath Clarke,1592,found
-4329,2025-08,Arts,UK,Cath Clarke,1592,befrienders.org
+4329,2025-08,Arts,UK,Cath Clarke,1592,befrienders
+4329,2025-08,Arts,UK,Cath Clarke,1592,org
 4331,2025-06,Opinion,UK,Jonathan Freedland,1446,war
 4331,2025-06,Opinion,UK,Jonathan Freedland,1446,30
 4331,2025-06,Opinion,UK,Jonathan Freedland,1446,benjamin
@@ -845807,7 +845901,8 @@ id,date,section,region,author,wordcount,word
 4357,2025-09,Lifestyle,UK,Sarah Phillips,1904,neary
 4357,2025-09,Lifestyle,UK,Sarah Phillips,1904,managing
 4357,2025-09,Lifestyle,UK,Sarah Phillips,1904,director
-4357,2025-09,Lifestyle,UK,Sarah Phillips,1904,safe.co.uk
+4357,2025-09,Lifestyle,UK,Sarah Phillips,1904,safe
+4357,2025-09,Lifestyle,UK,Sarah Phillips,1904,uk
 4357,2025-09,Lifestyle,UK,Sarah Phillips,1904,street
 4357,2025-09,Lifestyle,UK,Sarah Phillips,1904,houses
 4357,2025-09,Lifestyle,UK,Sarah Phillips,1904,secure
@@ -863036,8 +863131,8 @@ id,date,section,region,author,wordcount,word
 4375,2025-07,Lifestyle,US,Kiki Aranita,3682,send
 4375,2025-07,Lifestyle,US,Kiki Aranita,3682,additional
 4375,2025-07,Lifestyle,US,Kiki Aranita,3682,questions
-4375,2025-07,Lifestyle,US,Kiki Aranita,3682,thefilter.us
-4375,2025-07,Lifestyle,US,Kiki Aranita,3682,theguardian.com
+4375,2025-07,Lifestyle,US,Kiki Aranita,3682,thefilter
+4375,2025-07,Lifestyle,US,Kiki Aranita,3682,theguardian
 4377,2025-07,Arts,UK,NA,1650,cinema
 4377,2025-07,Arts,UK,NA,1650,jurassic
 4377,2025-07,Arts,UK,NA,1650,world
@@ -864459,7 +864554,7 @@ id,date,section,region,author,wordcount,word
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,24.99
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,ravensburger
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,24.99
-4379,2025-11,Lifestyle,US,Tim Stevens,2388,amazon.com
+4379,2025-11,Lifestyle,US,Tim Stevens,2388,amazon
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,finished
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,dimensions
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,gardener’s
@@ -864573,7 +864668,7 @@ id,date,section,region,author,wordcount,word
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,town
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,west
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,11
-4379,2025-11,Lifestyle,US,Tim Stevens,2388,amazon.com
+4379,2025-11,Lifestyle,US,Tim Stevens,2388,amazon
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,12.99
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,buffalo
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,games
@@ -864589,7 +864684,7 @@ id,date,section,region,author,wordcount,word
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,surf
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,shack
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,10.55
-4379,2025-11,Lifestyle,US,Tim Stevens,2388,amazon.com
+4379,2025-11,Lifestyle,US,Tim Stevens,2388,amazon
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,15.99
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,puzzle
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,warehouse
@@ -864824,7 +864919,7 @@ id,date,section,region,author,wordcount,word
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,cardboard
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,wood
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,49.99
-4379,2025-11,Lifestyle,US,Tim Stevens,2388,ravensburger.com
+4379,2025-11,Lifestyle,US,Tim Stevens,2388,ravensburger
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,jigsaw
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,puzzles
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,ravensburger
@@ -864930,7 +865025,7 @@ id,date,section,region,author,wordcount,word
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,space
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,odyssey
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,77.75
-4379,2025-11,Lifestyle,US,Tim Stevens,2388,amazon.com
+4379,2025-11,Lifestyle,US,Tim Stevens,2388,amazon
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,109.99
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,ravensburger
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,forest
@@ -865245,8 +865340,8 @@ id,date,section,region,author,wordcount,word
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,disagree
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,review
 4379,2025-11,Lifestyle,US,Tim Stevens,2388,email
-4379,2025-11,Lifestyle,US,Tim Stevens,2388,thefilter.us
-4379,2025-11,Lifestyle,US,Tim Stevens,2388,theguardian.com
+4379,2025-11,Lifestyle,US,Tim Stevens,2388,thefilter
+4379,2025-11,Lifestyle,US,Tim Stevens,2388,theguardian
 4380,2025-11,Arts,UK,Rebecca Nicholson,2473,finish
 4380,2025-11,Arts,UK,Rebecca Nicholson,2473,biggest
 4380,2025-11,Arts,UK,Rebecca Nicholson,2473,popular
@@ -872684,7 +872779,7 @@ id,date,section,region,author,wordcount,word
 4394,2025-08,Lifestyle,UK,Rhiannon Lucy Cosslett,1897,support
 4394,2025-08,Lifestyle,UK,Rhiannon Lucy Cosslett,1897,guardian
 4394,2025-08,Lifestyle,UK,Rhiannon Lucy Cosslett,1897,copy
-4394,2025-08,Lifestyle,UK,Rhiannon Lucy Cosslett,1897,guardianbookshop.com
+4394,2025-08,Lifestyle,UK,Rhiannon Lucy Cosslett,1897,guardianbookshop
 4394,2025-08,Lifestyle,UK,Rhiannon Lucy Cosslett,1897,delivery
 4394,2025-08,Lifestyle,UK,Rhiannon Lucy Cosslett,1897,charges
 4394,2025-08,Lifestyle,UK,Rhiannon Lucy Cosslett,1897,apply
@@ -884343,7 +884438,6 @@ id,date,section,region,author,wordcount,word
 4452,2025-08,Lifestyle,US,Maria Ricapito,2097,helpful
 4452,2025-08,Lifestyle,US,Maria Ricapito,2097,avoid
 4452,2025-08,Lifestyle,US,Maria Ricapito,2097,irritation
-4452,2025-08,Lifestyle,US,Maria Ricapito,2097,e.l.f
 4452,2025-08,Lifestyle,US,Maria Ricapito,2097,pure
 4452,2025-08,Lifestyle,US,Maria Ricapito,2097,skin
 4452,2025-08,Lifestyle,US,Maria Ricapito,2097,cleanser
@@ -884363,12 +884457,10 @@ id,date,section,region,author,wordcount,word
 4452,2025-08,Lifestyle,US,Maria Ricapito,2097,amazon
 4452,2025-08,Lifestyle,US,Maria Ricapito,2097,16.97
 4452,2025-08,Lifestyle,US,Maria Ricapito,2097,walmart
-4452,2025-08,Lifestyle,US,Maria Ricapito,2097,e.l.f
 4452,2025-08,Lifestyle,US,Maria Ricapito,2097,pure
 4452,2025-08,Lifestyle,US,Maria Ricapito,2097,skin
 4452,2025-08,Lifestyle,US,Maria Ricapito,2097,cleanser
 4452,2025-08,Lifestyle,US,Maria Ricapito,2097,10
-4452,2025-08,Lifestyle,US,Maria Ricapito,2097,e.l.f
 4452,2025-08,Lifestyle,US,Maria Ricapito,2097,13.99
 4452,2025-08,Lifestyle,US,Maria Ricapito,2097,walmart
 4452,2025-08,Lifestyle,US,Maria Ricapito,2097,ageing
@@ -887856,8 +887948,10 @@ id,date,section,region,author,wordcount,word
 4460,2025-12,Lifestyle,US,Josh Patterson,2823,equipment
 4460,2025-12,Lifestyle,US,Josh Patterson,2823,44.95
 4460,2025-12,Lifestyle,US,Josh Patterson,2823,amazon
-4460,2025-12,Lifestyle,US,Josh Patterson,2823,kopilot.id
-4460,2025-12,Lifestyle,US,Josh Patterson,2823,kopilot.id
+4460,2025-12,Lifestyle,US,Josh Patterson,2823,kopilot
+4460,2025-12,Lifestyle,US,Josh Patterson,2823,id
+4460,2025-12,Lifestyle,US,Josh Patterson,2823,kopilot
+4460,2025-12,Lifestyle,US,Josh Patterson,2823,id
 4460,2025-12,Lifestyle,US,Josh Patterson,2823,emergency
 4460,2025-12,Lifestyle,US,Josh Patterson,2823,tag
 4460,2025-12,Lifestyle,US,Josh Patterson,2823,field
@@ -887920,7 +888014,8 @@ id,date,section,region,author,wordcount,word
 4460,2025-12,Lifestyle,US,Josh Patterson,2823,frequently
 4460,2025-12,Lifestyle,US,Josh Patterson,2823,head
 4460,2025-12,Lifestyle,US,Josh Patterson,2823,39.99
-4460,2025-12,Lifestyle,US,Josh Patterson,2823,kopilot.id
+4460,2025-12,Lifestyle,US,Josh Patterson,2823,kopilot
+4460,2025-12,Lifestyle,US,Josh Patterson,2823,id
 4460,2025-12,Lifestyle,US,Josh Patterson,2823,lodge
 4460,2025-12,Lifestyle,US,Josh Patterson,2823,12in
 4460,2025-12,Lifestyle,US,Josh Patterson,2823,cast
@@ -890053,8 +890148,8 @@ id,date,section,region,author,wordcount,word
 4465,2025-08,Lifestyle,US,Jinnie Lee,2165,send
 4465,2025-08,Lifestyle,US,Jinnie Lee,2165,additional
 4465,2025-08,Lifestyle,US,Jinnie Lee,2165,questions
-4465,2025-08,Lifestyle,US,Jinnie Lee,2165,thefilter.us
-4465,2025-08,Lifestyle,US,Jinnie Lee,2165,theguardian.com
+4465,2025-08,Lifestyle,US,Jinnie Lee,2165,thefilter
+4465,2025-08,Lifestyle,US,Jinnie Lee,2165,theguardian
 4468,2025-06,Sport,UK,Donald McRae,1900,awful
 4468,2025-06,Sport,UK,Donald McRae,1900,day
 4468,2025-06,Sport,UK,Donald McRae,1900,feel
@@ -893824,7 +893919,7 @@ id,date,section,region,author,wordcount,word
 4473,2025-12,Lifestyle,US,Lydia Mansel,3051,set
 4473,2025-12,Lifestyle,US,Lydia Mansel,3051,airtags
 4473,2025-12,Lifestyle,US,Lydia Mansel,3051,time
-4473,2025-12,Lifestyle,US,Lydia Mansel,3051,apple.com
+4473,2025-12,Lifestyle,US,Lydia Mansel,3051,apple
 4473,2025-12,Lifestyle,US,Lydia Mansel,3051,purchase
 4473,2025-12,Lifestyle,US,Lydia Mansel,3051,pack
 4473,2025-12,Lifestyle,US,Lydia Mansel,3051,airtags
@@ -901172,9 +901267,10 @@ id,date,section,region,author,wordcount,word
 4494,2026-01,Lifestyle,UK,Sian Lewis,3543,leather
 4494,2026-01,Lifestyle,UK,Sian Lewis,3543,fabric
 4494,2026-01,Lifestyle,UK,Sian Lewis,3543,waterproofing
-4494,2026-01,Lifestyle,UK,Sian Lewis,3543,keen.dry
+4494,2026-01,Lifestyle,UK,Sian Lewis,3543,keen
+4494,2026-01,Lifestyle,UK,Sian Lewis,3543,dry
 4494,2026-01,Lifestyle,UK,Sian Lewis,3543,sole
-4494,2026-01,Lifestyle,UK,Sian Lewis,3543,keen.all
+4494,2026-01,Lifestyle,UK,Sian Lewis,3543,keen
 4494,2026-01,Lifestyle,UK,Sian Lewis,3543,terrain
 4494,2026-01,Lifestyle,UK,Sian Lewis,3543,sizes
 4494,2026-01,Lifestyle,UK,Sian Lewis,3543,2
@@ -902108,7 +902204,7 @@ id,date,section,region,author,wordcount,word
 4494,2026-01,Lifestyle,UK,Sian Lewis,3543,shares
 4494,2026-01,Lifestyle,UK,Sian Lewis,3543,adventures
 4494,2026-01,Lifestyle,UK,Sian Lewis,3543,sianannalewis
-4494,2026-01,Lifestyle,UK,Sian Lewis,3543,thegirloutdoors.com
+4494,2026-01,Lifestyle,UK,Sian Lewis,3543,thegirloutdoors
 4494,2026-01,Lifestyle,UK,Sian Lewis,3543,article
 4494,2026-01,Lifestyle,UK,Sian Lewis,3543,originally
 4494,2026-01,Lifestyle,UK,Sian Lewis,3543,published
@@ -933438,7 +933534,7 @@ id,date,section,region,author,wordcount,word
 4569,2025-07,Lifestyle,UK,Anita Chaudhuri,2418,support
 4569,2025-07,Lifestyle,UK,Anita Chaudhuri,2418,guardian
 4569,2025-07,Lifestyle,UK,Anita Chaudhuri,2418,copy
-4569,2025-07,Lifestyle,UK,Anita Chaudhuri,2418,guardianbookshop.com
+4569,2025-07,Lifestyle,UK,Anita Chaudhuri,2418,guardianbookshop
 4569,2025-07,Lifestyle,UK,Anita Chaudhuri,2418,delivery
 4569,2025-07,Lifestyle,UK,Anita Chaudhuri,2418,charges
 4569,2025-07,Lifestyle,UK,Anita Chaudhuri,2418,apply
@@ -958267,7 +958363,7 @@ id,date,section,region,author,wordcount,word
 4621,2026-04,Arts,UK,Gaby Hinsliff,5629,mind
 4621,2026-04,Arts,UK,Gaby Hinsliff,5629,email
 4621,2026-04,Arts,UK,Gaby Hinsliff,5629,saturday
-4621,2026-04,Arts,UK,Gaby Hinsliff,5629,theguardian.com
+4621,2026-04,Arts,UK,Gaby Hinsliff,5629,theguardian
 4621,2026-04,Arts,UK,Gaby Hinsliff,5629,article
 4621,2026-04,Arts,UK,Gaby Hinsliff,5629,amended
 4621,2026-04,Arts,UK,Gaby Hinsliff,5629,6
@@ -980334,7 +980430,7 @@ id,date,section,region,author,wordcount,word
 4669,2025-07,Lifestyle,UK,Sian Lewis,3215,shares
 4669,2025-07,Lifestyle,UK,Sian Lewis,3215,adventures
 4669,2025-07,Lifestyle,UK,Sian Lewis,3215,sianannalewis
-4669,2025-07,Lifestyle,UK,Sian Lewis,3215,thegirloutdoors.com
+4669,2025-07,Lifestyle,UK,Sian Lewis,3215,thegirloutdoors
 4671,2025-07,Sport,UK,"Emillia Hawkins,  Dominic Booth  and Will Unwin",3259,joining
 4671,2025-07,Sport,UK,"Emillia Hawkins,  Dominic Booth  and Will Unwin",3259,join
 4671,2025-07,Sport,UK,"Emillia Hawkins,  Dominic Booth  and Will Unwin",3259,emillia
@@ -992980,7 +993076,7 @@ id,date,section,region,author,wordcount,word
 4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,103yd
 4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,wodhooh
 4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,https
-4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,youtu.be
+4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,youtu
 4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,hrpgu14el4o
 4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,si
 4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,yayk1pthk6hc2d4n
@@ -992999,7 +993095,7 @@ id,date,section,region,author,wordcount,word
 4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,de
 4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,grugy
 4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,https
-4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,youtu.be
+4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,youtu
 4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,yiufiddphpw
 4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,si
 4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,zqspas4xh2r89fzg
@@ -993017,7 +993113,7 @@ id,date,section,region,author,wordcount,word
 4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,de
 4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,grugy
 4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,https
-4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,youtu.be
+4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,youtu
 4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,iy0
 4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,syhjwpa
 4714,2026-03,Sport,UK,Niall McVeigh and Tony Paley with Greg Wood at Cheltenham,5928,si
@@ -994043,7 +994139,6 @@ id,date,section,region,author,wordcount,word
 4731,2025-07,Sport,UK,Sarah Rendell,3814,air
 4731,2025-07,Sport,UK,Sarah Rendell,3814,fryer
 4731,2025-07,Sport,UK,Sarah Rendell,3814,skinny
-4731,2025-07,Sport,UK,Sarah Rendell,3814,a.k.a
 4731,2025-07,Sport,UK,Sarah Rendell,3814,shoestring
 4731,2025-07,Sport,UK,Sarah Rendell,3814,chips
 4731,2025-07,Sport,UK,Sarah Rendell,3814,abomination
@@ -996998,7 +997093,8 @@ id,date,section,region,author,wordcount,word
 4732,2025-10,Sport,UK,Rob Smyth,4818,head
 4732,2025-10,Sport,UK,Rob Smyth,4818,injury
 4732,2025-10,Sport,UK,Rob Smyth,4818,goodness
-4732,2025-10,Sport,UK,Rob Smyth,4818,start.van
+4732,2025-10,Sport,UK,Rob Smyth,4818,start
+4732,2025-10,Sport,UK,Rob Smyth,4818,van
 4732,2025-10,Sport,UK,Rob Smyth,4818,dijk’s
 4732,2025-10,Sport,UK,Rob Smyth,4818,towering
 4732,2025-10,Sport,UK,Rob Smyth,4818,defensive
@@ -1003030,8 +1003126,9 @@ id,date,section,region,author,wordcount,word
 4758,2025-07,Sport,UK,Michael Butler and Tom Davies,4066,game
 4758,2025-07,Sport,UK,Michael Butler and Tom Davies,4066,answers
 4758,2025-07,Sport,UK,Michael Butler and Tom Davies,4066,postcard
-4758,2025-07,Sport,UK,Michael Butler and Tom Davies,4066,michael.butler
-4758,2025-07,Sport,UK,Michael Butler and Tom Davies,4066,theguardian.com
+4758,2025-07,Sport,UK,Michael Butler and Tom Davies,4066,michael
+4758,2025-07,Sport,UK,Michael Butler and Tom Davies,4066,butler
+4758,2025-07,Sport,UK,Michael Butler and Tom Davies,4066,theguardian
 4758,2025-07,Sport,UK,Michael Butler and Tom Davies,4066,geneva
 4758,2025-07,Sport,UK,Michael Butler and Tom Davies,4066,jealous
 4758,2025-07,Sport,UK,Michael Butler and Tom Davies,4066,sunday’s
@@ -1018323,7 +1018420,7 @@ id,date,section,region,author,wordcount,word
 4783,2025-12,Arts,UK,Jonathan Freedland,6797,mind
 4783,2025-12,Arts,UK,Jonathan Freedland,6797,email
 4783,2025-12,Arts,UK,Jonathan Freedland,6797,saturday
-4783,2025-12,Arts,UK,Jonathan Freedland,6797,theguardian.com
+4783,2025-12,Arts,UK,Jonathan Freedland,6797,theguardian
 4808,2026-03,Sport,UK,"Barry Glendenning, Dominic Booth and Luke McLaughlin",7827,barcelona
 4808,2026-03,Sport,UK,"Barry Glendenning, Dominic Booth and Luke McLaughlin",7827,hansi
 4808,2026-03,Sport,UK,"Barry Glendenning, Dominic Booth and Luke McLaughlin",7827,flick
@@ -1029522,7 +1029619,7 @@ id,date,section,region,author,wordcount,word
 4812,2025-07,Sport,UK,"Bryan Armen Graham (now), Katy Murrells  and  Will Unwin (earlier)",8951,amp
 4812,2025-07,Sport,UK,"Bryan Armen Graham (now), Katy Murrells  and  Will Unwin (earlier)",8951,learner
 4812,2025-07,Sport,UK,"Bryan Armen Graham (now), Katy Murrells  and  Will Unwin (earlier)",8951,tien
-4812,2025-07,Sport,UK,"Bryan Armen Graham (now), Katy Murrells  and  Will Unwin (earlier)",8951,n.sriram
+4812,2025-07,Sport,UK,"Bryan Armen Graham (now), Katy Murrells  and  Will Unwin (earlier)",8951,sriram
 4812,2025-07,Sport,UK,"Bryan Armen Graham (now), Katy Murrells  and  Will Unwin (earlier)",8951,balaji
 4812,2025-07,Sport,UK,"Bryan Armen Graham (now), Katy Murrells  and  Will Unwin (earlier)",8951,ind
 4812,2025-07,Sport,UK,"Bryan Armen Graham (now), Katy Murrells  and  Will Unwin (earlier)",8951,amp
@@ -1071914,8 +1072011,10 @@ id,date,section,region,author,wordcount,word
 4916,2025-06,Sport,UK,Tanya Aldred (later) and Rob Smyth (earlier),6355,email
 4916,2025-06,Sport,UK,Tanya Aldred (later) and Rob Smyth (earlier),6355,address
 4916,2025-06,Sport,UK,Tanya Aldred (later) and Rob Smyth (earlier),6355,wrong
-4916,2025-06,Sport,UK,Tanya Aldred (later) and Rob Smyth (earlier),6355,tanya.aldred.freelance
-4916,2025-06,Sport,UK,Tanya Aldred (later) and Rob Smyth (earlier),6355,theguardian.com
+4916,2025-06,Sport,UK,Tanya Aldred (later) and Rob Smyth (earlier),6355,tanya
+4916,2025-06,Sport,UK,Tanya Aldred (later) and Rob Smyth (earlier),6355,aldred
+4916,2025-06,Sport,UK,Tanya Aldred (later) and Rob Smyth (earlier),6355,freelance
+4916,2025-06,Sport,UK,Tanya Aldred (later) and Rob Smyth (earlier),6355,theguardian
 4916,2025-06,Sport,UK,Tanya Aldred (later) and Rob Smyth (earlier),6355,1st
 4916,2025-06,Sport,UK,Tanya Aldred (later) and Rob Smyth (earlier),6355,west
 4916,2025-06,Sport,UK,Tanya Aldred (later) and Rob Smyth (earlier),6355,indies
@@ -1077842,7 +1077941,6 @@ id,date,section,region,author,wordcount,word
 4922,2026-02,Sport,UK,"Tom Bassam and Yara El-Shaboury (earlier), Graham Searles (now)",11825,analysts
 4922,2026-02,Sport,UK,"Tom Bassam and Yara El-Shaboury (earlier), Graham Searles (now)",11825,department
 4922,2026-02,Sport,UK,"Tom Bassam and Yara El-Shaboury (earlier), Graham Searles (now)",11825,falls
-4922,2026-02,Sport,UK,"Tom Bassam and Yara El-Shaboury (earlier), Graham Searles (now)",11825,u.s
 4922,2026-02,Sport,UK,"Tom Bassam and Yara El-Shaboury (earlier), Graham Searles (now)",11825,immigration
 4922,2026-02,Sport,UK,"Tom Bassam and Yara El-Shaboury (earlier), Graham Searles (now)",11825,customs
 4922,2026-02,Sport,UK,"Tom Bassam and Yara El-Shaboury (earlier), Graham Searles (now)",11825,enforcement
@@ -1099649,7 +1099747,7 @@ id,date,section,region,author,wordcount,word
 4981,2025-06,Sport,UK,Rob Smyth (earlier) and Taha Hashim (later),8874,tanks
 4981,2025-06,Sport,UK,Rob Smyth (earlier) and Taha Hashim (later),8874,sf
 4981,2025-06,Sport,UK,Rob Smyth (earlier) and Taha Hashim (later),8874,barnes
-4981,2025-06,Sport,UK,Rob Smyth (earlier) and Taha Hashim (later),8874,lawn.s
+4981,2025-06,Sport,UK,Rob Smyth (earlier) and Taha Hashim (later),8874,lawn
 4981,2025-06,Sport,UK,Rob Smyth (earlier) and Taha Hashim (later),8874,reasons
 4981,2025-06,Sport,UK,Rob Smyth (earlier) and Taha Hashim (later),8874,bumrah
 4981,2025-06,Sport,UK,Rob Smyth (earlier) and Taha Hashim (later),8874,didn’t
@@ -1103811,8 +1103909,9 @@ id,date,section,region,author,wordcount,word
 4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,wimbledon
 4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,answers
 4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,obvious
-4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,michael.butler
-4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,theguardian.com
+4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,michael
+4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,butler
+4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,theguardian
 4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,1
 4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,2
 4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,3
@@ -1103979,8 +1104078,9 @@ id,date,section,region,author,wordcount,word
 4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,predictions
 4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,musings
 4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,reflections
-4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,michael.butler
-4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,theguardian.com
+4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,michael
+4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,butler
+4994,2025-06,Sport,UK,John Brewin and Michael Butler,9208,theguardian
 5003,2025-11,Lifestyle,UK,"Hannah Booth, Jane Hoskyn, Monica Horridge, Lily Smith, Peter Bevan, Charlotte Gornall and Kate Lloyd",13325,don’t
 5003,2025-11,Lifestyle,UK,"Hannah Booth, Jane Hoskyn, Monica Horridge, Lily Smith, Peter Bevan, Charlotte Gornall and Kate Lloyd",13325,love
 5003,2025-11,Lifestyle,UK,"Hannah Booth, Jane Hoskyn, Monica Horridge, Lily Smith, Peter Bevan, Charlotte Gornall and Kate Lloyd",13325,christmas
@@ -1112552,7 +1112652,7 @@ id,date,section,region,author,wordcount,word
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,viktor
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,hovland
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,distinctive
-5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,j.lindeberg
+5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,lindeberg
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,clothing
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,popuar
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,pick
@@ -1115018,7 +1115118,6 @@ id,date,section,region,author,wordcount,word
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,fine
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,hours
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,champion
-5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,j.j
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,spaun
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,birdies
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,7
@@ -1115601,7 +1115700,6 @@ id,date,section,region,author,wordcount,word
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,hojgaard
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,mickelson
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,li
-5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,j.b
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,holmes
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,solo
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,leader
@@ -1115873,7 +1115971,6 @@ id,date,section,region,author,wordcount,word
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,nerve
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,settler
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,champion
-5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,j.j
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,spaun
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,jon
 5018,2025-07,Sport,UK,David Tindall at Portrush and Scott Murray,14350,rahm

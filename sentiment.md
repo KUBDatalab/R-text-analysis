@@ -83,7 +83,7 @@ articles_bing
 ```
 
 ``` output
-# A tibble: 123,667 × 8
+# A tibble: 123,672 × 8
       id date    section region author                 wordcount word  sentiment
    <dbl> <chr>   <chr>   <chr>  <chr>                      <dbl> <chr> <chr>    
  1     1 2026-05 News    UK     Jessica Murray and Ro…      1328 warn… negative 
@@ -96,7 +96,7 @@ articles_bing
  8     1 2026-05 News    UK     Jessica Murray and Ro…      1328 misu… negative 
  9     1 2026-05 News    UK     Jessica Murray and Ro…      1328 over… negative 
 10     1 2026-05 News    UK     Jessica Murray and Ro…      1328 brea… positive 
-# ℹ 123,657 more rows
+# ℹ 123,662 more rows
 ```
 
 In R, `inner_join()` is commonly used to combine datasets based on a shared column. In this case it is the `word` column. `inner_join()` matches words from a text dataset, in this case `articles_filtered` with words in the Bing sentiment lexicon to determine whether they are positive or negative.
@@ -116,9 +116,9 @@ articles_bing |>
 # A tibble: 5 × 4
   section   positive negative difference
   <chr>        <int>    <int>      <int>
-1 Arts         11844    13555      -1711
-2 Lifestyle    18337    13504       4833
-3 News         11216    14220      -3004
+1 Arts         11844    13556      -1712
+2 Lifestyle    18340    13504       4836
+3 News         11216    14221      -3005
 4 Opinion       8452    11419      -2967
 5 Sport        11350     9770       1580
 ```
@@ -265,8 +265,8 @@ articles_afinn |>
   section   different
   <chr>         <dbl>
 1 Arts            730
-2 Lifestyle     11230
-3 News          -5744
+2 Lifestyle     11233
+3 News          -5746
 4 Opinion       -4335
 5 Sport          8045
 ```
@@ -286,8 +286,8 @@ articles_afinn |>
   section    `-5`  `-4`  `-3`  `-2`  `-1`   `1`   `2`   `3`   `4`   `5`
   <chr>     <int> <int> <int> <int> <int> <int> <int> <int> <int> <int>
 1 Arts         14   203  2122  4807  2718  3189  4287  2037   574    28
-2 Lifestyle     3   130  1444  4139  3560  5126  6468  2683   416    32
-3 News          1    94  2283  6081  3860  4917  4922   699   155     6
+2 Lifestyle     3   130  1444  4139  3560  5129  6468  2683   416    32
+3 News          1    94  2283  6082  3860  4917  4922   699   155     6
 4 Opinion       7    72  1802  4549  2496  2963  3610   721   153     6
 5 Sport         9    52  1123  3563  2598  2871  3859  1894  1195    68
 ```
@@ -385,7 +385,7 @@ articles_bigrams
 ```
 
 ``` output
-# A tibble: 2,403,402 × 7
+# A tibble: 2,403,774 × 7
       id date    section region author                          wordcount bigram
    <dbl> <chr>   <chr>   <chr>  <chr>                               <dbl> <chr> 
  1     1 2026-05 News    UK     Jessica Murray and Robert Booth      1328 brita…
@@ -398,7 +398,7 @@ articles_bigrams
  8     1 2026-05 News    UK     Jessica Murray and Robert Booth      1328 overs…
  9     1 2026-05 News    UK     Jessica Murray and Robert Booth      1328 of ai 
 10     1 2026-05 News    UK     Jessica Murray and Robert Booth      1328 ai po…
-# ℹ 2,403,392 more rows
+# ℹ 2,403,764 more rows
 ```
 
 It looks much like the result of a tokenisation at singular word level, but the added column is now called bigram and contains two words
@@ -412,12 +412,12 @@ articles_bigrams |>
 ```
 
 ``` output
-# A tibble: 923,094 × 2
+# A tibble: 923,117 × 2
    bigram       n
    <chr>    <int>
  1 of the   11380
  2 in the   10393
- 3 to the    5100
+ 3 to the    5106
  4 on the    4680
  5 and the   3755
  6 at the    3717
@@ -425,7 +425,7 @@ articles_bigrams |>
  8 for the   3464
  9 in a      3211
 10 with the  2909
-# ℹ 923,084 more rows
+# ℹ 923,107 more rows
 ```
 
 Here we can see that the birams that tops the list are pairs of quite common words. Many of these are words that were defined as stopwords earlier. By removing pairs that contain at least one stopwords, we get at more meaningful result.
@@ -443,7 +443,7 @@ bigrams_separated
 ```
 
 ``` output
-# A tibble: 2,403,402 × 8
+# A tibble: 2,403,774 × 8
       id date    section region author                     wordcount word1 word2
    <dbl> <chr>   <chr>   <chr>  <chr>                          <dbl> <chr> <chr>
  1     1 2026-05 News    UK     Jessica Murray and Robert…      1328 brit… biom…
@@ -456,7 +456,7 @@ bigrams_separated
  8     1 2026-05 News    UK     Jessica Murray and Robert…      1328 over… of   
  9     1 2026-05 News    UK     Jessica Murray and Robert…      1328 of    ai   
 10     1 2026-05 News    UK     Jessica Murray and Robert…      1328 ai    powe…
-# ℹ 2,403,392 more rows
+# ℹ 2,403,764 more rows
 ```
 
 Once that is done, we remove the rows that contain a stopword in either of the two new columns.
@@ -471,7 +471,7 @@ bigrams_filtered
 ```
 
 ``` output
-# A tibble: 479,613 × 8
+# A tibble: 479,605 × 8
       id date    section region author                     wordcount word1 word2
    <dbl> <chr>   <chr>   <chr>  <chr>                          <dbl> <chr> <chr>
  1     1 2026-05 News    UK     Jessica Murray and Robert…      1328 brit… biom…
@@ -484,7 +484,7 @@ bigrams_filtered
  8     1 2026-05 News    UK     Jessica Murray and Robert…      1328 metr… poli…
  9     1 2026-05 News    UK     Jessica Murray and Robert…      1328 past  12   
 10     1 2026-05 News    UK     Jessica Murray and Robert…      1328 12    mont…
-# ℹ 479,603 more rows
+# ℹ 479,595 more rows
 ```
 
 Now we can make a new count of word pair.
@@ -498,7 +498,7 @@ bigram_counts
 ```
 
 ``` output
-# A tibble: 347,703 × 3
+# A tibble: 347,649 × 3
    word1      word2            n
    <chr>      <chr>        <int>
  1 social     media          760
@@ -511,7 +511,7 @@ bigram_counts
  8 premier    league         207
  9 final      cut            198
 10 facial     recognition    191
-# ℹ 347,693 more rows
+# ℹ 347,639 more rows
 ```
 
 This gives us a more meaningful set of word pairs.
@@ -527,7 +527,7 @@ bigrams_united
 ```
 
 ``` output
-# A tibble: 479,613 × 7
+# A tibble: 479,605 × 7
       id date    section region author                          wordcount bigram
    <dbl> <chr>   <chr>   <chr>  <chr>                               <dbl> <chr> 
  1     1 2026-05 News    UK     Jessica Murray and Robert Booth      1328 brita…
@@ -540,7 +540,7 @@ bigrams_united
  8     1 2026-05 News    UK     Jessica Murray and Robert Booth      1328 metro…
  9     1 2026-05 News    UK     Jessica Murray and Robert Booth      1328 past …
 10     1 2026-05 News    UK     Jessica Murray and Robert Booth      1328 12 mo…
-# ℹ 479,603 more rows
+# ℹ 479,595 more rows
 ```
 
 Now we can seee how different word pairs, are used in different sections.
@@ -555,7 +555,7 @@ bigrams_united |>
 ```
 
 ``` output
-# A tibble: 347,703 × 6
+# A tibble: 347,649 × 6
    bigram                   News Sport Lifestyle Opinion  Arts
    <chr>                   <int> <int>     <int>   <int> <int>
  1 social media              284    36       128     174   138
@@ -568,7 +568,7 @@ bigrams_united |>
  8 john lewis                  3    NA       169       1    10
  9 facial recognition        159    NA         1      26     5
 10 tech companies            155    NA         5      57    18
-# ℹ 347,693 more rows
+# ℹ 347,639 more rows
 ```
 
 We could also have a look at the 10 most used bigrams in the different sections.

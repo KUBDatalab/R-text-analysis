@@ -36,20 +36,20 @@ articles_anti_join |>
 ```
 
 ``` output
-# A tibble: 68,899 × 2
+# A tibble: 68,818 × 2
    word           n
    <chr>      <int>
  1 it’s        6584
- 2 ai          5778
+ 2 ai          5789
  3 people      4422
  4 time        4277
  5 technology  3946
  6 world       2758
  7 don’t       2131
  8 day         1803
- 9 life        1694
-10 uk          1690
-# ℹ 68,889 more rows
+ 9 uk          1705
+10 life        1694
+# ℹ 68,808 more rows
 ```
 
 The previous code chunk resulted in a list containing the most frequent words. The words are from articles about both presidents, and they are ordered by frequency with the highest number on top.
@@ -68,20 +68,20 @@ articles_filtered |>
 ```
 
 ``` output
-# A tibble: 68,897 × 2
+# A tibble: 68,816 × 2
    word           n
    <chr>      <int>
- 1 ai          5778
+ 1 ai          5789
  2 people      4422
  3 time        4277
  4 technology  3946
  5 world       2758
  6 day         1803
- 7 life        1694
- 8 uk          1690
+ 7 uk          1705
+ 8 life        1694
  9 that’s      1667
 10 government  1644
-# ℹ 68,887 more rows
+# ℹ 68,806 more rows
 ```
 The words deemed irrelevant are no longer on the list above.
 
@@ -94,20 +94,20 @@ articles_filtered |>
 ```
 
 ``` output
-# A tibble: 138,065 × 3
+# A tibble: 137,980 × 3
    section   word           n
    <chr>     <chr>      <int>
- 1 News      ai          3131
+ 1 News      ai          3141
  2 News      technology  1993
  3 Sport     england     1371
  4 Sport     ball        1287
- 5 Opinion   ai          1250
+ 5 Opinion   ai          1251
  6 Sport     1           1239
  7 News      people      1196
  8 Lifestyle time        1117
  9 Lifestyle people      1062
 10 Sport     time        1050
-# ℹ 138,055 more rows
+# ℹ 137,970 more rows
 ```
 
 Keeping an overview of the words associated with each section can be a bit tricky. For instance, the word "time" is associated with both lifestyle and sport. <!--This is easy to see, as the two words are right next to each other. But what if the words are further apart? -->
@@ -138,10 +138,10 @@ articles_filtered |>
 ```
 
 ``` output
-# A tibble: 68,897 × 6
+# A tibble: 68,816 × 6
    word        News Sport Opinion Lifestyle  Arts
    <chr>      <int> <int>   <int>     <int> <int>
- 1 ai          3131    36    1250       351  1010
+ 1 ai          3141    36    1251       351  1010
  2 technology  1993   294     565       466   628
  3 england      106  1371      41        27    47
  4 ball           5  1287      11        40    20
@@ -151,7 +151,7 @@ articles_filtered |>
  8 government  1024    19     429        65   107
  9 2             68   968      25       161   119
 10 game          25   953      31       144   386
-# ℹ 68,887 more rows
+# ℹ 68,806 more rows
 ```
 
 # Proportion
@@ -174,7 +174,7 @@ articles_filtered |>
 ```
 
 ``` output
-# A tibble: 68,897 × 6
+# A tibble: 68,816 × 6
    word            News   Opinion    Sport      Arts Lifestyle
    <chr>          <dbl>     <dbl>    <dbl>     <dbl>     <dbl>
  1 ai         0.0125    0.00809   0.000175 0.00450   0.00128  
@@ -187,7 +187,7 @@ articles_filtered |>
  8 2          0.000271  0.000162  0.00472  0.000530  0.000587 
  9 game       0.0000997 0.000201  0.00465  0.00172   0.000525 
 10 australia  0.00106   0.000912  0.00417  0.000401  0.000153 
-# ℹ 68,887 more rows
+# ℹ 68,806 more rows
 ```
 
 

@@ -29,7 +29,7 @@ articles_tidy
 ```
 
 ``` output
-# A tibble: 2,405,300 × 7
+# A tibble: 2,405,672 × 7
       id date    section region author                          wordcount word  
    <dbl> <chr>   <chr>   <chr>  <chr>                               <dbl> <chr> 
  1     1 2026-05 News    UK     Jessica Murray and Robert Booth      1328 brita…
@@ -42,7 +42,7 @@ articles_tidy
  8     1 2026-05 News    UK     Jessica Murray and Robert Booth      1328 overs…
  9     1 2026-05 News    UK     Jessica Murray and Robert Booth      1328 of    
 10     1 2026-05 News    UK     Jessica Murray and Robert Booth      1328 ai    
-# ℹ 2,405,290 more rows
+# ℹ 2,405,662 more rows
 ```
 
 :::: callout
@@ -174,7 +174,7 @@ articles_anti_join
 ```
 
 ``` output
-# A tibble: 1,118,028 × 7
+# A tibble: 1,118,125 × 7
       id date    section region author                          wordcount word  
    <dbl> <chr>   <chr>   <chr>  <chr>                               <dbl> <chr> 
  1     1 2026-05 News    UK     Jessica Murray and Robert Booth      1328 brita…
@@ -187,7 +187,7 @@ articles_anti_join
  8     1 2026-05 News    UK     Jessica Murray and Robert Booth      1328 power…
  9     1 2026-05 News    UK     Jessica Murray and Robert Booth      1328 scann…
 10     1 2026-05 News    UK     Jessica Murray and Robert Booth      1328 catch 
-# ℹ 1,118,018 more rows
+# ℹ 1,118,115 more rows
 ```
 
 The `anti_join`-function removes the stopwords from the orginal dataset. This is illustrated in the figure below. The only part left after anti-joining is the dark grey area to the left.
